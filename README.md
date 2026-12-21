@@ -42,3 +42,7 @@ filtros a partir dos dados — não é preciso mexer no `index.html`.
 4. URL final: `https://<utilizador>.github.io/PTCyberattack/`
 
 > Estado: preparado localmente, **ainda não publicado**.
+
+##&nbsp;Autor
+
+Daniel&nbsp;Pereira  
