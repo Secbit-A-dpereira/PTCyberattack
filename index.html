@@ -4,71 +4,215 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PTCyberattack — Ciberataques em Portugal 2026</title>
-<meta name="description" content="Registo de ciberataques a entidades portuguesas em 2026: quantidade, setor e notícias associadas.">
+<meta name="description" content="Registo público dos ciberataques a entidades portuguesas em 2026: quantidade, setor, mês e notícias associadas. Por Daniel Pereira.">
+<meta name="author" content="Daniel Pereira">
 <style>
-:root{--bg:#0b1220;--card:#131c2e;--text:#e8eef7;--muted:#9fb0c3;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24;--border:#24344d}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
-header,main,footer{max-width:1100px;margin:0 auto;padding:24px 16px}
-h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px)}h2{margin:32px 0 12px}.sub{color:var(--muted)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}
-.stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}.stat b{font-size:36px;display:block}.stat span{color:var(--muted)}
-.bar-row{display:grid;grid-template-columns:190px 1fr 32px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
-.bar{height:14px;background:#1e2a42;border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
-.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:16px 0}
-input,select{width:100%;padding:11px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text)}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin:10px 0}
-.meta{color:var(--muted);font-size:13px;display:flex;gap:8px;flex-wrap:wrap}.tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px}
-.confirmado{color:var(--ok)}.por_confirmar{color:var(--warn)}a{color:var(--accent)}
-@media(max-width:760px){.controls{grid-template-columns:1fr}.bar-row{grid-template-columns:130px 1fr 28px}}
+:root{--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55}
+a{color:var(--accent)}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:-.02em;font-size:22px}.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks a:hover{color:var(--text)}
+.hero{padding:44px 0 30px}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--accent);font-weight:800}
+h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-.04em;margin:12px 0 16px;max-width:900px}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--danger));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,2.4vw,21px);color:var(--muted);max-width:760px;margin:0}
+.author{margin-top:20px;display:flex;align-items:center;gap:12px;color:var(--muted);flex-wrap:wrap}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#06121f;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.author b{color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stat{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.stat b{font-size:clamp(38px,5vw,56px);line-height:1;display:block;letter-spacing:-.03em}
+.stat span{color:var(--muted);font-size:14px}.stat small{display:block;color:var(--muted);margin-top:8px}
+.stat.ok b{color:var(--ok)}.stat.warn b{color:var(--warn)}.stat.accent b{color:var(--accent)}
+.latest{border:1px solid rgba(251,113,133,.45);background:linear-gradient(135deg,rgba(251,113,133,.14),rgba(56,189,248,.08));border-radius:var(--radius);padding:22px;margin:6px 0 10px}
+.latest h2{margin:4px 0 6px;font-size:26px}.latest p{color:var(--muted);margin:6px 0}
+section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;margin:0 0 6px}.secsub{color:var(--muted);margin:0 0 20px;max-width:720px}
+.grid2{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
+.panel{background:rgba(16,28,48,.82);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+.panel h3{margin:0 0 16px}
+.bar-row{display:grid;grid-template-columns:190px 1fr 34px;gap:10px;align-items:center;margin:9px 0;font-size:14px;width:100%;background:none;border:0;color:var(--text);text-align:left;padding:2px;border-radius:8px;cursor:pointer;font:inherit}
+.bar-row:hover{background:rgba(56,189,248,.08)}.bar-row.active{outline:1px solid var(--accent)}
+.bar{height:15px;background:#1b2b47;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.months{display:flex;align-items:flex-end;gap:8px;height:190px;padding-top:18px}
+.month{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end;background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0}
+.month .col{width:100%;max-width:44px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--danger),var(--accent2));min-height:4px;position:relative}
+.month b{color:var(--text);font-size:14px}.month span{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.month:hover .col,.month.active .col{filter:brightness(1.35)}
+.controls{position:sticky;top:0;z-index:5;background:rgba(7,13,24,.92);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin:10px 0 22px}
+.controls-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px}
+input,select,button.clear{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit}
+button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{border-color:var(--accent)}
+.count{color:var(--muted);margin:12px 2px 0;font-size:14px}
+.month-head{display:flex;align-items:baseline;gap:14px;margin:34px 0 14px;flex-wrap:wrap}
+.month-head h3{font-size:28px;letter-spacing:-.02em;margin:0;text-transform:capitalize}
+.month-head span{color:var(--muted)}.month-head::after{content:"";flex:1;height:1px;background:var(--border)}
+.timeline{position:relative;padding-left:26px}.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--accent2),transparent)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{position:relative;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:20px;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:rgba(56,189,248,.55)}
+.card::before{content:"";position:absolute;left:-26px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(56,189,248,.15)}
+.card.unconfirmed::before{background:var(--warn);box-shadow:0 0 0 5px rgba(251,191,36,.15)}
+.meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-bottom:10px}
+.tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.03)}
+.tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
+.card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card p{color:var(--muted);margin:0 0 14px}
+.source{font-weight:700;text-decoration:none}.source:hover{text-decoration:underline}
+.empty{border:1px dashed var(--border);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted)}
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.method .panel p{color:var(--muted);margin:0}
+footer{border-top:1px solid var(--border);margin-top:54px;padding:30px 0 44px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.method{grid-template-columns:1fr}.controls-grid{grid-template-columns:1fr 1fr}.controls{position:static}}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.bar-row{grid-template-columns:128px 1fr 28px}.controls-grid{grid-template-columns:1fr}.months{gap:4px}.month span{font-size:10px}}
 </style>
 </head>
 <body>
-<header>
-<h1>PTCyberattack</h1>
-<p class="sub">Ciberataques a entidades portuguesas em <strong>2026</strong> — quantidade, setor e notícias associadas. <span id="updated"></span></p>
- <p>Autor:&nbsp;Daniel&nbsp;Pereira</p>
-<div class="stats">
-<div class="stat"><b id="total">–</b><span>casos registados</span></div>
-<div class="stat"><b id="confirmed">–</b><span>confirmados</span></div>
-<div class="stat"><b id="unconfirmed">–</b><span>por confirmar</span></div>
-<div class="stat"><b id="sectors">–</b><span>setores</span></div>
-</div>
-<h2>Por setor</h2><div id="chart" aria-label="Gráfico por setor"></div>
-<h2>Casos</h2>
-<div class="controls">
-<input id="q" type="search" placeholder="Pesquisar entidade, resumo, fonte…" aria-label="Pesquisar">
-<select id="sector" aria-label="Setor"><option value="">Todos os setores</option></select>
-<select id="status" aria-label="Estado"><option value="">Confirmados + por confirmar</option><option value="confirmado">Confirmados</option><option value="por_confirmar">Por confirmar</option></select>
-<select id="type" aria-label="Tipo"><option value="">Todos os tipos</option></select>
-</div>
-<p class="sub" id="count"></p>
+<header class="wrap">
+  <nav>
+    <div class="logo">PT<span>Cyberattack</span></div>
+    <div class="navlinks"><a href="#numeros">Números</a><a href="#setores">Setores</a><a href="#casos">Casos</a><a href="#metodologia">Metodologia</a><a href="data.json">Dados (JSON)</a></div>
+  </nav>
+  <div class="hero">
+    <div class="eyebrow">Portugal · 2026 · Registo público</div>
+    <h1>Quantos ciberataques sofreram entidades portuguesas em <span class="grad">2026?</span></h1>
+    <p class="lede">Quantidade, setor e notícias associadas — cada caso com fonte ligada e distinção clara entre o que está confirmado e o que é apenas alegação ou reivindicação sem confirmação pública.</p>
+    <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span id="updated">A carregar dados…</span></div></div>
+  </div>
 </header>
-<main id="list"></main>
-<footer class="sub">Fontes ligadas em cada caso. «Por confirmar» = alegação/reivindicação sem confirmação pública da entidade. Dados em <a href="data.json">data.json</a>.</footer>
+
+<main class="wrap">
+  <div class="stats" id="numeros" aria-label="Contadores">
+    <div class="stat accent"><b id="total">–</b><span>casos registados</span><small>entidades portuguesas em 2026</small></div>
+    <div class="stat ok"><b id="confirmed">–</b><span>confirmados</span><small id="confirmedPct"></small></div>
+    <div class="stat warn"><b id="unconfirmed">–</b><span>por confirmar</span><small>alegações sem confirmação pública</small></div>
+    <div class="stat"><b id="sectors">–</b><span>setores atingidos</span><small id="topSector"></small></div>
+  </div>
+
+  <div class="latest" id="latest" hidden></div>
+
+  <section id="setores">
+    <h2 class="sec">Onde estão a bater?</h2>
+    <p class="secsub">Casos por setor e por mês. Clica numa barra ou num mês para filtrar a lista de casos.</p>
+    <div class="grid2">
+      <div class="panel"><h3>Por setor</h3><div id="sectorChart" aria-label="Gráfico por setor"></div></div>
+      <div class="panel"><h3>Por mês</h3><div class="months" id="monthChart" aria-label="Gráfico por mês"></div></div>
+    </div>
+  </section>
+
+  <section id="casos">
+    <h2 class="sec">Casos</h2>
+    <p class="secsub">Timeline do mais recente para o mais antigo, agrupada por mês. Pesquisa por entidade, resumo, tipo de ataque ou fonte.</p>
+    <div class="controls">
+      <div class="controls-grid">
+        <input id="q" type="search" placeholder="Pesquisar entidade, resumo, fonte…" aria-label="Pesquisar">
+        <select id="sector" aria-label="Setor"><option value="">Todos os setores</option></select>
+        <select id="status" aria-label="Estado"><option value="">Confirmados + por confirmar</option><option value="confirmado">Confirmados</option><option value="por_confirmar">Por confirmar</option></select>
+        <select id="type" aria-label="Tipo de ataque"><option value="">Todos os tipos</option></select>
+        <button class="clear" id="clear" type="button">Limpar filtros</button>
+      </div>
+      <p class="count" id="count" role="status"></p>
+    </div>
+    <div id="list"></div>
+  </section>
+
+  <section id="metodologia">
+    <h2 class="sec">Metodologia</h2>
+    <p class="secsub">Um registo de notícias, não uma estatística oficial: só entram casos com notícia associada.</p>
+    <div class="method">
+      <div class="panel"><h3>Confirmado</h3><p>A entidade, uma autoridade ou uma fonte primária confirmou publicamente o incidente.</p></div>
+      <div class="panel"><h3>Por confirmar</h3><p>Alegação, reivindicação de grupo ou venda de dados sem confirmação pública da entidade. Está assinalado em cada cartão.</p></div>
+      <div class="panel"><h3>Atualização</h3><p>Os dados vivem em <a href="data.json">data.json</a> e são revistos diariamente à procura de casos novos nas notícias. Correções são bem-vindas.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--text)">PTCyberattack</b> · Autor: Daniel Pereira</div>
+    <div>Fontes ligadas em cada caso · <a href="data.json">data.json</a></div>
+  </div>
+</footer>
+
 <script>
-const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let incidents=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+let incidents=[], activeMonth='';
+
 function fill(id,vals){[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;$(id).appendChild(o)})}
-function render(){
- const q=$('q').value.toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
- const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)&&(!q||JSON.stringify(i).toLowerCase().includes(q)))
-   .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
- $('count').textContent=`${rows.length} de ${incidents.length} casos`;
- $('list').innerHTML=rows.map(i=>`<article class="card"><div class="meta"><span>${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.attackType)}</span><span class="${esc(i.status)}">${i.status==='confirmado'?'● Confirmado':'● Por confirmar'}</span></div><h3>${esc(i.entity)}</h3><p>${esc(i.summary)}</p><p>${i.sourceUrl?`<a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:esc(i.sourceName)}</p></article>`).join('')||'<p>Sem resultados.</p>';
+function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
+
+function card(i){
+  const ok=i.status==='confirmado';
+  return `<article class="card${ok?'':' unconfirmed'}">
+    <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
+    <h4>${esc(i.entity)}</h4><p>${esc(i.summary)}</p>
+    ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}
+  </article>`;
 }
+
+function render(){
+  const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
+  const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
+      &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)
+      &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
+    .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
+  $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(activeMonth?` · mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`:'');
+  document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
+  document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
+  if(!rows.length){$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';return}
+  const groups={};rows.forEach(i=>{const k=i.occurredOn.slice(0,7);(groups[k]??=[]).push(i)});
+  $('list').innerHTML=Object.keys(groups).sort().reverse().map(k=>{
+    const [y,m]=k.split('-'),g=groups[k];
+    return `<div class="month-head"><h3>${MONTHS[+m-1]} ${y}</h3><span>${g.length} ${g.length===1?'caso':'casos'}</span></div>
+      <div class="timeline"><div class="cards">${g.map(card).join('')}</div></div>`;
+  }).join('');
+}
+
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
- incidents=d.incidents;
- $('total').textContent=incidents.length;
- $('confirmed').textContent=incidents.filter(i=>i.status==='confirmado').length;
- $('unconfirmed').textContent=incidents.filter(i=>i.status==='por_confirmar').length;
- $('sectors').textContent=new Set(incidents.map(i=>i.sector)).size;
- $('updated').textContent='Atualizado: '+new Date(d.updatedAt).toLocaleString('pt-PT')+'.';
- const counts={};incidents.forEach(i=>counts[i.sector]=(counts[i.sector]||0)+1);
- const max=Math.max(...Object.values(counts));
- $('chart').innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([s,n])=>`<div class="bar-row"><span>${esc(s)}</span><div class="bar"><i style="width:${n/max*100}%"></i></div><b>${n}</b></div>`).join('');
- fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
- ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',render));render();
-}).catch(e=>{$('list').innerHTML='<p>Não foi possível carregar data.json. Sirva a pasta por HTTP (ex.: <code>python3 -m http.server</code>).</p>'});
+  incidents=d.incidents||[];
+  const confirmed=incidents.filter(i=>i.status==='confirmado').length;
+  $('total').textContent=incidents.length;
+  $('confirmed').textContent=confirmed;
+  $('unconfirmed').textContent=incidents.length-confirmed;
+  $('confirmedPct').textContent=incidents.length?Math.round(confirmed/incidents.length*100)+'% do total':'';
+  const sectors=countBy('sector');
+  $('sectors').textContent=Object.keys(sectors).length;
+  const top=Object.entries(sectors).sort((a,b)=>b[1]-a[1]);
+  $('topSector').textContent=top.length?`líder: ${top[0][0]} (${top[0][1]})`:'';
+  $('updated').textContent='Atualizado: '+new Date(d.updatedAt).toLocaleString('pt-PT')+'.';
+
+  const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
+  if(latest){const el=$('latest');el.hidden=false;
+    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}`;}
+
+  const maxS=Math.max(...Object.values(sectors));
+  $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');
+  document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.addEventListener('click',()=>{
+    $('sector').value=$('sector').value===b.dataset.sector?'':b.dataset.sector;render();
+    document.getElementById('casos').scrollIntoView({behavior:'smooth'});
+  }));
+
+  const byMonth={};incidents.forEach(i=>{const k=i.occurredOn.slice(0,7);byMonth[k]=(byMonth[k]||0)+1});
+  const maxM=Math.max(...Object.values(byMonth));
+  $('monthChart').innerHTML=Array.from({length:12},(_,idx)=>{
+    const k='2026-'+String(idx+1).padStart(2,'0'),n=byMonth[k]||0;
+    return `<button type="button" class="month" data-month="${k}" title="${MONTHS[idx]}: ${n} casos"><b>${n||''}</b><span class="col" style="height:${Math.max(n/maxM*120,n?10:3)}px"></span><span>${MONTHS_SHORT[idx]}</span></button>`;
+  }).join('');
+  document.querySelectorAll('#monthChart .month').forEach(b=>b.addEventListener('click',()=>{
+    activeMonth=activeMonth===b.dataset.month?'':b.dataset.month;render();
+    document.getElementById('casos').scrollIntoView({behavior:'smooth'});
+  }));
+
+  fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
+  ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',render));
+  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';render()});
+  render();
+}).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
 </body>
 </html>
