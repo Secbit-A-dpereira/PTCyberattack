@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PTCyberattack — Ciberataques em Portugal 2026</title>
+<meta name="description" content="Registo de ciberataques a entidades portuguesas em 2026: quantidade, setor e notícias associadas.">
+<style>
+:root{--bg:#0b1220;--card:#131c2e;--text:#e8eef7;--muted:#9fb0c3;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24;--border:#24344d}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header,main,footer{max-width:1100px;margin:0 auto;padding:24px 16px}
+h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px)}h2{margin:32px 0 12px}.sub{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}.stat b{font-size:36px;display:block}.stat span{color:var(--muted)}
+.bar-row{display:grid;grid-template-columns:190px 1fr 32px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bar{height:14px;background:#1e2a42;border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:16px 0}
+input,select{width:100%;padding:11px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin:10px 0}
+.meta{color:var(--muted);font-size:13px;display:flex;gap:8px;flex-wrap:wrap}.tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px}
+.confirmado{color:var(--ok)}.por_confirmar{color:var(--warn)}a{color:var(--accent)}
+@media(max-width:760px){.controls{grid-template-columns:1fr}.bar-row{grid-template-columns:130px 1fr 28px}}
+</style>
+</head>
+<body>
+<header>
+<h1>PTCyberattack</h1>
+<p class="sub">Ciberataques a entidades portuguesas em <strong>2026</strong> — quantidade, setor e notícias associadas. <span id="updated"></span></p>
+<div class="stats">
+<div class="stat"><b id="total">–</b><span>casos registados</span></div>
+<div class="stat"><b id="confirmed">–</b><span>confirmados</span></div>
+<div class="stat"><b id="unconfirmed">–</b><span>por confirmar</span></div>
+<div class="stat"><b id="sectors">–</b><span>setores</span></div>
+</div>
+<h2>Por setor</h2><div id="chart" aria-label="Gráfico por setor"></div>
+<h2>Casos</h2>
+<div class="controls">
+<input id="q" type="search" placeholder="Pesquisar entidade, resumo, fonte…" aria-label="Pesquisar">
+<select id="sector" aria-label="Setor"><option value="">Todos os setores</option></select>
+<select id="status" aria-label="Estado"><option value="">Confirmados + por confirmar</option><option value="confirmado">Confirmados</option><option value="por_confirmar">Por confirmar</option></select>
+<select id="type" aria-label="Tipo"><option value="">Todos os tipos</option></select>
+</div>
+<p class="sub" id="count"></p>
+</header>
+<main id="list"></main>
+<footer class="sub">Fontes ligadas em cada caso. «Por confirmar» = alegação/reivindicação sem confirmação pública da entidade. Dados em <a href="data.json">data.json</a>.</footer>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let incidents=[];
+function fill(id,vals){[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;$(id).appendChild(o)})}
+function render(){
+ const q=$('q').value.toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
+ const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)&&(!q||JSON.stringify(i).toLowerCase().includes(q)))
+   .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
+ $('count').textContent=`${rows.length} de ${incidents.length} casos`;
+ $('list').innerHTML=rows.map(i=>`<article class="card"><div class="meta"><span>${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.attackType)}</span><span class="${esc(i.status)}">${i.status==='confirmado'?'● Confirmado':'● Por confirmar'}</span></div><h3>${esc(i.entity)}</h3><p>${esc(i.summary)}</p><p>${i.sourceUrl?`<a href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:esc(i.sourceName)}</p></article>`).join('')||'<p>Sem resultados.</p>';
+}
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ incidents=d.incidents;
+ $('total').textContent=incidents.length;
+ $('confirmed').textContent=incidents.filter(i=>i.status==='confirmado').length;
+ $('unconfirmed').textContent=incidents.filter(i=>i.status==='por_confirmar').length;
+ $('sectors').textContent=new Set(incidents.map(i=>i.sector)).size;
+ $('updated').textContent='Atualizado: '+new Date(d.updatedAt).toLocaleString('pt-PT')+'.';
+ const counts={};incidents.forEach(i=>counts[i.sector]=(counts[i.sector]||0)+1);
+ const max=Math.max(...Object.values(counts));
+ $('chart').innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([s,n])=>`<div class="bar-row"><span>${esc(s)}</span><div class="bar"><i style="width:${n/max*100}%"></i></div><b>${n}</b></div>`).join('');
+ fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
+ ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',render));render();
+}).catch(e=>{$('list').innerHTML='<p>Não foi possível carregar data.json. Sirva a pasta por HTTP (ex.: <code>python3 -m http.server</code>).</p>'});
+</script>
+</body>
+</html>
