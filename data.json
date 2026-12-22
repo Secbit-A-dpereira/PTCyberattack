@@ -1,8 +1,8 @@
 {
   "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
   "year": 2026,
-  "updatedAt": "2026-12-22T09:19:38Z",
-  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 62 incidentes",
+  "updatedAt": "2026-12-22T10:28:23Z",
+  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 67 incidentes",
   "incidents": [
     {
       "id": 1,
@@ -329,6 +329,18 @@
       "sourceUrl": "https://pplware.sapo.pt/?p=1151197"
     },
     {
+      "id": 67,
+      "entity": "J. J. Louro Pereira",
+      "occurredOn": "2026-11-07",
+      "dateLabel": "7 nov (reivindicado)",
+      "sector": "Indústria e construção",
+      "attackType": "Ransomware (reivindicado)",
+      "status": "por_confirmar",
+      "summary": "O grupo Qilin listou a J. J. Louro Pereira (jjlouro.pt) no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.",
+      "sourceName": "DeXpose",
+      "sourceUrl": "https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/"
+    },
+    {
       "id": 28,
       "entity": "Worten",
       "occurredOn": "2026-11-11",
@@ -411,6 +423,18 @@
       "summary": "Um vendedor em fórum clandestino alegou ter à venda cerca de 55 mil registos de potenciais clientes, com nome, telefone, email, NIF e morada. O Novo Banco não confirmou qualquer incidente e a autenticidade dos dados continua por verificar.",
       "sourceName": "TugaTech",
       "sourceUrl": "https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda"
+    },
+    {
+      "id": 63,
+      "entity": "Botelho & Rodrigues",
+      "occurredOn": "2026-11-17",
+      "dateLabel": "17 nov (reivindicado)",
+      "sector": "Transportes e logística",
+      "attackType": "Ransomware (reivindicado)",
+      "status": "por_confirmar",
+      "summary": "O grupo Booba Project listou a empresa portuguesa no seu site de fugas e alegou ter roubado 34 GB de dados, ameaçando divulgá-los. Não há confirmação pública da entidade.",
+      "sourceName": "SOCRadar",
+      "sourceUrl": "https://socradar.io/data-breach/botelho-rodrigues-booba-project/"
     },
     {
       "id": 33,
@@ -521,6 +545,18 @@
       "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda"
     },
     {
+      "id": 64,
+      "entity": "The Best 3C (O Melhor Croissant da Rua)",
+      "occurredOn": "2026-12-04",
+      "dateLabel": "4 dez (reivindicado)",
+      "sector": "Comércio e retalho",
+      "attackType": "Ransomware (reivindicado)",
+      "status": "por_confirmar",
+      "summary": "O grupo The Gentlemen reivindicou um ataque à empresa portuguesa por trás da cadeia O Melhor Croissant da Rua e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade.",
+      "sourceName": "Ransomware.live",
+      "sourceUrl": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu"
+    },
+    {
       "id": 42,
       "entity": "Biblioteca Nacional de Portugal",
       "occurredOn": "2026-12-07",
@@ -629,6 +665,18 @@
       "sourceUrl": "https://www.itjobs.pt/noticias/2041/bai-europa-alvo-de-ataque-informatico-clientes-continuam-sem-acesso-aos-canais-digitais"
     },
     {
+      "id": 65,
+      "entity": "OCR",
+      "occurredOn": "2026-12-12",
+      "dateLabel": "12 dez (reivindicado)",
+      "sector": "Tecnologia e telecom",
+      "attackType": "Ransomware (reivindicado)",
+      "status": "por_confirmar",
+      "summary": "O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.",
+      "sourceName": "Ransomware.live",
+      "sourceUrl": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE"
+    },
+    {
       "id": 47,
       "entity": "Dominios.pt",
       "occurredOn": "2026-12-14",
@@ -639,6 +687,18 @@
       "summary": "Acesso não autorizado a dados de acesso da área de cliente; passwords e configuração 2FA invalidadas e clientes avisados a 15 dez.",
       "sourceName": "Comunicado Dominios.pt aos clientes",
       "sourceUrl": null
+    },
+    {
+      "id": 66,
+      "entity": "Grupo JRC",
+      "occurredOn": "2026-12-14",
+      "dateLabel": "14 dez (reivindicado)",
+      "sector": "Indústria e construção",
+      "attackType": "Ransomware (reivindicado)",
+      "status": "por_confirmar",
+      "summary": "O grupo Qilin listou o Grupo JRC (grupojrc.pt), grupo industrial português, no seu site de fugas, alegando um ataque de ransomware com roubo de dados. Não há confirmação pública da entidade.",
+      "sourceName": "SOCRadar",
+      "sourceUrl": "https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9"
     },
     {
       "id": 48,
