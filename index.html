@@ -9,16 +9,16 @@
 <link rel="canonical" href="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="PTCyberattack — 60 ciberataques em Portugal em 2026">
-<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 60 casos, por setor, com notícias associadas. Por Daniel Pereira.">
+<meta property="og:title" content="PTCyberattack — 62 ciberataques em Portugal em 2026">
+<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 62 casos, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — 60 casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — 62 casos registados em Portugal em 2026">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PTCyberattack — 60 ciberataques em Portugal em 2026">
+<meta name="twitter:title" content="PTCyberattack — 62 ciberataques em Portugal em 2026">
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
@@ -43,6 +43,9 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .stat span{color:var(--muted);font-size:14px}.stat small{display:block;color:var(--muted);margin-top:8px}
 .stat.ok b{color:var(--ok)}.stat.warn b{color:var(--warn)}.stat.accent b{color:var(--accent)}
 .latest{border:1px solid rgba(251,113,133,.45);background:linear-gradient(135deg,rgba(251,113,133,.14),rgba(56,189,248,.08));border-radius:var(--radius);padding:22px;margin:6px 0 10px}
+.cncs{border:1px solid var(--border);background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(129,140,248,.08));border-radius:var(--radius);padding:22px;margin:6px 0 14px}
+.cncs h2{margin:4px 0 6px;font-size:26px;letter-spacing:-.02em}.cncs p{color:var(--muted);margin:6px 0}.cncs b{color:var(--text)}
+.cncs .nums{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0 6px}.cncs .nums div b{font-size:34px;display:block;line-height:1;color:var(--accent)}.cncs .nums div span{color:var(--muted);font-size:13.5px}
 .latest h2{margin:4px 0 6px;font-size:26px}.latest p{color:var(--muted);margin:6px 0}
 section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;margin:0 0 6px}.secsub{color:var(--muted);margin:0 0 20px;max-width:720px}
 .grid2{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
@@ -106,6 +109,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <div class="stat"><b id="sectors">–</b><span>setores atingidos</span><small id="topSector"></small></div>
   </div>
 
+  <div class="cncs" id="cncs">
+    <div class="eyebrow">Contexto oficial · CNCS</div>
+    <h2>A ponta do icebergue</h2>
+    <div class="nums">
+      <div><b>5.797</b><span>incidentes registados pelo CNCS até 14 dez 2026</span></div>
+      <div><b>+~50%</b><span>face a todo o ano de 2025</span></div>
+      <div><b>+41%</b><span>ataques de ransomware</span></div>
+    </div>
+    <p>O <b>Centro Nacional de Cibersegurança (CNCS)</b> publica apenas números agregados — <b>não publica lista das entidades</b> que reportam incidentes. Este registo cobre só os casos que se tornaram públicos nas notícias; os <span id="cncsTotal">casos</span> aqui listados são uma fração dos 5.797 registados oficialmente. <span style="white-space:nowrap">Fonte: CNCS via Lusa.</span></p>
+  </div>
+
   <div class="latest" id="latest" hidden></div>
 
   <section id="setores">
@@ -135,7 +149,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 
   <section id="metodologia">
     <h2 class="sec">Metodologia</h2>
-    <p class="secsub">Um registo de notícias, não uma estatística oficial: só entram casos com notícia associada.</p>
+    <p class="secsub">Um registo de notícias, não uma estatística oficial: só entram casos com notícia associada. O CNCS registou 5.797 incidentes até 14 de dezembro de 2026 (+~50% face a 2025, ransomware +41%; fonte: CNCS via Lusa), mas não publica a lista de entidades — este site cobre apenas os casos públicos.</p>
     <div class="method">
       <div class="panel"><h3>Confirmado</h3><p>A entidade, uma autoridade ou uma fonte primária confirmou publicamente o incidente.</p></div>
       <div class="panel"><h3>Por confirmar</h3><p>Alegação, reivindicação de grupo ou venda de dados sem confirmação pública da entidade. Está assinalado em cada cartão.</p></div>
@@ -192,6 +206,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   incidents=d.incidents||[];
   const confirmed=incidents.filter(i=>i.status==='confirmado').length;
   $('total').textContent=incidents.length;
+  $('cncsTotal').textContent=incidents.length+' casos';
   $('confirmed').textContent=confirmed;
   $('unconfirmed').textContent=incidents.length-confirmed;
   $('confirmedPct').textContent=incidents.length?Math.round(confirmed/incidents.length*100)+'% do total':'';
