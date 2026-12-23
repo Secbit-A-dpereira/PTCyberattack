@@ -9,16 +9,16 @@
 <link rel="canonical" href="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="PTCyberattack — 67 ciberataques em Portugal em 2026">
-<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 67 casos, por setor, com notícias associadas. Por Daniel Pereira.">
+<meta property="og:title" content="PTCyberattack — 68 ciberataques em Portugal em 2026">
+<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 68 casos, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — 67 casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — 68 casos registados em Portugal em 2026">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PTCyberattack — 67 ciberataques em Portugal em 2026">
+<meta name="twitter:title" content="PTCyberattack — 68 ciberataques em Portugal em 2026">
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
@@ -79,7 +79,16 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card p{color:var(--muted);margin:0 0 14px}
 .source{font-weight:700;text-decoration:none}.source:hover{text-decoration:underline}
 .empty{border:1px dashed var(--border);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted)}
-.method{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.base{margin-top:14px;border-top:1px solid var(--border);padding-top:12px}
+.base .bhead{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:800}
+.base .btotal{font-size:22px;font-weight:900;letter-spacing:-.02em;margin:4px 0}
+.base .bnote{color:var(--muted);font-size:13px;margin:4px 0}
+.base details{margin-top:8px}.base summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:14px}
+.base ul{list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.base li{position:relative;padding:0 0 12px 10px;font-size:13.5px;color:var(--muted)}
+.base li::before{content:'';position:absolute;left:-20px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--accent2)}
+.base li b{color:var(--text)}.base li .bprice{color:var(--ok);font-weight:800}
 .method .panel p{color:var(--muted);margin:0}
 footer{border-top:1px solid var(--border);margin-top:54px;padding:30px 0 44px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
@@ -96,7 +105,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   <div class="hero">
     <div class="eyebrow">Portugal · 2026 · Registo público</div>
     <h1>Quantos ciberataques sofreram entidades portuguesas em <span class="grad">2026?</span></h1>
-    <p class="lede">Quantidade, setor e notícias associadas — cada caso com fonte ligada e distinção clara entre o que está confirmado e o que é apenas alegação ou reivindicação sem confirmação pública.</p>
+    <p class="lede">Quantidade, setor e notícias associadas — e, nas entidades públicas, quanto contrataram em cibersegurança no Portal BASE. Cada caso com fonte ligada e distinção clara entre o que está confirmado e o que é apenas alegação ou reivindicação sem confirmação pública.</p>
     <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span id="updated">A carregar dados…</span></div></div>
   </div>
 </header>
@@ -153,6 +162,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <div class="method">
       <div class="panel"><h3>Confirmado</h3><p>A entidade, uma autoridade ou uma fonte primária confirmou publicamente o incidente.</p></div>
       <div class="panel"><h3>Por confirmar</h3><p>Alegação, reivindicação de grupo ou venda de dados sem confirmação pública da entidade. Está assinalado em cada cartão.</p></div>
+      <div class="panel"><h3>Contratos BASE.gov</h3><p>Nas entidades públicas, cada cartão mostra os contratos de cibersegurança celebrados em 2023–2026 no Portal BASE (IMPIC): total, timeline de compras, fornecedor e link de cada contrato. São <b>preços contratuais</b> (em regra sem IVA), não despesa paga nem anualizada — contratos plurianuais contam inteiros no ano de celebração. Só entra o núcleo cyber explícito no objeto do contrato; segurança dentro de contratos IT genéricos escapa, por isso os totais subestimam. Entidades privadas não têm dados públicos de contratação. Contexto, não prova de eficácia nem de causa do ataque.</p></div>
       <div class="panel"><h3>Atualização</h3><p>Os dados vivem em <a href="data.json">data.json</a> e são revistos diariamente à procura de casos novos nas notícias. Correções são bem-vindas.</p></div>
     </div>
   </section>
@@ -175,12 +185,22 @@ let incidents=[], activeMonth='';
 function fill(id,vals){[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;$(id).appendChild(o)})}
 function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
 
+const eur=v=>v.toLocaleString('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+function baseBlock(i){
+  const b=i.baseGov; if(!b) return '';
+  if(b.status!=='publico') return `<div class="base"><div class="bhead">Portal BASE</div><p class="bnote">${esc(b.note||'Sem dados públicos de contratação.')}</p></div>`;
+  const head=`<div class="base"><div class="bhead">Contratos cyber no Portal BASE · ${esc(b.period)}</div>`;
+  if(!b.count) return head+`<p class="bnote">Sem contratos de cibersegurança explícitos identificados para ${esc(b.baseEntity)} (NIPC ${esc(b.nipc)}) em ${esc(b.period)}.${b.note?' '+esc(b.note):''}</p></div>`;
+  const items=b.contracts.map(c=>`<li><b>${esc(c.date)}</b> · <span class="bprice">${eur(c.price)}</span><br>${esc(c.object)}<br><span>${esc(c.supplier)}</span> · <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">BASE ↗</a></li>`).join('');
+  return head+`<div class="btotal">${eur(b.total)}</div><p class="bnote">${b.count} ${b.count===1?'contrato':'contratos'} · ${esc(b.baseEntity)} · NIPC ${esc(b.nipc)} · preço contratual, não despesa paga.${b.note?' '+esc(b.note):''}</p><details><summary>Timeline de compras (${b.count})</summary><ul>${items}</ul></details></div>`;
+}
 function card(i){
   const ok=i.status==='confirmado';
   return `<article class="card${ok?'':' unconfirmed'}">
     <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
     <h4>${esc(i.entity)}</h4><p>${esc(i.summary)}</p>
     ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}
+    ${baseBlock(i)}
   </article>`;
 }
 

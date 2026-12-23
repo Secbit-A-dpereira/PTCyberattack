@@ -1,8 +1,8 @@
 {
   "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
   "year": 2026,
-  "updatedAt": "2026-12-22T10:28:23Z",
-  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 67 incidentes",
+  "updatedAt": "2026-12-23T07:52:44Z",
+  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 68 incidentes",
   "incidents": [
     {
       "id": 1,
@@ -14,7 +14,16 @@
       "status": "confirmado",
       "summary": "«Incidente cibernético complexo»: serviços e site em baixo durante semanas, prazos suspensos com efeito retroativo.",
       "sourceName": "Sábado",
-      "sourceUrl": "https://www.sabado.pt/portugal/detalhe/camara-da-guarda-com-varios-servicos-bloqueados-apos-incidente-cibernetico-complexo"
+      "sourceUrl": "https://www.sabado.pt/portugal/detalhe/camara-da-guarda-com-varios-servicos-bloqueados-apos-incidente-cibernetico-complexo",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501131140",
+        "baseEntity": "Município da Guarda",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 2,
@@ -26,7 +35,11 @@
       "status": "confirmado",
       "summary": "Ransomware do grupo SafePay; dados de trabalhadores, atas e contratos publicados na dark web.",
       "sourceName": "ECO",
-      "sourceUrl": "https://eco.sapo.pt/2026/04/16/ciberataque-expoe-contratos-e-dados-da-navigator-na-dark-web/"
+      "sourceUrl": "https://eco.sapo.pt/2026/04/16/ciberataque-expoe-contratos-e-dados-da-navigator-na-dark-web/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 3,
@@ -38,7 +51,11 @@
       "status": "por_confirmar",
       "summary": "«Boogeyman» publicou num fórum 468 mil emails, nomes, telefones e números de seguimento. Os CTT não confirmaram.",
       "sourceName": "Have I Been Pwned",
-      "sourceUrl": "https://haveibeenpwned.com/breach/CTT"
+      "sourceUrl": "https://haveibeenpwned.com/breach/CTT",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 4,
@@ -50,7 +67,11 @@
       "status": "confirmado",
       "summary": "Ataque à Instructure, dona da plataforma Canvas; o ShinyHunters reivindicou 275 milhões de utilizadores e voltou a atacar a 7 mai. A escola notificou a CNPD.",
       "sourceName": "Executive Digest",
-      "sourceUrl": "https://executivedigest.sapo.pt/?p=760604"
+      "sourceUrl": "https://executivedigest.sapo.pt/?p=760604",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 5,
@@ -62,7 +83,11 @@
       "status": "confirmado",
       "summary": "Atingido pelo mesmo ataque à plataforma Canvas da Instructure; notificou a CNPD.",
       "sourceName": "Executive Digest",
-      "sourceUrl": "https://executivedigest.sapo.pt/?p=760604"
+      "sourceUrl": "https://executivedigest.sapo.pt/?p=760604",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 6,
@@ -74,7 +99,24 @@
       "status": "confirmado",
       "summary": "Ataque ao final da tarde de uma terça-feira bloqueou todos os serviços municipais dependentes de informática; comunicado ao CNCS e à CNPD, queixa à PJ.",
       "sourceName": "Diário As Beiras (Lusa)",
-      "sourceUrl": "https://critecnow.com/diariobeiras/camara-de-oliveira-do-hospital-alvo-de-ataque-informatico/"
+      "sourceUrl": "https://critecnow.com/diariobeiras/camara-de-oliveira-do-hospital-alvo-de-ataque-informatico/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "506818829",
+        "baseEntity": "Município de Oliveira do Hospital",
+        "period": "2023–2026",
+        "total": 19890.0,
+        "count": 1,
+        "contracts": [
+          {
+            "date": "2023-08-07",
+            "price": 19890.0,
+            "supplier": "Proxsys Solutions, Lda",
+            "object": "Aquisição de equipamento de Firewall e Switching, com suporte técnico por 3 anos, e respetivos serviços de implementação.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10177499"
+          }
+        ]
+      }
     },
     {
       "id": 7,
@@ -86,7 +128,249 @@
       "status": "confirmado",
       "summary": "Credenciais antigas de um médico da ULS Alto Minho usadas para aceder a dados de mais de 100 mil utentes, incluindo crianças. A PJ suspeita do uso de IA.",
       "sourceName": "Renascença",
-      "sourceUrl": "https://rr.pt/noticia/pais/2026/05/25/roubados-dados-de-mais-de-100-mil-utentes-do-sns-diz-judiciaria/472104/"
+      "sourceUrl": "https://rr.pt/noticia/pais/2026/05/25/roubados-dados-de-mais-de-100-mil-utentes-do-sns-diz-judiciaria/472104/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "509540716",
+        "baseEntity": "SPMS — Serviços Partilhados do Ministério da Saúde, EPE",
+        "period": "2023–2026",
+        "total": 15460958.97,
+        "count": 33,
+        "contracts": [
+          {
+            "date": "2026-08-24",
+            "price": 20130.39,
+            "supplier": "VisionWare - Sistemas de Informação, SA ",
+            "object": "Serviços para evolução da solução MISP (MALWARE INFORMATION SHARING PLATFORM) no âmbito do Pilar 1 - Reforma e Modernização da Rede de Dados da Saúde (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15534676"
+          },
+          {
+            "date": "2026-08-06",
+            "price": 408380.54,
+            "supplier": "Shore Spun Lda",
+            "object": "Serviços de gestão de projeto para a Unidade de Cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15488117"
+          },
+          {
+            "date": "2026-07-07",
+            "price": 360002.97,
+            "supplier": "IDW - Consultoria em Serviços de Informação, Lda",
+            "object": "Serviços para implementação de projetos de GOVERNANCE, RISK E COMPLIANCE (GRC) de segurança da informação",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15258349"
+          },
+          {
+            "date": "2026-04-14",
+            "price": 5887664.0,
+            "supplier": "Paldata, S.A.",
+            "object": "Aquisição de equipamento de reforço da cibersegurança perimetral para as Unidades Locais de Saúde do SNS – Pilar 1 – Reforma e Modernização da Rede de Dados da Saúde (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14541139"
+          },
+          {
+            "date": "2026-02-10",
+            "price": 207570.0,
+            "supplier": "Integrity SA",
+            "object": "Serviços de consultoria especializada para conformidade e certificação ISO27001 e Quadro Nacional de Referência para a Cibersegurança – Pilar 1 (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14935816"
+          },
+          {
+            "date": "2025-11-25",
+            "price": 19500.0,
+            "supplier": "RiskSight",
+            "object": "Serviços para criação e execução de exercício de Cibersegurança – Pilar 1 (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11998551"
+          },
+          {
+            "date": "2025-09-05",
+            "price": 24900.0,
+            "supplier": "KPMG Advisory - Consultores de Gestão, S.A.",
+            "object": "Serviços de Benchmarking de Cibersegurança no Setor Da Saúde - Pilar 1 - Reforma e Modernização da Rede de Dados (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11687084"
+          },
+          {
+            "date": "2025-08-26",
+            "price": 465855.0,
+            "supplier": "REDSHIFT CONSULTING",
+            "object": "Serviços SOC no âmbito da rede de informação da saúde (RIS) next generation (NXG)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11673523"
+          },
+          {
+            "date": "2025-06-30",
+            "price": 59999.8,
+            "supplier": "BRAVANTIC, SA",
+            "object": "Serviços de manutenção de ferramentas de segurança de conjunto de Firewalls do centro de processamento de dados da SPMS, EPE - Lote 1 - Licenciamento",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11547741"
+          },
+          {
+            "date": "2025-06-30",
+            "price": 159300.0,
+            "supplier": "BRAVANTIC, SA",
+            "object": "Serviços de manutenção de ferramentas de segurança de conjunto de Firewalls do centro de processamento de dados da SPMS, EPE - Lote 2 - Manutenção",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11547785"
+          },
+          {
+            "date": "2025-06-24",
+            "price": 2908000.0,
+            "supplier": "Integrated Inspiring Solutions, Unipessoal Lda.",
+            "object": "Aquisição de firewalls e soluções de segurança avançada para proteção e gestão de tráfego de rede para o pilar 1 – Reforma e Modernização da Rede de Dados da Saúde [PRR] - Lote 1 - Aquisição de Clusters Firewall Data Center",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11533508"
+          },
+          {
+            "date": "2025-06-24",
+            "price": 319345.0,
+            "supplier": "Integrated Inspiring Solutions, Unipessoal Lda.",
+            "object": "Aquisição de firewalls e soluções de segurança avançada para proteção e gestão de tráfego de rede para o pilar 1 – Reforma e Modernização da Rede de Dados da Saúde [PRR] - Lote 2 - Aquisição de Clusters Firewall de Serviços VPN´S",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11533714"
+          },
+          {
+            "date": "2025-04-28",
+            "price": 2598986.01,
+            "supplier": "Paldata, SA",
+            "object": "Aquisição de firewalls e soluções de segurança avançada para proteção e gestão de tráfego de rede para o pilar 1 – Reforma e Modernização da Rede de Dados da Saúde (PRR) - Lote 3 - Aquisição de Clusters Firewall de Perímetro",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11385988"
+          },
+          {
+            "date": "2025-04-28",
+            "price": 581874.0,
+            "supplier": "Paldata, SA",
+            "object": "Aquisição de firewalls e soluções de segurança avançada para proteção e gestão de tráfego de rede para o pilar 1 – Reforma e Modernização da Rede de Dados da Saúde (PRR) - Lote 4 - Firewalls de serviços de gestão",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11386221"
+          },
+          {
+            "date": "2025-03-09",
+            "price": 86091.42,
+            "supplier": "REDSHIFT CONSULTING",
+            "object": "Serviços para assegurar a continuidade dos serviços de operação SOC",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11281442"
+          },
+          {
+            "date": "2025-01-27",
+            "price": 72360.0,
+            "supplier": "Ethiack, Lda",
+            "object": "Serviços de testes de intrusão e análises de segurança para o pilar 1 - Reforma e Modernização da Rede de Dados (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11195574"
+          },
+          {
+            "date": "2024-11-28",
+            "price": 43045.71,
+            "supplier": "REDSHIFT CONSULTING, Lda",
+            "object": "Serviços de continuidade de operação de segurança (SOC)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11062796"
+          },
+          {
+            "date": "2024-11-04",
+            "price": 12480.0,
+            "supplier": "SGS/International Certification Services - serviços Inte. Certificação, Lda",
+            "object": "Serviços de certificação para obtenção do Selo de Maturidade Digital em Cibersegurança no nível ouro (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11015981"
+          },
+          {
+            "date": "2024-09-23",
+            "price": 95216.0,
+            "supplier": "Integer Consulting, S.A.",
+            "object": "Serviços de desenvolvimento para o produto VACINAS 2.0 para o Pilar 3 - Reforma dos SI disponibilizados ao profissional (PRR) - Lote 1 - Serviços de Consultor de Cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10947970"
+          },
+          {
+            "date": "2024-07-30",
+            "price": 92889.7,
+            "supplier": "Winning Lda",
+            "object": "Serviços de Engenharia de Cibersegurança – Ciclo de desenvolvimento seguro de software / testes de segurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10857366"
+          },
+          {
+            "date": "2024-07-30",
+            "price": 151096.0,
+            "supplier": "Winning Lda",
+            "object": "Serviços para implementação de projetos técnicos transversais - Cibersegurança - Lote 1 - Especialista de IAM/PAM",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10857915"
+          },
+          {
+            "date": "2024-07-30",
+            "price": 151096.0,
+            "supplier": "Winning Lda",
+            "object": "Serviços para implementação de projetos técnicos transversais - Cibersegurança - Lote 2 - Especialista de Cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10857987"
+          },
+          {
+            "date": "2024-07-29",
+            "price": 59272.11,
+            "supplier": "Fujitsu Technology Solutions, Lda",
+            "object": "Serviços técnicos especializados para produção de conteúdos digitais para programa de formação em cibersegurança e segurança da informação (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10861357"
+          },
+          {
+            "date": "2024-07-05",
+            "price": 80012.2,
+            "supplier": "iNTEGRITY SA",
+            "object": "Serviços de consultoria de conformidade e risco de Cibersegurança - Documentação e procedimentos / auditorias",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10839459"
+          },
+          {
+            "date": "2024-04-29",
+            "price": 65961.49,
+            "supplier": "Cloudcomputing, Lda.",
+            "object": "Serviços de apoio ao projeto de Gestão de Identidades e Acesso (IAM), bem como a análise de requisitos de uma Solução de Segurança de Acessos Privilegiados (PAM) (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10706960"
+          },
+          {
+            "date": "2024-04-29",
+            "price": 213950.0,
+            "supplier": "BRAVANTIC, SA",
+            "object": "Aq de Solução de Segurança de Perímetro para o Centro de Processamento de Dados para o Pilar 1 - Reforma E Modernização Da Rede De Dados Da Saúde (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10787523"
+          },
+          {
+            "date": "2024-04-14",
+            "price": 48750.0,
+            "supplier": "BRAVANTIC EVOLVING TECHNOLOGY, SA",
+            "object": "Aquisição de licenciamento/ manutenção de ferramentas de segurança de conjunto de firewalls do centro de dados da SPMS EPE",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10682078"
+          },
+          {
+            "date": "2024-04-14",
+            "price": 86091.43,
+            "supplier": "REDSHIFT CONSULTING, LDA",
+            "object": "Serviços de operação e segurança (SOC)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10682074"
+          },
+          {
+            "date": "2024-02-28",
+            "price": 18905.6,
+            "supplier": "NOS COMUNICAÇÕES, S.A..",
+            "object": "Serviços para a execução do projeto \"Unidade Central de Rastreios\" no âmbito do Pilar 2 - Reforma dos SI disponibilizados ao Cidadão (PRR) - Lote 3 - Perfil Consultor Cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10710124"
+          },
+          {
+            "date": "2023-11-03",
+            "price": 19550.0,
+            "supplier": "Paradigma Resiliente",
+            "object": "Serviços de Resposta e Apoio à Recuperação de Incidentes de Cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10338352"
+          },
+          {
+            "date": "2023-10-24",
+            "price": 19649.0,
+            "supplier": "CyberSafe, Lda",
+            "object": "Serviços de Consultor de Cibersegurança e Conformidade",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10337604"
+          },
+          {
+            "date": "2023-08-29",
+            "price": 83085.88,
+            "supplier": "INDRA III SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO PORTUGAL, UNIPESSOAL LDA.,",
+            "object": "Serviços para o projeto de evolução tecnológica e funcional do ECO@SAÚDE | Pilar 4 - Reforma dos SI dos Registos Nacionais (PRR) -Lote 1 - Serviços de Análise Funcional, Cibersegurança e Arquitetura",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10229934"
+          },
+          {
+            "date": "2023-05-22",
+            "price": 39948.72,
+            "supplier": "IGNIT PEOPLE , S.A.",
+            "object": "Serviços de desenvolvimento aplicacional para o Projeto APP SNS 24 do Pilar 2 - Reforma dos SI disponibilizados ao cidadão - Lote 3 - Consultor Cibersegurança (PRR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10080885"
+          }
+        ],
+        "note": "A SPMS compra para todo o SNS: parte da despesa não é só para si."
+      }
     },
     {
       "id": 8,
@@ -98,7 +382,11 @@
       "status": "por_confirmar",
       "summary": "Dados de 364 mil clientes postos à venda; sem confirmação da empresa.",
       "sourceName": "Pplware",
-      "sourceUrl": "https://pplware.sapo.pt/?p=1120775"
+      "sourceUrl": "https://pplware.sapo.pt/?p=1120775",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 9,
@@ -110,7 +398,16 @@
       "status": "confirmado",
       "summary": "Ransomware. Comunicações fixas e móveis em baixo; sistemas reconstruídos a partir de cópias de segurança.",
       "sourceName": "Voz da Planície",
-      "sourceUrl": "https://www.vozdaplanicie.pt/index.php/noticias/camara-municipal-de-serpa-alvo-de-ataque-informatico"
+      "sourceUrl": "https://www.vozdaplanicie.pt/index.php/noticias/camara-municipal-de-serpa-alvo-de-ataque-informatico",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501112049",
+        "baseEntity": "Município de Serpa",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 10,
@@ -122,7 +419,11 @@
       "status": "confirmado",
       "summary": "Ataque no fim de semana, detetado a 8 jun; consultas externas afetadas. O grupo Qilin reivindicou a 16 jun.",
       "sourceName": "Observador",
-      "sourceUrl": "https://observador.pt/2026/06/09/santa-casa-da-misericordia-de-santo-tirso-alvo-de-ciberataque-no-fim-de-semana/"
+      "sourceUrl": "https://observador.pt/2026/06/09/santa-casa-da-misericordia-de-santo-tirso-alvo-de-ciberataque-no-fim-de-semana/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 11,
@@ -134,7 +435,11 @@
       "status": "por_confirmar",
       "summary": "O grupo Nova listou a empresa de engenharia e construção no seu site de fugas, alegando cerca de 10 GB de dados internos. Sem confirmação pública da empresa.",
       "sourceName": "DeXpose",
-      "sourceUrl": "https://www.dexpose.io/nova-ransomware-attack-on-lp-group-in-portugal/"
+      "sourceUrl": "https://www.dexpose.io/nova-ransomware-attack-on-lp-group-in-portugal/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 12,
@@ -146,7 +451,59 @@
       "status": "confirmado",
       "summary": "Ransomware nos sistemas internos, reivindicado pelo The Gentlemen a 16 jul. A empresa avisou de cópia provável de dados de titulares de passe; o serviço continuou.",
       "sourceName": "Renascença",
-      "sourceUrl": "https://rr.pt/noticia/pais/2026/07/17/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/478692/"
+      "sourceUrl": "https://rr.pt/noticia/pais/2026/07/17/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/478692/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "503671320",
+        "baseEntity": "Metro Mondego, SA",
+        "period": "2023–2026",
+        "total": 129640.27,
+        "count": 6,
+        "contracts": [
+          {
+            "date": "2026-12-15",
+            "price": 23775.0,
+            "supplier": "Reload - Consultoria Informática Unipessoal, Lda",
+            "object": "Consultoria para recuperação de incidente de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16123997"
+          },
+          {
+            "date": "2026-12-15",
+            "price": 9315.27,
+            "supplier": "Reload - Consultoria Informática Unipessoal, Lda",
+            "object": "Licenciamento de software Endpoint Detection and Response (EDR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16124020"
+          },
+          {
+            "date": "2026-05-22",
+            "price": 9320.0,
+            "supplier": "ESPECTRO - Sistemas de Informação, S.A.",
+            "object": "Aquisição de equipamentos de firewall e equipamentos de rede para o centro de dados de recurso da rede corporativa da MM a instalar em Coimbra B",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14993842"
+          },
+          {
+            "date": "2025-12-26",
+            "price": 19990.0,
+            "supplier": "GRAMICODIGO, LDA.",
+            "object": "Renovação de licença de plataforma de monitorização de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12213115"
+          },
+          {
+            "date": "2025-12-14",
+            "price": 47250.0,
+            "supplier": "Reload - Consultoria Informática Unipessoal, Lda",
+            "object": "Consultoria para avaliação de maturidade e revisão de avaliação de risco e de plano de cibersegurança à luz da diretiva NIS2",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12127816"
+          },
+          {
+            "date": "2024-10-21",
+            "price": 19990.0,
+            "supplier": "GRAMICODIGO, LDA.",
+            "object": "Aquisição e implementação de plataforma de monitorização de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10983367"
+          }
+        ]
+      }
     },
     {
       "id": 13,
@@ -158,7 +515,11 @@
       "status": "confirmado",
       "summary": "Token npm roubado da máquina de um programador; versões 8.14.0 a 8.20.0 publicadas com infostealer (cerca de 1.479 downloads).",
       "sourceName": "jscrambler (post-mortem)",
-      "sourceUrl": "https://jscrambler.com/blog/security-incident-postmortem-jscrambler/"
+      "sourceUrl": "https://jscrambler.com/blog/security-incident-postmortem-jscrambler/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 14,
@@ -170,7 +531,59 @@
       "status": "confirmado",
       "summary": "Acesso externo indevido durante a noite; email e comunicações em baixo.",
       "sourceName": "Renascença",
-      "sourceUrl": "https://rr.pt/noticia/pais/2026/07/20/ataque-informatico-deixa-servicos-da-ccdr-algarve-temporariamente-indisponiveis/478992/"
+      "sourceUrl": "https://rr.pt/noticia/pais/2026/07/20/ataque-informatico-deixa-servicos-da-ccdr-algarve-temporariamente-indisponiveis/478992/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "517638827",
+        "baseEntity": "CCDR Algarve, IP",
+        "period": "2023–2026",
+        "total": 352203.17,
+        "count": 6,
+        "contracts": [
+          {
+            "date": "2026-11-19",
+            "price": 193179.69,
+            "supplier": "Visualforma - Tecnologias de Informação, SA",
+            "object": "ConcursoPublico_06_CCDRAlgarve_2026 - Aquisição de soluções de armazenamento, backup e autenticação multifator para reforço da resiliência e cibersegurança da infraestrutura tecnológica da CCDR Algarve, I.P.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15982575"
+          },
+          {
+            "date": "2026-09-16",
+            "price": 18750.0,
+            "supplier": "Visualforma - Tecnologias de Informação, S.A.",
+            "object": "AD_23_CCDRAlgarve_2026 - Aquisição de serviços técnicos especializados de recuperação de ciberataque",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15626337"
+          },
+          {
+            "date": "2025-11-05",
+            "price": 8014.5,
+            "supplier": "Visualforma Tecnologia de Informação S.A.",
+            "object": "CP_10_CCDRAlgarve_2025 - Aquisição de Solução de Segurança XDR para Endpoints e Microsoft 365",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11902243"
+          },
+          {
+            "date": "2025-11-04",
+            "price": 31904.04,
+            "supplier": "Algardata, SA",
+            "object": "CP_10_CCDRAlgarve_2025 - Aquisição de Solução de Segurança XDR para Endpoints e Microsoft 365",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11902357"
+          },
+          {
+            "date": "2025-10-01",
+            "price": 33000.0,
+            "supplier": "IPPS-IUL",
+            "object": "Formação \"Competências Digitais em Tecnologias Emergentes - Inteligência Artificial (IA) e Cibersegurança\" - IPPS-Iscte",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14063609"
+          },
+          {
+            "date": "2024-12-30",
+            "price": 67354.94,
+            "supplier": "BRAVANTIC EVOLVING TECHNOGY, SA",
+            "object": "CP_15_CCDRAlgarve_2024 - Aquisição de Firewalls Redundantes (HA) e Solução de Segurança para Endpoints",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11118748"
+          }
+        ]
+      }
     },
     {
       "id": 15,
@@ -182,7 +595,52 @@
       "status": "confirmado",
       "summary": "Ransomware com exfiltração de emails e de pelo menos uma base de dados; anunciado a 29 jul.",
       "sourceName": "RTP",
-      "sourceUrl": "https://www.rtp.pt/noticias/economia/equipa-de-resposta-a-incidentes-de-ciberseguranca-notificada-a-20-julho-de-ocorrencia-na-universidade-de-aveiro_n1756821"
+      "sourceUrl": "https://www.rtp.pt/noticias/economia/equipa-de-resposta-a-incidentes-de-ciberseguranca-notificada-a-20-julho-de-ocorrencia-na-universidade-de-aveiro_n1756821",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501461108",
+        "baseEntity": "Universidade de Aveiro",
+        "period": "2023–2026",
+        "total": 302655.19,
+        "count": 5,
+        "contracts": [
+          {
+            "date": "2026-09-07",
+            "price": 7286.86,
+            "supplier": "HENRIQUE JOSÉ CONDE DIAS",
+            "object": "Avaliação de Maturidade e Diagnóstico em Cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589827"
+          },
+          {
+            "date": "2026-08-05",
+            "price": 62355.0,
+            "supplier": "RIS 2048 - Sistemas Informáticos e Comunicações, S.A",
+            "object": "Aquisição urgente de licenciamento de plataforma EDR (500 endpoints) e serviços geridos de deteção e resposta a incidentes de cibersegurança (MDR 24/7/365) para a Universidade de Aveiro",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15458962"
+          },
+          {
+            "date": "2025-11-13",
+            "price": 49360.0,
+            "supplier": "MATCH PROFILER LDA",
+            "object": "Consulta Prévia para a Aquisição de serviços de consultoria para a manutenção conjunta das Normas ISO 20000 e NP 4552 e implementação da Norma NIS2 na Universidade de Aveiro",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11945699"
+          },
+          {
+            "date": "2023-06-22",
+            "price": 32420.0,
+            "supplier": "RedShift Consulting, Lda",
+            "object": "Serviços especializados de Consultoria para Estruturação e Operacionalização de Laboratório de Cibersegurança no âmbito no âmbito da Operação SAMA2020/CYBERLAB com a referência POCI-05-5762-FSE-000334",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10092449"
+          },
+          {
+            "date": "2023-03-22",
+            "price": 151233.33,
+            "supplier": "CybExer Technologies OÜ",
+            "object": "Aquisição da infraestrutura tecnológica e organizativa para capacitar as IES do consórcio (UA, UP e UTAD) para a realização de exercícios de validação e treino na área da cibersegurança, no âmbito da Operação SAMA2020 - Cyberlab - POCI-05-5762-FSE-000334.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=9951270"
+          }
+        ]
+      }
     },
     {
       "id": 16,
@@ -194,7 +652,88 @@
       "status": "confirmado",
       "summary": "Ataque «de elevada complexidade» a 13 empresas do grupo, confirmado a 4 ago. Abastecimento de água não afetado.",
       "sourceName": "Renascença",
-      "sourceUrl": "https://rr.pt/noticia/pais/2026/08/04/aguas-de-portugal-alvo-de-ciberataque-de-elevada-complexidade/480625/"
+      "sourceUrl": "https://rr.pt/noticia/pais/2026/08/04/aguas-de-portugal-alvo-de-ciberataque-de-elevada-complexidade/480625/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "503093742",
+        "baseEntity": "AdP — Águas de Portugal, SGPS, SA",
+        "period": "2023–2026",
+        "total": 460585.04,
+        "count": 10,
+        "contracts": [
+          {
+            "date": "2026-10-16",
+            "price": 196089.89,
+            "supplier": "Fujitsu Technology Solutions, Lda",
+            "object": "2025_014CLPQ Aquisição de software SIEM (System Information Event Manager) e serviços de SOC (Security Operational Center) para as empresas do Grupo Águas de Portugal.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15789706"
+          },
+          {
+            "date": "2026-10-12",
+            "price": 144000.0,
+            "supplier": "Reload - Consultoria Informática Unipessoal, Lda",
+            "object": "2026_070AM  Aquisição Urgente de Serviços de Deteção e Resposta a Incidentes de Cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15756778"
+          },
+          {
+            "date": "2026-08-12",
+            "price": 14989.46,
+            "supplier": "CyberSafe",
+            "object": "2026_031AD Aquisição de serviços de Auditoria de Vulnerabilidade, Intrusão Interna e Externa e Campanhas de Phishing.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15487965"
+          },
+          {
+            "date": "2026-01-17",
+            "price": 9755.83,
+            "supplier": "ORAMIX - SISTEMAS DE INFORMAÇÃO, SA",
+            "object": "2025_046PR - Aquisição de serviços para a implementação da conformidade com a Diretiva Europeia NIS2",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12663483"
+          },
+          {
+            "date": "2026-01-07",
+            "price": 15850.0,
+            "supplier": "MEO-Serviços de Comunicações e Multimédia, S.A.",
+            "object": "2025_091AD - Aquisição de Serviços de Acessos Internet e de Proteção Anti-DDoS",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12459561"
+          },
+          {
+            "date": "2025-06-06",
+            "price": 3407.4,
+            "supplier": "Partneeroad Unipessoal, Lda",
+            "object": "2025_029CP - Aquisição de Serviços de Monitorização de Segurança Contínua",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11488240"
+          },
+          {
+            "date": "2025-02-05",
+            "price": 14950.0,
+            "supplier": "CONNECTING - PROJECTOS E CONSULTORIA LDA",
+            "object": "2024_020AD Aquisição de serviços de Auditoria de Vulnerabilidade, Intrusão Interna e Externa e Campanhas de Phishing",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11211396"
+          },
+          {
+            "date": "2024-02-19",
+            "price": 19750.0,
+            "supplier": "Partneeroad Unipessoal, Lda",
+            "object": "2023_147PR - Aquisição de serviços de monitorização de segurança contínua",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10567875"
+          },
+          {
+            "date": "2024-02-05",
+            "price": 23899.46,
+            "supplier": "APCER - Associação Portuguesa de Certificação",
+            "object": "2023_129PR - Aquisição de Serviços de Auditoria de 3.ª parte para as Normas NP EN ISO 9001:2015, NP EN ISO 14001:2015, ISO 45001:2019, SA 8000:2014, NP 4552:2022 e ISO/IEC 27001:2022",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10541163"
+          },
+          {
+            "date": "2023-09-12",
+            "price": 17893.0,
+            "supplier": "CONNECTING - PROJECTOS E CONSULTORIA LDA",
+            "object": "2023_079PR - Aquisição de serviços de apoio para a certificação na Norma 27001 – Gestão de Segurança da Informação e implementação das medidas do Centro Nacional de Segurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10238079"
+          }
+        ],
+        "note": "Holding do grupo: contratos podem abranger empresas do Grupo Águas de Portugal."
+      }
     },
     {
       "id": 17,
@@ -206,7 +745,16 @@
       "status": "por_confirmar",
       "summary": "O grupo Panzer alegou ter roubado 45 GB de dados ao organismo de estatísticas da educação e ameaçou publicá-los. Sem confirmação oficial.",
       "sourceName": "SOCRadar",
-      "sourceUrl": "https://socradar.io/data-breach/directorate-general-for-education-panzer-2026/"
+      "sourceUrl": "https://socradar.io/data-breach/directorate-general-for-education-panzer-2026/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "600084906",
+        "baseEntity": "Direção-Geral de Estatísticas da Educação e Ciência",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 18,
@@ -218,7 +766,11 @@
       "status": "confirmado",
       "summary": "DDoS em massa, com três vagas a 14 set. Sem intrusão nem acesso a dados de clientes.",
       "sourceName": "Renascença",
-      "sourceUrl": "https://rr.pt/noticia/pais/2026/09/14/meo-alvo-de-ataque-em-massa-sem-acesso-a-dados-de-clientes/485439/"
+      "sourceUrl": "https://rr.pt/noticia/pais/2026/09/14/meo-alvo-de-ataque-em-massa-sem-acesso-a-dados-de-clientes/485439/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 19,
@@ -230,7 +782,11 @@
       "status": "confirmado",
       "summary": "Anunciada a venda de 120 GB. A origem foi um servidor de desenvolvimento de um prestador contratado em 2025; dados não classificados e candidaturas.",
       "sourceName": "RTP",
-      "sourceUrl": "https://www.rtp.pt/noticias/pais/ciberataque-expoe-na-internet-dados-nao-classificados-das-secretas-portuguesas_n1770309"
+      "sourceUrl": "https://www.rtp.pt/noticias/pais/ciberataque-expoe-na-internet-dados-nao-classificados-das-secretas-portuguesas_n1770309",
+      "baseGov": {
+        "status": "sem_adjudicante",
+        "note": "SIRP sem adjudicante identificado no Portal BASE (serviços de informações)."
+      }
     },
     {
       "id": 20,
@@ -242,7 +798,31 @@
       "status": "confirmado",
       "summary": "Ataque no fim de semana; serviços municipais fechados até 21 out.",
       "sourceName": "Pplware",
-      "sourceUrl": "https://pplware.sapo.pt/?p=1148011"
+      "sourceUrl": "https://pplware.sapo.pt/?p=1148011",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501306269",
+        "baseEntity": "Município de Ovar",
+        "period": "2023–2026",
+        "total": 35100.0,
+        "count": 2,
+        "contracts": [
+          {
+            "date": "2026-02-12",
+            "price": 7500.0,
+            "supplier": "Associação Porto Business School",
+            "object": "Aquisição de serviços para \"Frequência da Formação Cibersegurança\"",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=13320420"
+          },
+          {
+            "date": "2023-08-04",
+            "price": 27600.0,
+            "supplier": "ORAMIX - SISTEMAS DE INFORMAÇÃO, S.A.",
+            "object": "Aquisição de serviços em Políticas de Segurança da Informação - Decreto-Lei 65/2021 de 30 de julho",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10225395"
+          }
+        ]
+      }
     },
     {
       "id": 21,
@@ -254,7 +834,16 @@
       "status": "confirmado",
       "summary": "Cópia de cerca de 60 mil registos de bombeiros: CC, NIF, Segurança Social, n.º de utente, carta, morada, fotografia e grupo sanguíneo. App suspensa.",
       "sourceName": "ECO",
-      "sourceUrl": "https://eco.sapo.pt/2026/10/24/piratas-informaticos-atacam-base-de-dados-dos-bombeiros-e-acedem-a-dados-pessoais/"
+      "sourceUrl": "https://eco.sapo.pt/2026/10/24/piratas-informaticos-atacam-base-de-dados-dos-bombeiros-e-acedem-a-dados-pessoais/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "600082490",
+        "baseEntity": "Autoridade Nacional de Emergência e Proteção Civil",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 22,
@@ -266,7 +855,11 @@
       "status": "confirmado",
       "summary": "Ataque através do prestador externo de refrigeração; três lojas com perdas de produtos.",
       "sourceName": "RTP",
-      "sourceUrl": "https://www.rtp.pt/noticias/pais/sete-lojas-do-intermarche-atingidas-por-ciberataque-em-portugal_n1776375"
+      "sourceUrl": "https://www.rtp.pt/noticias/pais/sete-lojas-do-intermarche-atingidas-por-ciberataque-em-portugal_n1776375",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 23,
@@ -278,7 +871,17 @@
       "status": "confirmado",
       "summary": "Telemóvel de Nuno Melo invadido e usado para enviar mensagens em seu nome. A Comissão para a Proteção de Dados pediu esclarecimentos ao Governo.",
       "sourceName": "Sábado",
-      "sourceUrl": "https://www.sabado.pt/portugal/detalhe/ministro-da-defesa-alvo-de-ataque-informatico-que-permitiu-enviar-mensagens-em-seu-nome"
+      "sourceUrl": "https://www.sabado.pt/portugal/detalhe/ministro-da-defesa-alvo-de-ataque-informatico-que-permitiu-enviar-mensagens-em-seu-nome",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "600014380",
+        "baseEntity": "Ministério da Defesa Nacional — Gabinete do Ministro",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": [],
+        "note": "Caso do telemóvel do ministro; adjudicante usado: Gabinete do Ministro."
+      }
     },
     {
       "id": 24,
@@ -290,7 +893,16 @@
       "status": "confirmado",
       "summary": "Mensagem depreciativa colocada no serviço online da Segurança Privada da PSP, na vaga de defacements do Gothic Panda.",
       "sourceName": "Pplware",
-      "sourceUrl": "https://pplware.sapo.pt/?p=1151194"
+      "sourceUrl": "https://pplware.sapo.pt/?p=1151194",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "600006662",
+        "baseEntity": "Polícia de Segurança Pública",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 25,
@@ -302,7 +914,31 @@
       "status": "confirmado",
       "summary": "Fotografias do site do instituto da habitação trocadas por um panda acampado.",
       "sourceName": "Pplware",
-      "sourceUrl": "https://pplware.sapo.pt/?p=1151194"
+      "sourceUrl": "https://pplware.sapo.pt/?p=1151194",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501460888",
+        "baseEntity": "Instituto da Habitação e da Reabilitação Urbana, IP",
+        "period": "2023–2026",
+        "total": 170179.85,
+        "count": 2,
+        "contracts": [
+          {
+            "date": "2025-02-14",
+            "price": 95800.0,
+            "supplier": "Pricewaterhouse/AG - Assessoria de Gestão, Lda.",
+            "object": "PC.107.2025.0000010 - Serviços de Investigação Forense e Auditoria de Segurança ao SI e Gestão de Dados",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11228315"
+          },
+          {
+            "date": "2025-01-28",
+            "price": 74379.85,
+            "supplier": "PROLOGIN-Produtos e Serviços,Lda.",
+            "object": "PC.107.2024.0001464 - Actualização infraestrutura segurança ¿ Firewalls",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11192839"
+          }
+        ]
+      }
     },
     {
       "id": 26,
@@ -314,7 +950,16 @@
       "status": "confirmado",
       "summary": "Contas de email da junta usadas para enviar a pais pedidos de pagamento fraudulentos.",
       "sourceName": "Braga TV",
-      "sourceUrl": "https://bragatv.pt/braga-contas-de-e-mail-da-junta-de-freguesia-de-adaufe-alvo-de-ataque-informatico/"
+      "sourceUrl": "https://bragatv.pt/braga-contas-de-e-mail-da-junta-de-freguesia-de-adaufe-alvo-de-ataque-informatico/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "507144775",
+        "baseEntity": "Freguesia de Adaúfe",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 27,
@@ -326,7 +971,38 @@
       "status": "confirmado",
       "summary": "Ataque noturno que afetou todos os sistemas informáticos do município; email e telefones fixos em baixo.",
       "sourceName": "Pplware",
-      "sourceUrl": "https://pplware.sapo.pt/?p=1151197"
+      "sourceUrl": "https://pplware.sapo.pt/?p=1151197",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501157280",
+        "baseEntity": "Município de Santa Maria da Feira",
+        "period": "2023–2026",
+        "total": 174435.63,
+        "count": 3,
+        "contracts": [
+          {
+            "date": "2026-09-22",
+            "price": 98970.0,
+            "supplier": "DIGIBÉRIA INFORMATION TECHNOLOGIES, S.A.",
+            "object": "Solução Integrada de Software FortiEbdpoint EDR Essentials, FortiManager e FortiAI SOCaaS para Cluster FortiGate",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15650983"
+          },
+          {
+            "date": "2025-07-31",
+            "price": 56190.9,
+            "supplier": "Proxsys Solutions Unipessoal, Lda",
+            "object": "Aquisição de Solução de Firewall para Datacenter Core e perímetro de Rede",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11617081"
+          },
+          {
+            "date": "2023-01-26",
+            "price": 19274.73,
+            "supplier": "Wavecom - Soluções Rádio, S.A.",
+            "object": "Aquisição de licenciamento checkpoint para Protecção de Endpoint e de dispositivos móveis - Checkpoint",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=9739783"
+          }
+        ]
+      }
     },
     {
       "id": 67,
@@ -338,7 +1014,11 @@
       "status": "por_confirmar",
       "summary": "O grupo Qilin listou a J. J. Louro Pereira (jjlouro.pt) no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.",
       "sourceName": "DeXpose",
-      "sourceUrl": "https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/"
+      "sourceUrl": "https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 28,
@@ -350,7 +1030,11 @@
       "status": "confirmado",
       "summary": "Dados de um grupo reduzido de clientes e prestadores: NIF, telefone, email e números de encomenda. Sem passwords nem pagamentos.",
       "sourceName": "Sábado",
-      "sourceUrl": "https://www.sabado.pt/dinheiro/amp/worten-alvo-de-ataque-informatico-dados-pessoais-de-clientes-afetados"
+      "sourceUrl": "https://www.sabado.pt/dinheiro/amp/worten-alvo-de-ataque-informatico-dados-pessoais-de-clientes-afetados",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 29,
@@ -362,7 +1046,73 @@
       "status": "confirmado",
       "summary": "Cópia de dados de clientes a partir de formulários online: nome, morada, telefone, NIF, CC e IBAN.",
       "sourceName": "Público",
-      "sourceUrl": "https://www.publico.pt/2026/11/12/sociedade/noticia/ataque-informatico-smas-sintra-divulga-dados-clientes-2194681"
+      "sourceUrl": "https://www.publico.pt/2026/11/12/sociedade/noticia/ataque-informatico-smas-sintra-divulga-dados-clientes-2194681",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "680000054",
+        "baseEntity": "Serviços Municipalizados de Água e Saneamento de Sintra",
+        "period": "2023–2026",
+        "total": 784781.86,
+        "count": 8,
+        "contracts": [
+          {
+            "date": "2026-09-10",
+            "price": 18048.0,
+            "supplier": "ONI TELECOM-Infocomunicações, S.A.",
+            "object": "Ajuste Direto n.º 314/2026 - Aquisição de upgrade de serviços de comunicações de internet e e-mail + serviço DDoS.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15617346"
+          },
+          {
+            "date": "2026-06-23",
+            "price": 185817.6,
+            "supplier": "Onebase - Consultoria, Lda.",
+            "object": "Concurso Público n.º 22PF/2026 - Atualização da infraestrutura da web firewall e wi-fi sophos dos SMAS de Sintra (incluindo manutenção dos equipamentos de suporte à infraestrutura).",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15193904"
+          },
+          {
+            "date": "2026-06-02",
+            "price": 150679.9,
+            "supplier": "Tecnirede, Comunicação de Dados S. A.",
+            "object": "Concurso Público n.º15PF/2026 - Upgrade da plataforma firewall/check point \"5400 Next Generation\", para a \"SG9200 Plus\", com serviço de migração de dados, (incluído licenciamento Check Point e suporte aplicacional à infraestrutura pelo período de 36 meses).",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15182712"
+          },
+          {
+            "date": "2025-12-09",
+            "price": 48640.0,
+            "supplier": "Adyta, Lda.",
+            "object": "Consulta Prévia n.º 07CPr/2025 - Aquisição de serviços de cibersegurança.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12156913"
+          },
+          {
+            "date": "2024-09-10",
+            "price": 54144.0,
+            "supplier": "Onitelecom-Infocomunicações,S.A.",
+            "object": "Ajuste Direto n.º 314/2024 - Upgrade de serviços de internet, email + serviços DDoS.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915864"
+          },
+          {
+            "date": "2024-07-11",
+            "price": 187353.0,
+            "supplier": "Tecnirede, Comunicação de Dados S. A.",
+            "object": "Prestação de serviços de licenciamento/manutenção à Plataforma de Segurança da Rede Informática - Serviços SOC Sophos/Central Managed Detection and Response Complete dos SMAS de Sintra",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10868535"
+          },
+          {
+            "date": "2023-07-21",
+            "price": 65234.36,
+            "supplier": "One Base, Lda.",
+            "object": "Consulta Prévia n.º 10CPr/2023 - Aquisição de licenciamento e serviços de manutenção/assistência técnica à plataforma de segurança \"Sophos\", com o serviço de reforço \"Soc Sophos/Central managed detection and response complete\", dos SMAS de Sintra",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10155172"
+          },
+          {
+            "date": "2023-05-05",
+            "price": 74865.0,
+            "supplier": "STTEI, Lda",
+            "object": "Consulta Prévia n.º 17CPr/2022 - Prestação de serviços de manutenção e assistência técnica à plataforma de segurança perimétrica da rede informática - Sophos antivirus + Amtiransomware, Sophos mobile e Sophos UTMS Appliances.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=9982261"
+          }
+        ]
+      }
     },
     {
       "id": 61,
@@ -374,7 +1124,16 @@
       "status": "por_confirmar",
       "summary": "Uma transferência de mais de 20 mil euros saiu da conta da junta para uma conta não identificada, num movimento detetado a 13 de novembro e confirmado pelo presidente da autarquia. A Polícia Judiciária investiga e a hipótese de ataque informático ainda não está confirmada.",
       "sourceName": "Cibersegurança.PT",
-      "sourceUrl": "https://www.ciberseguranca.pt/mais-de-20-mil-euros-sairam-da-conta-de-uma-junta-e-ainda-ninguem-sabe-como/"
+      "sourceUrl": "https://www.ciberseguranca.pt/mais-de-20-mil-euros-sairam-da-conta-de-uma-junta-e-ainda-ninguem-sabe-como/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "519051394",
+        "baseEntity": "Freguesia de Aljustrel",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 30,
@@ -386,7 +1145,115 @@
       "status": "confirmado",
       "summary": "Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração.",
       "sourceName": "IMT",
-      "sourceUrl": "https://www.imt-ip.pt"
+      "sourceUrl": "https://www.imt-ip.pt",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "508195446",
+        "baseEntity": "Instituto da Mobilidade e dos Transportes, IP",
+        "period": "2023–2026",
+        "total": 1516105.53,
+        "count": 14,
+        "contracts": [
+          {
+            "date": "2026-12-16",
+            "price": 189410.0,
+            "supplier": "REDSHIFT CONSULTING",
+            "object": "Aquisição de licenciamento do software de segurança SIEM/SOAR e serviços de SOC",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16128753"
+          },
+          {
+            "date": "2026-09-21",
+            "price": 74582.08,
+            "supplier": "Reload - Consultoria Informática Unipessoal, Lda",
+            "object": "Aquisição de uma solução de Network Detection and Response (NDR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15716588"
+          },
+          {
+            "date": "2026-07-09",
+            "price": 43000.0,
+            "supplier": "IP Telecom, Serviços de Telecomunicações S.A.",
+            "object": "Aquisição de licenciamento WAF (web application firewall)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15307799"
+          },
+          {
+            "date": "2026-04-16",
+            "price": 308785.0,
+            "supplier": "CLARANET PORTUGAL, S.A.",
+            "object": "Aquisição de renovação do licenciamento do software de segurança existente",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14716374"
+          },
+          {
+            "date": "2025-11-04",
+            "price": 90000.0,
+            "supplier": "CLARANET II SOLUTIONS, S.A.",
+            "object": "Aquisição de F5 e Firewall Fortigate",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11929999"
+          },
+          {
+            "date": "2025-11-03",
+            "price": 95000.0,
+            "supplier": "Shield Domain, SA",
+            "object": "Aquisição de F5 e Firewall Fortigate",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11945077"
+          },
+          {
+            "date": "2025-08-27",
+            "price": 203660.0,
+            "supplier": "CLARANET PORTUGAL, S.A.",
+            "object": "Aquisição de licenciamento do software de segurança Fortisiem e serviços de SOC",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11665865"
+          },
+          {
+            "date": "2025-08-06",
+            "price": 6837.6,
+            "supplier": "Oramix Sistemas de Informação S.A",
+            "object": "Aquisição de licenciamento de software de antivírus Sentinel",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11634280"
+          },
+          {
+            "date": "2025-06-11",
+            "price": 87644.0,
+            "supplier": "IP Telecom, Serviços de Telecomunicações S.A.",
+            "object": "Aquisição de licenciamento em cloud de Citrix (VDI), CTera e WAF",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11525664"
+          },
+          {
+            "date": "2024-12-18",
+            "price": 148900.0,
+            "supplier": "Claranet Portugal, S.A.",
+            "object": "Aquisição de renovação do licenciamento do software de segurança existente",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11108590"
+          },
+          {
+            "date": "2024-10-22",
+            "price": 14062.6,
+            "supplier": "Claranet II Solutions, S.A.",
+            "object": "Aquisição do licenciamento e manutenção das Firewalls (Fortigate-501E)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10990343"
+          },
+          {
+            "date": "2024-09-02",
+            "price": 94500.0,
+            "supplier": "IP Telecom, SA",
+            "object": "Aquisição de licenciamento Cloud Citrix, Ctera e WAF",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10898417"
+          },
+          {
+            "date": "2023-12-27",
+            "price": 142435.7,
+            "supplier": "CLARANET PORTUGAL, S.A.",
+            "object": "Aquisição de licenciamento do software de segurança EDR",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10410288"
+          },
+          {
+            "date": "2023-08-17",
+            "price": 17288.55,
+            "supplier": "Shield Domain, SA",
+            "object": "Aquisição do licenciamento e manutenção das Firewalls (Fortigate-501E)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10211115"
+          }
+        ]
+      }
     },
     {
       "id": 31,
@@ -398,7 +1265,16 @@
       "status": "confirmado",
       "summary": "Site alterado com a assinatura «Hacked by José Sócrates».",
       "sourceName": "Notícias ao Minuto",
-      "sourceUrl": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico"
+      "sourceUrl": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "600080986",
+        "baseEntity": "Autoridade de Segurança Alimentar e Económica",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 32,
@@ -410,7 +1286,46 @@
       "status": "confirmado",
       "summary": "Imagem do mesmo tipo da ASAE num servidor das messes do Exército.",
       "sourceName": "Notícias ao Minuto",
-      "sourceUrl": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico"
+      "sourceUrl": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "600021610",
+        "baseEntity": "Estado-Maior do Exército",
+        "period": "2023–2026",
+        "total": 142692.16,
+        "count": 4,
+        "contracts": [
+          {
+            "date": "2026-11-12",
+            "price": 5871.99,
+            "supplier": "Reload - Consultoria Informática Unipessoal, Lda",
+            "object": "4026028851/DA/B0085/2026 - Aquisição de Licença de manutenção de firewall Fortiweb",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986935"
+          },
+          {
+            "date": "2026-11-10",
+            "price": 6360.0,
+            "supplier": "IDW - Consultoria em Serviços de Informação, Lda",
+            "object": "4026027212/DA/A0249/2026-Renovação do Licenciamento do Antivírus Trellix",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15946606"
+          },
+          {
+            "date": "2026-08-17",
+            "price": 40992.41,
+            "supplier": "Warpcom Services, S.A.",
+            "object": "4026017438/DA/A0198/2026-Renovação do licenciamento do antivírus",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15510151"
+          },
+          {
+            "date": "2024-10-04",
+            "price": 89467.76,
+            "supplier": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+            "object": "4024008466/DA/B0006/2024 - Aquisição de licenciamento de uma solução de simulação de ciberataques (Breach and Attack Simulations - BAS) para o período de dois anos com respetivos serviços de instalação e de suporte",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10969345"
+          }
+        ],
+        "note": "Caso das Messes do Exército; adjudicante usado: Estado-Maior do Exército."
+      }
     },
     {
       "id": 52,
@@ -422,7 +1337,11 @@
       "status": "por_confirmar",
       "summary": "Um vendedor em fórum clandestino alegou ter à venda cerca de 55 mil registos de potenciais clientes, com nome, telefone, email, NIF e morada. O Novo Banco não confirmou qualquer incidente e a autenticidade dos dados continua por verificar.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda"
+      "sourceUrl": "https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 63,
@@ -434,7 +1353,11 @@
       "status": "por_confirmar",
       "summary": "O grupo Booba Project listou a empresa portuguesa no seu site de fugas e alegou ter roubado 34 GB de dados, ameaçando divulgá-los. Não há confirmação pública da entidade.",
       "sourceName": "SOCRadar",
-      "sourceUrl": "https://socradar.io/data-breach/botelho-rodrigues-booba-project/"
+      "sourceUrl": "https://socradar.io/data-breach/botelho-rodrigues-booba-project/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 33,
@@ -446,7 +1369,38 @@
       "status": "confirmado",
       "summary": "Tentativa de ransomware travada pelas equipas informáticas antes de cifrar dados.",
       "sourceName": "Felgueiras Magazine",
-      "sourceUrl": "https://www.felgueirasmagazine.pt/camara-de-felgueiras-alvo-de-ciberataque-informaticos-terao-travado-tentativa-de-ransomware/"
+      "sourceUrl": "https://www.felgueirasmagazine.pt/camara-de-felgueiras-alvo-de-ciberataque-informaticos-terao-travado-tentativa-de-ransomware/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501091823",
+        "baseEntity": "Câmara Municipal de Felgueiras",
+        "period": "2023–2026",
+        "total": 412546.54,
+        "count": 3,
+        "contracts": [
+          {
+            "date": "2026-12-14",
+            "price": 36700.0,
+            "supplier": "Divultec-Serviços de Informática, Lda.",
+            "object": "Aquisição de serviços especializados de análise forense digital e resposta a incidentes de cibersegurança (DFIR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16119510"
+          },
+          {
+            "date": "2025-12-30",
+            "price": 8160.0,
+            "supplier": "Pistachio AS",
+            "object": "Reforço da Cibersegurança dos Sistemas e Redes de Informação",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12252731"
+          },
+          {
+            "date": "2024-07-25",
+            "price": 367686.54,
+            "supplier": "Divultec-Serviços de Informática, Lda.",
+            "object": "Infraestrutura de Comunicações e CiberSegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10866806"
+          }
+        ]
+      }
     },
     {
       "id": 34,
@@ -458,7 +1412,80 @@
       "status": "confirmado",
       "summary": "Páginas de cm-porto.pt com a assinatura Gothic Panda e horas de indisponibilidade. A Câmara diz que não houve dados comprometidos.",
       "sourceName": "Cibersegurança.PT",
-      "sourceUrl": "https://www.ciberseguranca.pt/camara-do-porto-paginas-oficiais-exibem-assinatura-de-intruso-e-os-seus-dados/"
+      "sourceUrl": "https://www.ciberseguranca.pt/camara-do-porto-paginas-oficiais-exibem-assinatura-de-intruso-e-os-seus-dados/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501306099",
+        "baseEntity": "Município do Porto",
+        "period": "2023–2026",
+        "total": 443740.37,
+        "count": 9,
+        "contracts": [
+          {
+            "date": "2026-11-18",
+            "price": 26841.66,
+            "supplier": "WAVECOM - SOLUÇÕES RÁDIO S.A.",
+            "object": "Licenciamento e subscrição de serviços para firewall aplicacional Fortiweb.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15990312"
+          },
+          {
+            "date": "2026-08-20",
+            "price": 19037.7,
+            "supplier": "VisionWare - Sistemas de Informação, SA ",
+            "object": "Serviços especializados de auditoria e consultoria em Sistemas de Informação e Segurança da Informação.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15521511"
+          },
+          {
+            "date": "2026-03-03",
+            "price": 90901.16,
+            "supplier": "DIVULTEC - SERVIÇOS DE INFORMÁTICA, LDA",
+            "object": "Serviços de subscrição do software de segurança Palo Alto Cortex XDR.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=13974551"
+          },
+          {
+            "date": "2025-09-11",
+            "price": 74999.94,
+            "supplier": "RELOAD - CONSULTORIA INFORMÁTICA, UNIPESSOAL, LDA",
+            "object": "Renovação e manutenção das subscrições de Firewalls de perímetro.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11732016"
+          },
+          {
+            "date": "2025-03-03",
+            "price": 73958.94,
+            "supplier": "SYSCONNECT LDA",
+            "object": "Serviços de subscrição de software de segurança.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11273961"
+          },
+          {
+            "date": "2024-10-03",
+            "price": 19973.0,
+            "supplier": "RELOAD - CONSULTORIA INFORMÁTICA, UNIPESSOAL, LDA",
+            "object": "Aquisição de uma FortiWeb-VM04 Web Application Firewall.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10966335"
+          },
+          {
+            "date": "2024-02-07",
+            "price": 71923.0,
+            "supplier": "DIVULTEC - SERVIÇOS DE INFORMÁTICA, LDA",
+            "object": "Serviços de subscrição de software de segurança.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10548480"
+          },
+          {
+            "date": "2023-05-24",
+            "price": 46311.3,
+            "supplier": "RELOAD - CONSULTORIA INFORMÁTICA LDA",
+            "object": "Aquisição de Firewalls, visando o incremento de segurança da infraestrutura informática da Câmara Municipal do Porto.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10081963"
+          },
+          {
+            "date": "2023-05-18",
+            "price": 19793.67,
+            "supplier": "GONKSYS, S.A",
+            "object": "Aquisição de uma solução de Privileged Access Management (PAM) e sua respetiva manutenção.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=9998389"
+          }
+        ]
+      }
     },
     {
       "id": 35,
@@ -470,7 +1497,46 @@
       "status": "por_confirmar",
       "summary": "Página alterada com a assinatura Gothic Panda. Sem comunicado oficial.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t94979-site-do-ministerio-publico-ve-pagina-alterada-por-gothic-panda"
+      "sourceUrl": "https://tugatech.com.pt/t94979-site-do-ministerio-publico-ve-pagina-alterada-por-gothic-panda",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "600020339",
+        "baseEntity": "Procuradoria-Geral da República",
+        "period": "2023–2026",
+        "total": 367617.0,
+        "count": 4,
+        "contracts": [
+          {
+            "date": "2025-11-28",
+            "price": 120687.0,
+            "supplier": "Chief Security Officers, S.A.",
+            "object": "Renovação da subscrição e licenciamento da plataforma de segurança Checkpoint",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11998544"
+          },
+          {
+            "date": "2024-11-25",
+            "price": 115490.0,
+            "supplier": "Chief Security Officers, S.A.",
+            "object": "Renovação da subscrição do licenciamento da plataforma de segurança Checkpoint",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11051831"
+          },
+          {
+            "date": "2024-07-08",
+            "price": 16500.0,
+            "supplier": "Chief Security Officers, S.A.",
+            "object": "Renovação da subscrição do licenciamento EndPoint Anti Virus - 36 meses",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10821080"
+          },
+          {
+            "date": "2023-12-27",
+            "price": 114940.0,
+            "supplier": "CHIEF SECURITY OFFICERS, S.A.",
+            "object": "Renovação da manutenção e licenciamento da plataforma de segurança Check Point",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10412570"
+          }
+        ],
+        "note": "Adjudicante usado: Procuradoria-Geral da República."
+      }
     },
     {
       "id": 36,
@@ -482,7 +1548,52 @@
       "status": "confirmado",
       "summary": "Sistema de certificação energética suspenso depois de um ciberataque; plano de resposta ativado e sistemas isolados.",
       "sourceName": "ComparaJá",
-      "sourceUrl": "https://www.comparaja.pt/energia/noticias/adene-suspende-sistema-certificacao-energetica-ciberataque-novembro-2026"
+      "sourceUrl": "https://www.comparaja.pt/energia/noticias/adene-suspende-sistema-certificacao-energetica-ciberataque-novembro-2026",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501618392",
+        "baseEntity": "ADENE — Agência para a Energia",
+        "period": "2023–2026",
+        "total": 504439.93,
+        "count": 5,
+        "contracts": [
+          {
+            "date": "2026-07-07",
+            "price": 10848.0,
+            "supplier": "Vodafone Portugal, Comunicações Pessoais, S.A.",
+            "object": "ADENE_CP_004_2026_USTI-Concurso Público para a aquisição de serviços de internet fixa e segurança de rede (Firewall)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15253883"
+          },
+          {
+            "date": "2026-06-25",
+            "price": 106610.58,
+            "supplier": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+            "object": "ADENE_CP_004_2026_USTI-Concurso Público para a aquisição de serviços de internet fixa e segurança de rede (Firewall)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15218053"
+          },
+          {
+            "date": "2026-05-26",
+            "price": 16799.92,
+            "supplier": "MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+            "object": "ADENE_ADm_070_2026_USTI Aquisição de serviços de internet fixa e segurança da rede (firewall)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14999122"
+          },
+          {
+            "date": "2025-06-18",
+            "price": 234333.99,
+            "supplier": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
+            "object": "ADENE_CPi_061_2025_USTI Aquisição de serviços de monitorização de segurança e resposta autónoma com capacidade de inteligência artificial",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11586947"
+          },
+          {
+            "date": "2024-07-19",
+            "price": 135847.44,
+            "supplier": "iNTEGRITY SA",
+            "object": "ADENE_CP_035_2024_USTI Aquisição de serviços de monitorização de segurança da informação, teste de vulnerabilidade e intrusão",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10830794"
+          }
+        ]
+      }
     },
     {
       "id": 37,
@@ -494,7 +1605,136 @@
       "status": "confirmado",
       "summary": "Acesso não autorizado à plataforma de ocorrências com obtenção indevida de dados dos utilizadores; passwords anuladas e alerta para SMS fraudulentas. Quem reivindica fala em ~74 GB, não confirmado.",
       "sourceName": "M80 (Lusa)",
-      "sourceUrl": "https://m80.pt/noticia/plataforma-da-camara-de-oeiras-alvo-de-ciberataque"
+      "sourceUrl": "https://m80.pt/noticia/plataforma-da-camara-de-oeiras-alvo-de-ciberataque",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "500745943",
+        "baseEntity": "Município de Oeiras",
+        "period": "2023–2026",
+        "total": 1404784.2,
+        "count": 17,
+        "contracts": [
+          {
+            "date": "2026-10-29",
+            "price": 14994.0,
+            "supplier": "Aurion First, S.A.",
+            "object": "Aquisição de serviços de reforço da sensibilização para a segurança digital no Município e nas escolas do concelho",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15880352"
+          },
+          {
+            "date": "2026-07-09",
+            "price": 85500.0,
+            "supplier": "Emvenci Portugal Limitada",
+            "object": "Aquisição da prestação de serviços de phishing awareness e treino através de plataforma web",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15260428"
+          },
+          {
+            "date": "2026-07-02",
+            "price": 19990.0,
+            "supplier": "Innowave Technologies, S.A.",
+            "object": "Aquisição da prestação de serviços especializados de desenvolvimento e operacionalização do Sistema de Gestão de Segurança e Informação (SGSI), em alinhamento com a ISSO/IEC 27001:2022 e a Diretiva NIS2",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15233932"
+          },
+          {
+            "date": "2026-05-13",
+            "price": 95416.65,
+            "supplier": "Evonic - Evolution And Innovation Consulting, Lda",
+            "object": "Aquisição da prestação de serviços de Security Ratings e monitorização contínua da postura de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14852691"
+          },
+          {
+            "date": "2026-04-02",
+            "price": 211200.0,
+            "supplier": "Shield Domain, SA",
+            "object": "Aquisição da prestação de serviços de Security Operation Center (SOC)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14451974"
+          },
+          {
+            "date": "2026-02-23",
+            "price": 19770.0,
+            "supplier": "ElRed Lda.",
+            "object": "Subscrição de licenças de software de filtragem de email e de conteúdos web.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=13603625"
+          },
+          {
+            "date": "2024-12-18",
+            "price": 19900.0,
+            "supplier": "Timestamp SGS - Security and Governance solutions lda",
+            "object": "Aquisição de serviços de monitorização de Cyber Threat Intelligence para o Município de Oeiras",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11096935"
+          },
+          {
+            "date": "2024-12-11",
+            "price": 494004.55,
+            "supplier": "Shield Domain, S.A.",
+            "object": "Aquisição, por divisão em lotes, de hardware e licenciamentos firewall checkpoint",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11095192"
+          },
+          {
+            "date": "2024-11-14",
+            "price": 18750.0,
+            "supplier": "Topick World Lda",
+            "object": "Locação de Plataforma CyberRange",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11030306"
+          },
+          {
+            "date": "2024-11-14",
+            "price": 19890.0,
+            "supplier": "Emvenci Portugal Limitada",
+            "object": "Aquisição da prestação de serviços de acesso à plataforma de phishing awareness",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11046743"
+          },
+          {
+            "date": "2024-11-01",
+            "price": 19500.0,
+            "supplier": "Competitive Intelligence &Information Warfare Association",
+            "object": "Aquisição de serviços de formação na área de cibersegurança.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11005671"
+          },
+          {
+            "date": "2024-09-13",
+            "price": 14990.0,
+            "supplier": "Innowave Technologies, S.A.",
+            "object": "Aquisição de serviços de revisão, atualização, adequação e criação das políticas de segurança do Município de Oeiras, com base no referencial ISO 27001:2022",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10919577"
+          },
+          {
+            "date": "2023-08-29",
+            "price": 19890.0,
+            "supplier": "Emvenci Portugal Limitada",
+            "object": "Aquisição da prestação de serviços de acesso à plataforma de Phishing Awareness",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10215250"
+          },
+          {
+            "date": "2023-07-12",
+            "price": 19990.0,
+            "supplier": "Shield Domain, SA",
+            "object": "Aquisição de serviços de consultoria de continuidade de negócio e segurança da informação - plano de recuperação após desastre",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10119647"
+          },
+          {
+            "date": "2023-06-01",
+            "price": 9000.0,
+            "supplier": "AGAM AGENCIA CRIATIVA AUDIOVISUAL e MULTIMÈDIA, LDA.",
+            "object": "Aquisição da prestação de serviços de elaboração de módulos temáticos e vídeo personalizado sobre cibersegurança para utilização interna",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10052943"
+          },
+          {
+            "date": "2023-05-03",
+            "price": 213000.0,
+            "supplier": "Shield Domain, SA",
+            "object": "Aquisição da prestação de serviços de Security Operation Center (SOC)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=9975447"
+          },
+          {
+            "date": "2023-03-16",
+            "price": 108999.0,
+            "supplier": "Shield Domain, SA",
+            "object": "Aquisição de licenciamento de software de segurança de informação Splunk Enterprise para agregação, correlação e alarmística de eventos de falhas de segurança em toda a infraestrutura tecnológica municipal.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=9871227"
+          }
+        ]
+      }
     },
     {
       "id": 38,
@@ -506,7 +1746,31 @@
       "status": "por_confirmar",
       "summary": "Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou.",
       "sourceName": "Zone-H",
-      "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico"
+      "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "504828576",
+        "baseEntity": "Município de Évora",
+        "period": "2023–2026",
+        "total": 76297.41,
+        "count": 2,
+        "contracts": [
+          {
+            "date": "2025-05-19",
+            "price": 29917.65,
+            "supplier": "Decsis - Sistemas de Informação SA",
+            "object": "CONSULTA PRÉVIA NOS TERMOS DA AL. C) DO Nº 1 DO ART. 20º DO CCP PARA AQUISIÇÃO DE LICENCIAMENTO PARA SOLUÇÃO EDR.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11449599"
+          },
+          {
+            "date": "2024-04-17",
+            "price": 46379.76,
+            "supplier": "Decsis - Sistemas de Informação SA",
+            "object": "274_2023_CONSULTA PRÉVIA NOS TERMOS DA AL) C DO ARTº 20º DO CCP PARA AQUISIÇÃO DE EQUIPAMENTO INFORMÁTICO PARA O NOVO SWITCHCORE E FIREWALL DE PERIMETRO",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10690043"
+          }
+        ]
+      }
     },
     {
       "id": 39,
@@ -518,7 +1782,66 @@
       "status": "por_confirmar",
       "summary": "Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou.",
       "sourceName": "Zone-H",
-      "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico"
+      "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "506609553",
+        "baseEntity": "Município de Montemor-o-Novo",
+        "period": "2023–2026",
+        "total": 179709.64,
+        "count": 7,
+        "contracts": [
+          {
+            "date": "2026-09-14",
+            "price": 73920.0,
+            "supplier": "SCOPELIZE LDA",
+            "object": "Aquisição de serviços de cibersegurança para infraestruturas e aplicações de tecnologias de informação e",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15613033"
+          },
+          {
+            "date": "2026-04-14",
+            "price": 6797.54,
+            "supplier": "Ricoh Portugal IT Services, Lda.",
+            "object": "Renovação de Licenças para firewall CheckPoint e VPN Checkpoint",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14488542"
+          },
+          {
+            "date": "2025-04-03",
+            "price": 5537.0,
+            "supplier": "PAMAFE - Informatica, Lda.",
+            "object": "Renovação de licenças para firewall CheckPoint",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11324831"
+          },
+          {
+            "date": "2024-11-11",
+            "price": 49440.0,
+            "supplier": "Decsis - Sistemas de Informação S.A",
+            "object": "Aquisição de serviços de cibersegurança para infraestruturas e aplicações de tecnologias de informação",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11020214"
+          },
+          {
+            "date": "2024-04-24",
+            "price": 8923.3,
+            "supplier": "Pontual - Soluções de Informática Industrial, Lda",
+            "object": "Licenças de antivírus Panda Endpoint Protection Plus",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10685066"
+          },
+          {
+            "date": "2024-03-06",
+            "price": 21131.16,
+            "supplier": "victor hugo xavier netto",
+            "object": "SERVIÇOS INFORMÁTICOS NA ÁREA DE REDES E SEGURANÇA INFORMÁTICA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10599502"
+          },
+          {
+            "date": "2023-06-23",
+            "price": 13960.64,
+            "supplier": "Victor Hugo Xavier Netto",
+            "object": "aquisição de serviços informáticos na área de redes e segurança informática",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10096614"
+          }
+        ]
+      }
     },
     {
       "id": 40,
@@ -530,7 +1853,11 @@
       "status": "confirmado",
       "summary": "Três sites da CDU desfigurados com a assinatura Gothic Panda, no defacement em massa da plataforma GESAutarquia.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda"
+      "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 41,
@@ -542,7 +1869,11 @@
       "status": "confirmado",
       "summary": "Pelo menos 31 subdomínios da plataforma GESAutarquia desfigurados, incluindo o de suporte.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda"
+      "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
+      "baseGov": {
+        "status": "sem_adjudicante",
+        "note": "Plataforma usada por várias juntas de freguesia: sem entidade adjudicante única."
+      }
     },
     {
       "id": 64,
@@ -554,7 +1885,11 @@
       "status": "por_confirmar",
       "summary": "O grupo The Gentlemen reivindicou um ataque à empresa portuguesa por trás da cadeia O Melhor Croissant da Rua e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade.",
       "sourceName": "Ransomware.live",
-      "sourceUrl": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu"
+      "sourceUrl": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 42,
@@ -566,7 +1901,16 @@
       "status": "confirmado",
       "summary": "Cinco sites no mesmo servidor alterados pelo Panda_Gótico (catálogo, PORBASE, Depósito Legal, ISSN, ISMN); a BNP confirmou depois intrusão e acesso não autorizado a servidores, sem alterações a registos bibliográficos.",
       "sourceName": "Zone-H",
-      "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico"
+      "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "501516980",
+        "baseEntity": "Biblioteca Nacional de Portugal",
+        "period": "2023–2026",
+        "total": 0,
+        "count": 0,
+        "contracts": []
+      }
     },
     {
       "id": 43,
@@ -578,7 +1922,53 @@
       "status": "confirmado",
       "summary": "Página desfigurada com a assinatura Gothic Panda na noite de 7 dez; plataforma reposta a 9 dez. O ministério diz que o Citius não foi afetado e não há indícios de acesso a dados pessoais; CNCS e PJ investigam.",
       "sourceName": "Portal do Governo",
-      "sourceUrl": "https://portugal.gov.pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca"
+      "sourceUrl": "https://portugal.gov.pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "510361242",
+        "baseEntity": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
+        "period": "2023–2026",
+        "total": 2078198.0,
+        "count": 5,
+        "contracts": [
+          {
+            "date": "2026-09-03",
+            "price": 213970.0,
+            "supplier": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
+            "object": "26AS00007967 - Subscrição de solução de segurança de endpoint com Network Traffic Analysis (NTA)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589572"
+          },
+          {
+            "date": "2024-06-04",
+            "price": 575000.0,
+            "supplier": "NTT Data Portugal, S.A",
+            "object": "23AS00006448-Aquisição de serviços de Formação em Cibersegurança para Magistrados e Oficiais de Justiça",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10759015"
+          },
+          {
+            "date": "2024-03-19",
+            "price": 1015028.0,
+            "supplier": "Noesis Portugal - Consultadoria em Sistemas Informáticos, S.A.",
+            "object": "23AS00006370_Aquisição de Solução de Segurança de Endpoint com Network Traffic Analysis (NTA).",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10649377"
+          },
+          {
+            "date": "2023-12-20",
+            "price": 205200.0,
+            "supplier": "Confidebat consulting lda",
+            "object": "23AS00006242-Aquisição de serviços de Segurança da Informação classificada e da Segurança dos Sistemas de Informação.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10426499"
+          },
+          {
+            "date": "2023-08-01",
+            "price": 69000.0,
+            "supplier": "Shield Domain, SA",
+            "object": "23AS00006111-Aquisição de Serviços para Auditoria Contínua de Vulnerabilidades e de Resolução de Domínios",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10171890"
+          }
+        ],
+        "note": "Plataforma Digital da Justiça; adjudicante usado: IGFEJ, fornecedor tecnológico da Justiça."
+      }
     },
     {
       "id": 44,
@@ -590,7 +1980,101 @@
       "status": "confirmado",
       "summary": "Ataque reivindicado pelo Islanders New Generation Cartel; a 10 dez a EPAL admitiu acesso a dados de trabalhadores e clientes. Abastecimento e qualidade da água sem impacto.",
       "sourceName": "Renascença",
-      "sourceUrl": "https://rr.pt/noticia/pais/2026/12/10/piratas-informaticos-acederam-a-dados-de-trabalhadores-e-clientes-da-epal/496994/"
+      "sourceUrl": "https://rr.pt/noticia/pais/2026/12/10/piratas-informaticos-acederam-a-dados-de-trabalhadores-e-clientes-da-epal/496994/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "500906840",
+        "baseEntity": "EPAL — Empresa Portuguesa das Águas Livres, SA",
+        "period": "2023–2026",
+        "total": 2202792.15,
+        "count": 12,
+        "contracts": [
+          {
+            "date": "2026-11-26",
+            "price": 70440.6,
+            "supplier": "Reload - Consultoria Informática Unipessoal, Lda",
+            "object": "2026_065AM - Aquisição de serviços da Plataforma de Segurança para Endpoints, Crowdstrike",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16085043"
+          },
+          {
+            "date": "2026-10-27",
+            "price": 1260800.0,
+            "supplier": "Claranet II Solutions, S.A.",
+            "object": "Serviços de consultoria em Cibersegurança.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15926316"
+          },
+          {
+            "date": "2026-09-29",
+            "price": 272575.95,
+            "supplier": "REDSHIFT CONSULTING",
+            "object": "Aquisição de serviços de SOC – Fase I",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15737838"
+          },
+          {
+            "date": "2026-07-27",
+            "price": 11786.0,
+            "supplier": "TCSI-DIGIBÉRIA, Tecnologias de Informação, SA",
+            "object": "Aquisição de Manutenção de Produtos CrowdStricke (EDR)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15372414"
+          },
+          {
+            "date": "2025-11-17",
+            "price": 51000.0,
+            "supplier": "REDSHIFT CONSULTING",
+            "object": "Aquisição de serviços visando a implementação de um Centro de Operações de Segurança (Security Operations Center  SOC)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11950531"
+          },
+          {
+            "date": "2025-06-24",
+            "price": 12800.0,
+            "supplier": "DigitalSkills Consulting, Lda",
+            "object": "Aquisição de serviços de consultoria no âmbito da cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11532672"
+          },
+          {
+            "date": "2025-06-06",
+            "price": 3407.4,
+            "supplier": "Partneeroad Unipessoal, Lda",
+            "object": "2025_029CP - Aquisição de Serviços de Monitorização de Segurança Contínua",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11516197"
+          },
+          {
+            "date": "2025-04-30",
+            "price": 31772.4,
+            "supplier": "Logicalis Portugal, SA",
+            "object": "Aquisição de serviços de subscrição do serviço Cisco DNS Umbrella",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11394482"
+          },
+          {
+            "date": "2025-03-12",
+            "price": 13340.0,
+            "supplier": "Transponder Consultores, Lda.",
+            "object": "Aquisição de serviços de consultadoria para acompanhamento do Sistema de gestão ISO 27001 e implementação da ISO 9001",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11285102"
+          },
+          {
+            "date": "2025-03-10",
+            "price": 59500.0,
+            "supplier": "REDSHIFT CONSULTING",
+            "object": "Aquisição de serviços visando a implementação de um Centro de Operações de Segurança (Security Operations Center  SOC)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11282829"
+          },
+          {
+            "date": "2025-02-05",
+            "price": 392371.8,
+            "supplier": "Reload - Consultoria Informática, Unipessoal, Lda",
+            "object": "Aquisição de serviços de IDS, IPS, filtro de URL e antivírus nos sistemas de segurança perimetral, designadamente no conjunto de firewall´s checkpoint da EPAL, S.A. e noutros equipamentos associados.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11212115"
+          },
+          {
+            "date": "2024-05-28",
+            "price": 22998.0,
+            "supplier": "Scorpionshield",
+            "object": "Subscrição de licenciamento para a solução EDR do AQUAmatrix",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10741072"
+          }
+        ]
+      }
     },
     {
       "id": 53,
@@ -602,7 +2086,11 @@
       "status": "por_confirmar",
       "summary": "Um vendedor na dark web alegou ter cerca de 617 mil registos de clientes da moey!, num pacote com contactos, moradas e NIF. A moey! disse não ter identificado indícios de acesso indevido aos seus sistemas nem aos do Grupo Crédito Agrícola.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web"
+      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 54,
@@ -614,7 +2102,11 @@
       "status": "por_confirmar",
       "summary": "Um vendedor na dark web alegou ter cerca de 533 mil registos de clientes da NOWO, num pacote com contactos, moradas e NIF. Não há confirmação de que a empresa tenha sido atacada nem verificação independente da alegação.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web"
+      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 55,
@@ -626,7 +2118,11 @@
       "status": "por_confirmar",
       "summary": "Um vendedor na dark web alegou ter cerca de 449 mil registos ligados ao Placard, incluindo contactos, NIF e registos de verificação de identidade de apostas. Não há confirmação de que a entidade tenha sido atacada nem verificação independente da alegação.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web"
+      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 45,
@@ -638,7 +2134,67 @@
       "status": "confirmado",
       "summary": "Ciberataque aos sistemas de jogo; a Santa Casa admitiu a exposição de dados de uma «pequena fração» dos apostadores.",
       "sourceName": "RTP",
-      "sourceUrl": "https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027"
+      "sourceUrl": "https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "500745471",
+        "baseEntity": "Santa Casa da Misericórdia de Lisboa",
+        "period": "2023–2026",
+        "total": 1361119.88,
+        "count": 7,
+        "contracts": [
+          {
+            "date": "2026-05-21",
+            "price": 893016.0,
+            "supplier": "CYBEROPS, LDA.",
+            "object": "Prestação de serviços para reforço de capacidade técnica e humana de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14972990"
+          },
+          {
+            "date": "2026-05-13",
+            "price": 259103.88,
+            "supplier": "REDSHIFT CONSULTING, LDA.",
+            "object": "Prestação de serviços para reforço de capacidade técnica e humana de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14880697"
+          },
+          {
+            "date": "2025-09-26",
+            "price": 7000.0,
+            "supplier": "Shield Domain, SA",
+            "object": "Aquisição de serviços de testes de segurança para a nova aplicação móvel dos Jogos Sociais do Estado",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11754358"
+          },
+          {
+            "date": "2025-09-02",
+            "price": 72600.0,
+            "supplier": "CYBEROPS, LDA.",
+            "object": "Prestação de serviços para reforço de capacidade técnica e humana de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11742569"
+          },
+          {
+            "date": "2025-06-18",
+            "price": 23400.0,
+            "supplier": "Lusaenor, Lda",
+            "object": "Aquisição de serviços para a realização das auditorias de renovação e de acompanhamento da certificação do sistema de gestão de segurança da informação (SGSI).",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11623546"
+          },
+          {
+            "date": "2024-07-31",
+            "price": 78000.0,
+            "supplier": "CYBEROPS, LDA.",
+            "object": "24DC44CP013 -Aquisição de serviços para reforço de capacidade técnica e humana de cibersegurança",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10857980"
+          },
+          {
+            "date": "2023-03-10",
+            "price": 28000.0,
+            "supplier": "Integrity, S.A.",
+            "object": "22DC10CP038 - Aquisição de software de deteção de vulnerabilidades de cibersegurança em aplicações",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=9861230"
+          }
+        ],
+        "note": "Jogos Santa Casa são operados pela Santa Casa da Misericórdia de Lisboa."
+      }
     },
     {
       "id": 56,
@@ -650,7 +2206,11 @@
       "status": "confirmado",
       "summary": "Atacantes comprometeram um servidor Windows sem atualizar da Libax, cuja plataforma é usada por cerca de 600 mediadores de seguros, e usaram-no para minerar criptomoedas. A empresa substituiu o servidor, renovou credenciais e diz não ter encontrado indícios de acesso à base de dados.",
       "sourceName": "DUPIN Noticias",
-      "sourceUrl": "https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas"
+      "sourceUrl": "https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 46,
@@ -662,7 +2222,11 @@
       "status": "confirmado",
       "summary": "Incidente de segurança afetou os canais digitais, suspensos por precaução; clientes sem homebanking/app durante dias. O banco garante que não houve prejuízo para os clientes.",
       "sourceName": "Expresso (via ITJobs)",
-      "sourceUrl": "https://www.itjobs.pt/noticias/2041/bai-europa-alvo-de-ataque-informatico-clientes-continuam-sem-acesso-aos-canais-digitais"
+      "sourceUrl": "https://www.itjobs.pt/noticias/2041/bai-europa-alvo-de-ataque-informatico-clientes-continuam-sem-acesso-aos-canais-digitais",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 65,
@@ -674,7 +2238,11 @@
       "status": "por_confirmar",
       "summary": "O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.",
       "sourceName": "Ransomware.live",
-      "sourceUrl": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE"
+      "sourceUrl": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 47,
@@ -686,7 +2254,11 @@
       "status": "confirmado",
       "summary": "Acesso não autorizado a dados de acesso da área de cliente; passwords e configuração 2FA invalidadas e clientes avisados a 15 dez.",
       "sourceName": "Comunicado Dominios.pt aos clientes",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 66,
@@ -698,7 +2270,11 @@
       "status": "por_confirmar",
       "summary": "O grupo Qilin listou o Grupo JRC (grupojrc.pt), grupo industrial português, no seu site de fugas, alegando um ataque de ransomware com roubo de dados. Não há confirmação pública da entidade.",
       "sourceName": "SOCRadar",
-      "sourceUrl": "https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9"
+      "sourceUrl": "https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 48,
@@ -710,7 +2286,31 @@
       "status": "confirmado",
       "summary": "Extração e divulgação externa de dados pessoais da comunidade académica; plataformas limitadas, subsites desatualizados desligados e pedido de mudança de password institucional.",
       "sourceName": "TugaTech (Lusa)",
-      "sourceUrl": "https://tugatech.com.pt/t96032-universidade-da-madeira-sofre-ciberataque-com-fuga-de-dados-e-limita-plataformas"
+      "sourceUrl": "https://tugatech.com.pt/t96032-universidade-da-madeira-sofre-ciberataque-com-fuga-de-dados-e-limita-plataformas",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "680041982",
+        "baseEntity": "Universidade da Madeira",
+        "period": "2023–2026",
+        "total": 58620.3,
+        "count": 2,
+        "contracts": [
+          {
+            "date": "2026-09-11",
+            "price": 38635.3,
+            "supplier": "Oramix Sistemas de Informação S.A",
+            "object": "Prestação de serviços para a implementação de medidas de conformidade com a Diretiva NIS2 na Universidade da Madeira.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16052673"
+          },
+          {
+            "date": "2023-08-08",
+            "price": 19985.0,
+            "supplier": "Warpcom Services, S.A",
+            "object": "0009-23-DGF-ADG-TJ - Aquisição de um serviço de subscrição de uma licença para a prevenção de ameaças e serviço de suporte técnico para a Firewall existente na Universidade da Madeira.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10290868"
+          }
+        ]
+      }
     },
     {
       "id": 62,
@@ -722,7 +2322,11 @@
       "status": "confirmado",
       "summary": "Um ataque informático à OutSystems comprometeu cópias de segurança com dados de cerca de 28 mil pessoas e informações sobre projetos científicos do Conselho de Investigação da Noruega, antigo cliente da tecnológica. Segundo o organismo norueguês, os ficheiros deveriam ter sido eliminados em setembro.",
       "sourceName": "ITJobs",
-      "sourceUrl": "https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro"
+      "sourceUrl": "https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 57,
@@ -734,7 +2338,11 @@
       "status": "confirmado",
       "summary": "A Vorwerk Portugal confirmou acesso não autorizado a uma aplicação informática local e a cópia e publicação de dados pessoais de clientes e agentes, podendo incluir nome, morada, email e telefone. A aplicação foi colocada offline e a empresa diz não haver indícios de impacto nos equipamentos Bimby/Kobold nem nas aplicações Cookidoo e My Kobold.",
       "sourceName": "CtrlShift",
-      "sourceUrl": "https://ctrlshift.pt/ciberataque-bimby-vorwerk-dados/"
+      "sourceUrl": "https://ctrlshift.pt/ciberataque-bimby-vorwerk-dados/",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 58,
@@ -746,7 +2354,11 @@
       "status": "confirmado",
       "summary": "A caixa económica açoriana neutralizou uma tentativa de ciberataque e garante que os dados dos clientes estão seguros. Alguns serviços ficaram indisponíveis por precaução, sem que fossem identificados publicamente.",
       "sourceName": "MATT",
-      "sourceUrl": "https://www.matt.security/incidents/caixa-economica-de-angra-2026"
+      "sourceUrl": "https://www.matt.security/incidents/caixa-economica-de-angra-2026",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 60,
@@ -758,7 +2370,228 @@
       "status": "confirmado",
       "summary": "Um utilizador reportou uma autenticação que não fez; a ARTE, com o CNCS, corrigiu a falha de segurança na madrugada de 19 de dezembro e encerrou por precaução todas as sessões ativas. A agência diz não ter encontrado indícios de acesso indevido a dados pessoais dos cidadãos.",
       "sourceName": "TechBit",
-      "sourceUrl": "https://techbit.pt/autenticacao-gov-falha-sessoes-encerradas/"
+      "sourceUrl": "https://techbit.pt/autenticacao-gov-falha-sessoes-encerradas/",
+      "baseGov": {
+        "status": "publico",
+        "nipc": "508184509",
+        "baseEntity": "Agência para a Reforma Tecnológica do Estado, IP",
+        "period": "2023–2026",
+        "total": 4120857.29,
+        "count": 30,
+        "contracts": [
+          {
+            "date": "2026-12-14",
+            "price": 215992.85,
+            "supplier": "Shield Domain, SA",
+            "object": "AQUISIÇÃO DE COMPONENTES PARA EXPANSÃO DA CAPACIDADE DAS PLATAFORMAS DE CIBERSEGURANÇA DA ARTE",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16113288"
+          },
+          {
+            "date": "2026-12-10",
+            "price": 215972.8,
+            "supplier": "Shield Domain, SA",
+            "object": "Fornecimento de equipamentos, licenciamento, subscrições e suporte especializado destinados ao reforço das capacidades de proteção de aplicações e serviços digitais, bem como da segurança da infraestrutura de rede da ARTE na CCDR-N, assegurando o aumento da sua resiliência, disponibilidade e continuidade operacional.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16102704"
+          },
+          {
+            "date": "2026-11-27",
+            "price": 98170.0,
+            "supplier": "T.A.D. - Equipamentos de Informática, Lda",
+            "object": "AQUISIÇÃO DE PLATAFORMA DE TESTES DE SEGURANÇA APLICACIONAL (DAST)",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16009273"
+          },
+          {
+            "date": "2026-11-12",
+            "price": 17340.0,
+            "supplier": "Clouts, Lda.",
+            "object": "INSTALAÇÃO, SUPRESSÃO DE VULNERABILIDADES E ATUALIZAÇÃO DA PLATAFORMA MOODLE",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15970909"
+          },
+          {
+            "date": "2026-09-25",
+            "price": 202150.0,
+            "supplier": "NOESIS PORTUGAL - CONSULTADORIA EM SISTEMAS INFORMÁTICOS, S.A.",
+            "object": "AQUISIÇÃO DE LICENCIAMENTO PARA PLATAFORMA DE ANÁLISE DE SEGURANÇA COM INTELIGÊNCIA ARTIFICIAL",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15676385"
+          },
+          {
+            "date": "2026-08-19",
+            "price": 99514.3,
+            "supplier": "Sigmadetalhe, Lda.",
+            "object": "AQUISIÇÃO DE SOLUÇÃO AVANÇADA CYBERTHREAT INTELLIGENCE",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15514822"
+          },
+          {
+            "date": "2026-05-13",
+            "price": 236556.0,
+            "supplier": "Integrity SA",
+            "object": "AQUISIÇÃO DE SERVIÇOS DE CIBERSEGURANÇA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=14869304"
+          },
+          {
+            "date": "2025-11-13",
+            "price": 194334.0,
+            "supplier": "Noesis Portugal – Consultadoria em Sistemas Informáticos, S.A.",
+            "object": "AQUISIÇÃO DE PLATAFORMA DE ANÁLISE DE SEGURANÇA COM INTELIGÊNCIA ARTIFICIAL",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11943968"
+          },
+          {
+            "date": "2025-11-13",
+            "price": 184920.0,
+            "supplier": "VisionWare - Sistemas de Informação, SA",
+            "object": "AQUISIÇÃO DE SERVIÇOS SECURITY OPERATIONS CENTER - SOC",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11944345"
+          },
+          {
+            "date": "2025-10-03",
+            "price": 502979.06,
+            "supplier": "MULTIMAC HITO INNOVATION, S.A.",
+            "object": "Aquisição de expansão de capacidade para proteção contra ciber incidentes, em uso na AMA.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11765832"
+          },
+          {
+            "date": "2025-09-16",
+            "price": 238845.17,
+            "supplier": "Chief Security Officers, S.A.",
+            "object": "SOLUÇÃO SIEM",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11731627"
+          },
+          {
+            "date": "2025-09-09",
+            "price": 105190.0,
+            "supplier": "Integrity SA",
+            "object": "A prestação de serviços de cibersegurança.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11722699"
+          },
+          {
+            "date": "2025-06-26",
+            "price": 199018.62,
+            "supplier": "Shield Domain, S.A.",
+            "object": "RENOVAÇÃO FIREWALL DATA CENTER",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11546073"
+          },
+          {
+            "date": "2024-12-19",
+            "price": 30600.0,
+            "supplier": "SGSINTERNATIONAL CERTIFICATION SERVICES - SERVIÇOS INTERNACIONAIS DE CERTIFICAÇÃO, LDA",
+            "object": "A prestação de serviços de auditoria com vista à certificação segundo as normas NP ISO/IEC 27001 (doravante abreviadamente designada por ISO 27001), Quadro Nacional de Referência para a Cibersegurança (doravante abreviadamente designado por QNRCS) e NP EN ISO 9001:2015 (doravante abreviadamente designada por ISO 9001). O procedimento foi dividido em 2 lotes podendo os concorrentes responder para todos ou apenas a um dos lotes: a) Lote 1: prestação de serviços de auditoria com vista à certificação segundo a norma NP ISO/IEC 27001 e o Quadro Nacional de Referência para a Cibersegurança; b) Lote 2: prestação de serviços de auditoria com vista à certificação segundo a norma NP EN ISO 9001:2015.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11103209"
+          },
+          {
+            "date": "2024-11-08",
+            "price": 6749.49,
+            "supplier": "APCER",
+            "object": "A prestação de serviços de auditoria com vista à certificação segundo as normas NP ISO/IEC 27001 (doravante abreviadamente designada por ISO 27001), Quadro Nacional de Referência para a Cibersegurança (doravante abreviadamente designado por QNRCS) e NP EN ISO 9001:2015 (doravante abreviadamente designada por ISO 9001). O procedimento foi dividido em 2 lotes podendo os concorrentes responder para todos ou apenas a um dos lotes: a) Lote 1: prestação de serviços de auditoria com vista à certificação segundo a norma NP ISO/IEC 27001 e o Quadro Nacional de Referência para a Cibersegurança; b) Lote 2: prestação de serviços de auditoria com vista à certificação segundo a norma NP EN ISO 9001:2015.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11019064"
+          },
+          {
+            "date": "2024-10-28",
+            "price": 331901.0,
+            "supplier": "iNTEGRITY SA",
+            "object": "A aquisição de subscrição de plataforma tecnológica para a gestão de conformidade de referenciais normativos e serviços de consultoria de Segurança da Informação e Dados Pessoais.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11024305"
+          },
+          {
+            "date": "2024-10-16",
+            "price": 14519.0,
+            "supplier": "TAD - Equip. de Informática, Lda",
+            "object": "Aquisição de licença Burp Suite",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10975838"
+          },
+          {
+            "date": "2024-08-28",
+            "price": 28623.38,
+            "supplier": "Xpand Solutions - Informática e Novas Tecnologias, LDA",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915411"
+          },
+          {
+            "date": "2024-08-28",
+            "price": 16291.74,
+            "supplier": "Xpand Solutions - Informática e Novas Tecnologias, LDA",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915432"
+          },
+          {
+            "date": "2024-08-08",
+            "price": 41730.0,
+            "supplier": "IP Telecom, SA",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915237"
+          },
+          {
+            "date": "2024-08-08",
+            "price": 39250.0,
+            "supplier": "SIGMADETALHE, LDA",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915299"
+          },
+          {
+            "date": "2024-08-08",
+            "price": 28073.24,
+            "supplier": "Unipartner IT Services, S.A.",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915466"
+          },
+          {
+            "date": "2024-08-08",
+            "price": 21490.0,
+            "supplier": "Axianseu Digital Solutions, S.A.",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915479"
+          },
+          {
+            "date": "2024-08-03",
+            "price": 492118.78,
+            "supplier": "INETUM ESPAÑA, S.A. - Sucursal em Portugal",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915559"
+          },
+          {
+            "date": "2024-07-25",
+            "price": 5837.8,
+            "supplier": "Clouts Lda.",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 11 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915300"
+          },
+          {
+            "date": "2024-07-25",
+            "price": 6071.8,
+            "supplier": "CLARANET II SOLUTIONS, S.A.",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915510"
+          },
+          {
+            "date": "2024-07-25",
+            "price": 1325.0,
+            "supplier": "Iberdigital Serviços de Informática Lda",
+            "object": "Aquisição e renovação de software em uso na AMA, repartido por 10 Lotes: - Lote 1: Solução de proteção contra o risco digital; - Lote 2: Solução de segurança e recuperação de AD; - Lote 3: Pacote de software para desenho e formação de imagens; - Lote 4: Pacote de software para gestão de projetos; - Lote 5: Pacote de software para comunicações e multimédia; - Lote 6: Sistemas de gestão de documentos; - Lote 7: Ferramentas de interface gráfica de utilizador (GUI); - Lote 8: Pacote de software para criação de documentos; - Lote 9: Pacote de software para desenho e formação de imagens; - Lote 10: Pacote de software para criação de documentos.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10915535"
+          },
+          {
+            "date": "2024-06-07",
+            "price": 169729.92,
+            "supplier": "iNTEGRITY SA",
+            "object": "Prestação de serviços de cibersegurança, repartidos por dois lotes, de acordo com os seguintes termos: - O Lote 1 relativo a serviço de pen-testing, em tempo real, suportado em ferramenta (software) ou website e os respetivos serviços de instalação, parametrização e formação, - O Lote 2 relativo a um serviço continuado e persistente de testes de intrusão.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10762354"
+          },
+          {
+            "date": "2024-02-06",
+            "price": 332783.34,
+            "supplier": "Multimac Hito Innovation, SA",
+            "object": "CPI 69/23/DCP/DSI/AQUISIÇÃO DE SOLUÇÃO DE PROTECAO DE DADOS CONTRA CIBERATAQUES",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10546877"
+          },
+          {
+            "date": "2023-11-07",
+            "price": 42780.0,
+            "supplier": "AXIANSEU DIGITAL SOLUTIONS S.A.",
+            "object": "CP n.º 87/23/DCP/DIT/Aquisição de Serviços de Implementação das Soluções de Segurança Microsoft 365",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10558206"
+          }
+        ],
+        "note": "A ARTE é fornecedora transversal do Estado: parte da despesa não é só para si."
+      }
     },
     {
       "id": 49,
@@ -770,7 +2603,11 @@
       "status": "confirmado",
       "summary": "Site desfigurado às 08:00 locais com «HACKED by GOTHIC PANDA ENTERPRISES», reposto cerca das 08:45. Sem indícios de dados pessoais sensíveis comprometidos; capacidade de socorro intacta.",
       "sourceName": "CrimeSite (Lusa/Público)",
-      "sourceUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443"
+      "sourceUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443",
+      "baseGov": {
+        "status": "sem_adjudicante",
+        "note": "SRPCBA sem adjudicante identificado no Portal BASE."
+      }
     },
     {
       "id": 50,
@@ -782,7 +2619,11 @@
       "status": "confirmado",
       "summary": "Ciberataque detetado pelos sistemas internos no domingo; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar. Sem indícios, até agora, de dados ou contas de clientes comprometidos.",
       "sourceName": "ITJobs (Lusa)",
-      "sourceUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato"
+      "sourceUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato",
+      "baseGov": {
+        "status": "sem_adjudicante",
+        "note": "CGD sem contratos como adjudicante no Portal BASE (banco público fora do regime geral de contratação)."
+      }
     },
     {
       "id": 51,
@@ -794,7 +2635,11 @@
       "status": "confirmado",
       "summary": "Suspendeu o homebanking «por razões de segurança e prevenção» depois de detetar ataques dirigidos à sua infraestrutura; agências físicas abertas.",
       "sourceName": "Público (via Nelson Brilhante)",
-      "sourceUrl": "https://nelsonbrilhante.com/record/NB-L212"
+      "sourceUrl": "https://nelsonbrilhante.com/record/NB-L212",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     },
     {
       "id": 59,
@@ -806,7 +2651,34 @@
       "status": "confirmado",
       "summary": "Acesso indevido numa empresa externa que gere as avaliações de clientes expôs email, referência/data da encomenda e produtos comprados, com possível acesso à morada de entrega e ao número do Cartão de Cidadão. Clientes notificados por email; site e apps sem impacto.",
       "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao"
+      "sourceUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
+    },
+    {
+      "id": 68,
+      "entity": "Grupo Azevedos",
+      "occurredOn": "2026-12-22",
+      "dateLabel": "22 dez (reivindicado)",
+      "sector": "Saúde",
+      "attackType": "Ransomware (reivindicado)",
+      "status": "por_confirmar",
+      "summary": "O grupo The Gentlemen listou o Grupo Azevedos (grupoazevedos.com), grupo farmacêutico português, no seu site de fugas e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade.",
+      "sourceName": "SOCRadar",
+      "sourceUrl": "https://ransomware.socradar.io/victims/grupo-azevedos-the-gentlemen-6c5e073b",
+      "baseGov": {
+        "status": "privado",
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+      }
     }
-  ]
+  ],
+  "baseGov": {
+    "source": "Portal BASE (IMPIC) via dados.gov.pt, contratos 2023–2026 (dataset atualizado 20 dez 2026)",
+    "method": "Contratos cyber núcleo explícitos por palavras-chave no objeto/CPV, adjudicante = NIPC da entidade. Preço contratual (em regra s/IVA), data de celebração; plurianuais contam inteiros no ano de celebração. Não é despesa paga nem anualizada; cyber dentro de contratos IT genéricos e lotes sem objeto explícito escapa — subestima.",
+    "publicEntities": 38,
+    "contracts": 197,
+    "total": 32759950.38
+  }
 }

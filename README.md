@@ -43,6 +43,15 @@ filtros a partir dos dados — não é preciso mexer no `index.html`.
 
 > Estado: preparado localmente, **ainda não publicado**.
 
-##&nbsp;Autor
+## Contratos BASE.gov (2026-12-23)
 
-Daniel&nbsp;Pereira  
+Cada incidente tem `baseGov`: nas entidades públicas/Estado, NIPC do
+adjudicante, total e timeline de contratos de cibersegurança núcleo
+explícitos celebrados em 2023–2026 no Portal BASE (IMPIC, via
+dados.gov.pt; dataset atualizado 20 dez 2026), com data, preço contratual,
+fornecedor, objeto e link BASE. Preço contratual ≠ despesa paga nem
+anualizada; plurianuais contam inteiros no ano de celebração; cyber dentro
+de contratos IT genéricos escapa — os totais subestimam. Privadas:
+`status: privado`, sem dados públicos. SIRP/SRPCBA/CGD/plataforma
+GESAutarquia: `sem_adjudicante`. Ao regenerar `data.json` a partir do
+artifact, preservar `baseGov` por `id` (ou recalcular do dataset IMPIC).
