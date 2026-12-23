@@ -66,9 +66,24 @@ section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:
 input,select,button.clear{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit}
 button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{border-color:var(--accent)}
 .count{color:var(--muted);margin:12px 2px 0;font-size:14px}
-.month-head{display:flex;align-items:baseline;gap:14px;margin:34px 0 14px;flex-wrap:wrap}
-.month-head h3{font-size:28px;letter-spacing:-.02em;margin:0;text-transform:capitalize}
-.month-head span{color:var(--muted)}.month-head::after{content:"";flex:1;height:1px;background:var(--border)}
+.month-tabs{display:grid;gap:14px}
+.month-group{border:1px solid var(--border);border-radius:var(--radius);background:rgba(16,28,48,.55);overflow:hidden}
+.month-group.open{border-color:rgba(56,189,248,.5)}
+.month-head{margin:0}
+.month-tab{display:flex;align-items:center;gap:14px;width:100%;padding:18px 22px;background:none;border:0;color:var(--text);cursor:pointer;font:inherit;text-align:left;flex-wrap:wrap}
+.month-tab:hover{background:rgba(56,189,248,.07)}
+.month-tab:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.month-tab .mname{font-size:26px;font-weight:800;letter-spacing:-.02em;text-transform:capitalize}
+.month-tab .mcount{color:var(--muted);font-size:14px}
+.month-tab .mstate{margin-left:auto;color:var(--accent);font-weight:800;font-size:14px;white-space:nowrap}
+.month-tab .chev{display:inline-block;transition:transform .18s;font-size:18px}
+.month-tab[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.month-panel{padding:4px 22px 22px}
+.month-panel[hidden]{display:none}
+.tabs-tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.tabs-tools button{padding:9px 16px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;font:inherit;font-size:14px}
+.tabs-tools button:hover{border-color:var(--accent)}
+.tabs-tools button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .timeline{position:relative;padding-left:26px}.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--accent2),transparent)}
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .card{position:relative;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:20px;transition:transform .15s,border-color .15s}
@@ -153,7 +168,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 
   <section id="casos">
     <h2 class="sec">Casos</h2>
-    <p class="secsub">Timeline do mais recente para o mais antigo, agrupada por mês. Pesquisa por entidade, resumo, tipo de ataque ou fonte.</p>
+    <p class="secsub">Casos agrupados em abas por mês, do mais recente para o mais antigo — o último mês vem aberto, os restantes abrem ao clicar. Pesquisa por entidade, resumo, tipo de ataque ou fonte.</p>
     <div class="controls">
       <div class="controls-grid">
         <input id="q" type="search" placeholder="Pesquisar entidade, resumo, fonte…" aria-label="Pesquisar">
@@ -163,6 +178,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
         <button class="clear" id="clear" type="button">Limpar filtros</button>
       </div>
       <p class="count" id="count" role="status"></p>
+    </div>
+    <div class="tabs-tools">
+      <button type="button" id="openAll">Abrir todos os meses</button>
+      <button type="button" id="closeAll">Fechar todos os meses</button>
     </div>
     <div id="list"></div>
   </section>
@@ -210,6 +229,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 let incidents=[], activeMonth='';
+let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
 
 function fill(id,vals){[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;$(id).appendChild(o)})}
 function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
@@ -233,7 +253,7 @@ function card(i){
   </article>`;
 }
 
-function render(){
+function render(focusKey){
   const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
   const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
       &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)
@@ -242,13 +262,32 @@ function render(){
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(activeMonth?` · mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`:'');
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
   document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
-  if(!rows.length){$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';return}
+  // Mudança de filtros repõe o estado das abas: sem filtros abre só o último mês;
+  // com pesquisa/filtros abre todos os meses com resultados, para nada ficar escondido.
+  const sig=JSON.stringify([q,sec,st,ty,activeMonth]);
+  if(sig!==prevFilterSig){openMonths=null;prevFilterSig=sig}
+  if(!rows.length){currentKeys=[];currentOpen=[];$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';return}
   const groups={};rows.forEach(i=>{const k=i.occurredOn.slice(0,7);(groups[k]??=[]).push(i)});
-  $('list').innerHTML=Object.keys(groups).sort().reverse().map(k=>{
-    const [y,m]=k.split('-'),g=groups[k];
-    return `<div class="month-head"><h3>${MONTHS[+m-1]} ${y}</h3><span>${g.length} ${g.length===1?'caso':'casos'}</span></div>
-      <div class="timeline"><div class="cards">${g.map(card).join('')}</div></div>`;
-  }).join('');
+  const keys=Object.keys(groups).sort().reverse();
+  currentKeys=keys;
+  const filtering=!!(q||sec||st||ty||activeMonth);
+  const openSet=openMonths?new Set([...openMonths].filter(k=>keys.includes(k))):new Set(filtering?keys:keys.slice(0,1));
+  currentOpen=[...openSet];
+  $('list').innerHTML='<div class="month-tabs">'+keys.map(k=>{
+    const [y,m]=k.split('-'),g=groups[k],open=openSet.has(k);
+    const conf=g.filter(i=>i.status==='confirmado').length;
+    return `<div class="month-group${open?' open':''}">
+      <h3 class="month-head"><button type="button" class="month-tab" id="tab-${k}" data-month="${k}" aria-expanded="${open}" aria-controls="panel-${k}">
+        <span class="mname">${MONTHS[+m-1]} ${y}</span>
+        <span class="mcount">${g.length} ${g.length===1?'caso':'casos'} · ${conf} confirmado${conf===1?'':'s'} · ${g.length-conf} por confirmar</span>
+        <span class="mstate">${open?'Fechar':'Abrir'} <span class="chev" aria-hidden="true">▾</span></span>
+      </button></h3>
+      <div class="month-panel" id="panel-${k}" role="region" aria-labelledby="tab-${k}"${open?'':' hidden'}>
+        <div class="timeline"><div class="cards">${g.map(card).join('')}</div></div>
+      </div>
+    </div>`;
+  }).join('')+'</div>';
+  if(focusKey){const b=document.querySelector(`.month-tab[data-month="${focusKey}"]`);if(b)b.focus()}
 }
 
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
@@ -288,7 +327,15 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   }));
 
   fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
-  ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',render));
+  ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',()=>render()));
+  $('list').addEventListener('click',e=>{
+    const b=e.target.closest('.month-tab');if(!b)return;
+    if(!openMonths)openMonths=new Set(currentOpen);
+    openMonths.has(b.dataset.month)?openMonths.delete(b.dataset.month):openMonths.add(b.dataset.month);
+    render(b.dataset.month);
+  });
+  $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
+  $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
   $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';render()});
   render();
 }).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
