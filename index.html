@@ -46,6 +46,8 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .cncs{border:1px solid var(--border);background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(129,140,248,.08));border-radius:var(--radius);padding:22px;margin:6px 0 14px}
 .cncs h2{margin:4px 0 6px;font-size:26px;letter-spacing:-.02em}.cncs p{color:var(--muted);margin:6px 0}.cncs b{color:var(--text)}
 .cncs .nums{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0 6px}.cncs .nums div b{font-size:34px;display:block;line-height:1;color:var(--accent)}.cncs .nums div span{color:var(--muted);font-size:13.5px}
+.alert{border:1px solid rgba(251,191,36,.55);background:linear-gradient(135deg,rgba(251,191,36,.16),rgba(251,113,133,.10));border-radius:var(--radius);padding:22px;margin:6px 0 14px}
+.alert .eyebrow{color:var(--warn)}.alert h2{margin:4px 0 6px;font-size:26px;letter-spacing:-.02em}.alert p{color:var(--muted);margin:6px 0}.alert b{color:var(--text)}.alert .badge{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
 .latest h2{margin:4px 0 6px;font-size:26px}.latest p{color:var(--muted);margin:6px 0}
 section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;margin:0 0 6px}.secsub{color:var(--muted);margin:0 0 20px;max-width:720px}
 .grid2{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
@@ -127,6 +129,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div><b>+41%</b><span>ataques de ransomware</span></div>
     </div>
     <p>O <b>Centro Nacional de Cibersegurança (CNCS)</b> publica apenas números agregados — <b>não publica lista das entidades</b> que reportam incidentes. Este registo cobre só os casos que se tornaram públicos nas notícias; os <span id="cncsTotal">casos</span> aqui listados são uma fração dos 5.797 registados oficialmente. <span style="white-space:nowrap">Fonte: CNCS via Lusa.</span></p>
+  </div>
+
+  <div class="alert" id="modo-alerta">
+    <span class="badge">⚠ Destaque · 22 dez 2026</span>
+    <div class="eyebrow">Contexto oficial · Governo</div>
+    <h2>Gabinete de Crise ativado em Modo de Alerta</h2>
+    <p>A <b>22 de dezembro de 2026</b>, por proposta da <b>Secretária-Geral do Sistema de Segurança Interna (SG-SSI)</b>, o <b>Conselho Superior de Segurança do Ciberespaço</b> ativou o Gabinete de Crise no <b>Modo de Alerta</b>, perante o <b>agravamento significativo</b> da situação no ciberespaço global e nacional, especialmente nas últimas semanas.</p>
+    <p>O Conselho aponta um aumento muito expressivo de incidentes e da velocidade de exploração de vulnerabilidades, acelerada por <b>ferramentas de inteligência artificial para fins ofensivos</b> — mais depressa do que a capacidade de resposta defensiva — afetando organizações públicas e privadas de diversos setores. O Modo de Alerta reforça a articulação entre as entidades do Gabinete de Crise (PJ, SIS, SIED, CNCS e COCiber); não equivale, por si só, a uma declaração de crise.</p>
+    <p><a href="https://portugal.gov.pt/gc25/comunicacao/comunicados/reuniao-do-conselho-superior-de-seguranca-do-ciberespaco" target="_blank" rel="noopener">Comunicado oficial — portugal.gov.pt ↗</a> · <a href="https://portugal.gov.pt/gc25/comunicacao/noticias/ciberseguranca-gabinete-de-crise-ativado-em-modo-de-alerta-" target="_blank" rel="noopener">Notícia do Governo ↗</a></p>
   </div>
 
   <div class="latest" id="latest" hidden></div>
