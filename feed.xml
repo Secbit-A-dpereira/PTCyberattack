@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>PTCyberattack — casos novos</title>
+<link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
+<description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
+<language>pt-PT</language>
+<lastBuildDate>Thu, 24 Dec 2026 13:25:44 +0000</lastBuildDate>
+<atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
+<ttl>1440</ttl>
+<item>
+<title>Banco Credibom — revelado a 24 dez 2026 (confirmado)</title>
+<link>https://www.credibom.pt/institucional/informacoes-gerais</link>
+<guid isPermaLink="false">ptcyberattack-2026-78</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Confirmado · Banca e finanças · Nacional (Nacional) · Acesso indevido via plataforma externa. Incidente numa plataforma externa com acesso não autorizado a informação de utilizadores do simulador de crédito: nome, contactos, NIF e rendimento mensal poderão ter sido acedidos (Pplware, 24 dez). O banco diz ter resolvido o incidente e notificado as autoridades competentes.</description>
+</item>
+<item>
+<title>Endesa Portugal — 23 dez (confirmado) 2026 (confirmado)</title>
+<link>https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/</link>
+<guid isPermaLink="false">ptcyberattack-2026-77</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Nacional</category>
+<description>Confirmado · Água e energia · Nacional (Nacional) · Incidente num fornecedor tecnológico. A Endesa bloqueou por precaução o acesso à My Endesa, a sua área de cliente em Portugal, após um incidente de cibersegurança num fornecedor tecnológico não identificado. A empresa diz não ter encontrado, até ao momento, sinais de acesso indevido a dados de clientes, e o fornecimento de eletricidade e gás não foi afetado.</description>
+</item>
+<item>
+<title>IKEA Portugal (via Yotpo) — 23 dez (clientes em PT notificados) 2026 (confirmado)</title>
+<link>https://www.nowcanal.pt/ultimas/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal</link>
+<guid isPermaLink="false">ptcyberattack-2026-74</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Comércio e retalho</category>
+<category>Nacional</category>
+<description>Confirmado · Comércio e retalho · Nacional (Nacional) · Fuga via fornecedor. Ciberataque ao fornecedor externo de avaliações (Yotpo): dados de clientes foram acedidos e transferidos sem autorização. A 23 dez a IKEA avisou por email clientes em Portugal que enviaram ou foram convidados a enviar avaliações em 2024 ou antes; podem estar afetados nome/alcunha, email e informação da encomenda avaliada. Fuga dada como contida e autoridades notificadas.</description>
+</item>
+<item>
+<title>Fidelidade — 23 dez (reivindicado) 2026 (por confirmar)</title>
+<link>https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35</link>
+<guid isPermaLink="false">ptcyberattack-2026-73</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade (fidelidade.pt) no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>Grupo Azevedos — 22 dez (reivindicado) 2026 (por confirmar)</title>
+<link>https://ransomware.socradar.io/victims/grupo-azevedos-the-gentlemen-6c5e073b</link>
+<guid isPermaLink="false">ptcyberattack-2026-68</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Saúde</category>
+<category>Nacional</category>
+<description>Por confirmar · Saúde · Nacional (Nacional) · Ransomware (reivindicado). O grupo The Gentlemen listou o Grupo Azevedos (grupoazevedos.com), grupo farmacêutico português, no seu site de fugas e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>Brico Depôt — 21 dez (notificado) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao</link>
+<guid isPermaLink="false">ptcyberattack-2026-59</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Comércio e retalho</category>
+<category>Nacional</category>
+<description>Confirmado · Comércio e retalho · Nacional (Nacional) · Fuga via fornecedor. Acesso indevido numa empresa externa que gere as avaliações de clientes expôs email, referência/data da encomenda e produtos comprados, com possível acesso à morada de entrega e ao número do Cartão de Cidadão. Clientes notificados por email; site e apps sem impacto.</description>
+</item>
+<item>
+<title>Caixa Agrícola de Mafra — 21 dez (anunciado) 2026 (confirmado)</title>
+<link>https://nelsonbrilhante.com/record/NB-L212</link>
+<guid isPermaLink="false">ptcyberattack-2026-51</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Lisboa</category>
+<description>Confirmado · Banca e finanças · Lisboa (Área Metropolitana de Lisboa) · Intrusão. Suspendeu o homebanking «por razões de segurança e prevenção» depois de detetar ataques dirigidos à sua infraestrutura; agências físicas abertas.</description>
+</item>
+<item>
+<title>Caixa Geral de Depósitos — 20 dez (confirmado a 21 dez) 2026 (confirmado)</title>
+<link>https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato</link>
+<guid isPermaLink="false">ptcyberattack-2026-50</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Confirmado · Banca e finanças · Nacional (Nacional) · Intrusão. Ciberataque detetado pelos sistemas internos no domingo; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar. Sem indícios, até agora, de dados ou contas de clientes comprometidos.</description>
+</item>
+<item>
+<title>Proteção Civil dos Açores (SRPCBA) — 20 dez 2026 (confirmado)</title>
+<link>https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443</link>
+<guid isPermaLink="false">ptcyberattack-2026-49</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Açores</category>
+<description>Confirmado · Administração pública · Açores (Açores) · Defacement. Site desfigurado às 08:00 locais com «HACKED by GOTHIC PANDA ENTERPRISES», reposto cerca das 08:45. Sem indícios de dados pessoais sensíveis comprometidos; capacidade de socorro intacta.</description>
+</item>
+<item>
+<title>GoFit (Lisboa) — 19 dez 2026 (confirmado)</title>
+<link>https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/</link>
+<guid isPermaLink="false">ptcyberattack-2026-76</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<category>Política e sociedade</category>
+<category>Lisboa</category>
+<description>Confirmado · Política e sociedade · Lisboa (Área Metropolitana de Lisboa) · Acesso indevido a dados de clientes. A cadeia de ginásios GoFit sofreu um ciberataque que expôs dados de identificação, contactos, moradas, emails, datas de nascimento e cópias de cartões de cidadão de clientes. A empresa diz ter bloqueado novos acessos e comunicado o caso à CNPD, sem divulgar o número de afetados.</description>
+</item>
+<item>
+<title>Autenticação.gov (ARTE) — 17 dez (reportado) 2026 (confirmado)</title>
+<link>https://techbit.pt/autenticacao-gov-falha-sessoes-encerradas/</link>
+<guid isPermaLink="false">ptcyberattack-2026-60</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Autenticação não autorizada. Um utilizador reportou uma autenticação que não fez; a ARTE, com o CNCS, corrigiu a falha de segurança na madrugada de 19 de dezembro e encerrou por precaução todas as sessões ativas. A agência diz não ter encontrado indícios de acesso indevido a dados pessoais dos cidadãos.</description>
+</item>
+<item>
+<title>Caixa Económica da Misericórdia de Angra do Heroísmo — 16 dez (revelado) 2026 (confirmado)</title>
+<link>https://www.matt.security/incidents/caixa-economica-de-angra-2026</link>
+<guid isPermaLink="false">ptcyberattack-2026-58</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Açores</category>
+<description>Confirmado · Banca e finanças · Açores (Açores) · Tentativa de ciberataque. A caixa económica açoriana neutralizou uma tentativa de ciberataque e garante que os dados dos clientes estão seguros. Alguns serviços ficaram indisponíveis por precaução, sem que fossem identificados publicamente.</description>
+</item>
+<item>
+<title>Vorwerk Portugal (Bimby/Kobold) — 16 dez (revelado) 2026 (confirmado)</title>
+<link>https://ctrlshift.pt/ciberataque-bimby-vorwerk-dados/</link>
+<guid isPermaLink="false">ptcyberattack-2026-57</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Comércio e retalho</category>
+<category>Nacional</category>
+<description>Confirmado · Comércio e retalho · Nacional (Nacional) · Fuga de dados. A Vorwerk Portugal confirmou acesso não autorizado a uma aplicação informática local e a cópia e publicação de dados pessoais de clientes e agentes, podendo incluir nome, morada, email e telefone. A aplicação foi colocada offline e a empresa diz não haver indícios de impacto nos equipamentos Bimby/Kobold nem nas aplicações Cookidoo e My Kobold.</description>
+</item>
+<item>
+<title>OutSystems — 15 dez (revelado) 2026 (confirmado)</title>
+<link>https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro</link>
+<guid isPermaLink="false">ptcyberattack-2026-62</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Nacional</category>
+<description>Confirmado · Tecnologia e telecom · Nacional (Nacional) · Intrusão e roubo de dados. Um ataque informático à OutSystems comprometeu cópias de segurança com dados de cerca de 28 mil pessoas e informações sobre projetos científicos do Conselho de Investigação da Noruega, antigo cliente da tecnológica. Segundo o organismo norueguês, os ficheiros deveriam ter sido eliminados em setembro.</description>
+</item>
+<item>
+<title>Universidade da Madeira — meados de dez (revelado a 16 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96032-universidade-da-madeira-sofre-ciberataque-com-fuga-de-dados-e-limita-plataformas</link>
+<guid isPermaLink="false">ptcyberattack-2026-48</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<category>Educação</category>
+<category>Madeira</category>
+<description>Confirmado · Educação · Madeira (Madeira) · Fuga de dados. Extração e divulgação externa de dados pessoais da comunidade académica; plataformas limitadas, subsites desatualizados desligados e pedido de mudança de password institucional.</description>
+</item>
+<item>
+<title>Grupo JRC — 14 dez (reivindicado) 2026 (por confirmar)</title>
+<link>https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9</link>
+<guid isPermaLink="false">ptcyberattack-2026-66</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>Indústria e construção</category>
+<category>Nacional</category>
+<description>Por confirmar · Indústria e construção · Nacional (Nacional) · Ransomware (reivindicado). O grupo Qilin listou o Grupo JRC (grupojrc.pt), grupo industrial português, no seu site de fugas, alegando um ataque de ransomware com roubo de dados. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>Dominios.pt — 14 dez (identificado) 2026 (confirmado)</title>
+<link>https://secbit-a-dpereira.github.io/PTCyberattack/#casos</link>
+<guid isPermaLink="false">ptcyberattack-2026-47</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Nacional</category>
+<description>Confirmado · Tecnologia e telecom · Nacional (Nacional) · Acesso não autorizado. Acesso não autorizado a dados de acesso da área de cliente; passwords e configuração 2FA invalidadas e clientes avisados a 15 dez.</description>
+</item>
+<item>
+<title>OCR — 12 dez (reivindicado) 2026 (por confirmar)</title>
+<link>https://www.ransomware.live/id/T0NSQHJoeXNpZGE</link>
+<guid isPermaLink="false">ptcyberattack-2026-65</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Nacional</category>
+<description>Por confirmar · Tecnologia e telecom · Nacional (Nacional) · Ransomware (reivindicado). O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>Banco BAI Europa — 11–12 dez 2026 (confirmado)</title>
+<link>https://www.itjobs.pt/noticias/2041/bai-europa-alvo-de-ataque-informatico-clientes-continuam-sem-acesso-aos-canais-digitais</link>
+<guid isPermaLink="false">ptcyberattack-2026-46</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Confirmado · Banca e finanças · Nacional (Nacional) · Intrusão. Incidente de segurança afetou os canais digitais, suspensos por precaução; clientes sem homebanking/app durante dias. O banco garante que não houve prejuízo para os clientes.</description>
+</item>
+<item>
+<title>Vitória FC (Setúbal) — 10 dez 2026 (confirmado)</title>
+<link>https://threatmap24.com/incidents/2026-12-10-vitoria-fc-football-club-in-setubal</link>
+<guid isPermaLink="false">ptcyberattack-2026-75</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<category>Política e sociedade</category>
+<category>Setúbal</category>
+<description>Confirmado · Política e sociedade · Setúbal (Península de Setúbal) · Ciberataque a servidor de sócios. Um ciberataque obrigou o Vitória FC a isolar o servidor de gestão de sócios. O pagamento online de quotas foi reposto, mas o atendimento presencial manteve-se encerrado.</description>
+</item>
+<item>
+<title>Libax — 10–11 dez 2026 (confirmado)</title>
+<link>https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas</link>
+<guid isPermaLink="false">ptcyberattack-2026-56</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Nacional</category>
+<description>Confirmado · Tecnologia e telecom · Nacional (Nacional) · Intrusão e mineração de criptomoedas. Atacantes comprometeram um servidor Windows sem atualizar da Libax, cuja plataforma é usada por cerca de 600 mediadores de seguros, e usaram-no para minerar criptomoedas. A empresa substituiu o servidor, renovou credenciais e diz não ter encontrado indícios de acesso à base de dados.</description>
+</item>
+<item>
+<title>Jogos Santa Casa — 10 dez 2026 (confirmado)</title>
+<link>https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027</link>
+<guid isPermaLink="false">ptcyberattack-2026-45</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<category>Jogos</category>
+<category>Nacional</category>
+<description>Confirmado · Jogos · Nacional (Nacional) · Intrusão. Ciberataque aos sistemas de jogo; a Santa Casa admitiu a exposição de dados de uma «pequena fração» dos apostadores.</description>
+</item>
+<item>
+<title>Vimágua (Guimarães) — 9–10 dez 2026 (confirmado)</title>
+<link>https://www.vimagua.pt/n/i/1045</link>
+<guid isPermaLink="false">ptcyberattack-2026-72</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Braga</category>
+<description>Confirmado · Água e energia · Braga (Norte) · Intrusão. A Vimágua EIM SA confirmou atividade maliciosa em servidores com dados pessoais de clientes (nome e contactos) entre 9 e 10 dez; acesso ou extração de dados não confirmado nem excluído. SIG isolado da Internet, investigação forense e notificação à CNPD.</description>
+</item>
+<item>
+<title>Placard — 8 dez (revelado) 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web</link>
+<guid isPermaLink="false">ptcyberattack-2026-55</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<category>Jogos</category>
+<category>Nacional</category>
+<description>Por confirmar · Jogos · Nacional (Nacional) · Alegada fuga de dados. Um vendedor na dark web alegou ter cerca de 449 mil registos ligados ao Placard, incluindo contactos, NIF e registos de verificação de identidade de apostas. Não há confirmação de que a entidade tenha sido atacada nem verificação independente da alegação.</description>
+</item>
+<item>
+<title>NOWO — 8 dez (revelado) 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web</link>
+<guid isPermaLink="false">ptcyberattack-2026-54</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Nacional</category>
+<description>Por confirmar · Tecnologia e telecom · Nacional (Nacional) · Alegada fuga de dados. Um vendedor na dark web alegou ter cerca de 533 mil registos de clientes da NOWO, num pacote com contactos, moradas e NIF. Não há confirmação de que a empresa tenha sido atacada nem verificação independente da alegação.</description>
+</item>
+<item>
+<title>moey! — 8 dez (revelado) 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web</link>
+<guid isPermaLink="false">ptcyberattack-2026-53</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Alegada fuga de dados. Um vendedor na dark web alegou ter cerca de 617 mil registos de clientes da moey!, num pacote com contactos, moradas e NIF. A moey! disse não ter identificado indícios de acesso indevido aos seus sistemas nem aos do Grupo Crédito Agrícola.</description>
+</item>
+<item>
+<title>EPAL — 8 dez 2026 (confirmado)</title>
+<link>https://rr.pt/noticia/pais/2026/12/10/piratas-informaticos-acederam-a-dados-de-trabalhadores-e-clientes-da-epal/496994/</link>
+<guid isPermaLink="false">ptcyberattack-2026-44</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Nacional</category>
+<description>Confirmado · Água e energia · Nacional (Nacional) · Intrusão. Ataque reivindicado pelo Islanders New Generation Cartel; a 10 dez a EPAL admitiu acesso a dados de trabalhadores e clientes. Abastecimento e qualidade da água sem impacto.</description>
+</item>
+<item>
+<title>Ministério da Justiça (Plataforma Digital da Justiça) — 7–8 dez 2026 (confirmado)</title>
+<link>https://portugal.gov.pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca</link>
+<guid isPermaLink="false">ptcyberattack-2026-43</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Defacement. Página desfigurada com a assinatura Gothic Panda na noite de 7 dez; plataforma reposta a 9 dez. O ministério diz que o Citius não foi afetado e não há indícios de acesso a dados pessoais; CNCS e PJ investigam.</description>
+</item>
+<item>
+<title>Biblioteca Nacional de Portugal — 7 dez 2026 (confirmado)</title>
+<link>https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico</link>
+<guid isPermaLink="false">ptcyberattack-2026-42</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Defacement. Cinco sites no mesmo servidor alterados pelo Panda_Gótico (catálogo, PORBASE, Depósito Legal, ISSN, ISMN); a BNP confirmou depois intrusão e acesso não autorizado a servidores, sem alterações a registos bibliográficos.</description>
+</item>
+<item>
+<title>The Best 3C (O Melhor Croissant da Rua) — 4 dez (reivindicado) 2026 (por confirmar)</title>
+<link>https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu</link>
+<guid isPermaLink="false">ptcyberattack-2026-64</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<category>Comércio e retalho</category>
+<category>Nacional</category>
+<description>Por confirmar · Comércio e retalho · Nacional (Nacional) · Ransomware (reivindicado). O grupo The Gentlemen reivindicou um ataque à empresa portuguesa por trás da cadeia O Melhor Croissant da Rua e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>Juntas de freguesia (plataforma GESAutarquia) — 1 dez 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda</link>
+<guid isPermaLink="false">ptcyberattack-2026-41</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Nacional</category>
+<description>Confirmado · Autarquias · Nacional (Nacional) · Defacement. Pelo menos 31 subdomínios da plataforma GESAutarquia desfigurados, incluindo o de suporte.</description>
+</item>
+<item>
+<title>CDU — 1 dez 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda</link>
+<guid isPermaLink="false">ptcyberattack-2026-40</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>Política e sociedade</category>
+<category>Nacional</category>
+<description>Confirmado · Política e sociedade · Nacional (Nacional) · Defacement. Três sites da CDU desfigurados com a assinatura Gothic Panda, no defacement em massa da plataforma GESAutarquia.</description>
+</item>
+<item>
+<title>Câmara Municipal de Vila Viçosa — 29 nov 2026 (por confirmar)</title>
+<link>https://www.offcept.com/labs/gothic-panda-defacements-portugal</link>
+<guid isPermaLink="false">ptcyberattack-2026-71</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Évora</category>
+<description>Por confirmar · Autarquias · Évora (Alentejo) · Defacement. O site da Câmara Municipal de Vila Viçosa foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia.</description>
+</item>
+<item>
+<title>Câmara Municipal de Reguengos de Monsaraz — 29 nov 2026 (por confirmar)</title>
+<link>https://www.offcept.com/labs/gothic-panda-defacements-portugal</link>
+<guid isPermaLink="false">ptcyberattack-2026-70</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Évora</category>
+<description>Por confirmar · Autarquias · Évora (Alentejo) · Defacement. O site da Câmara Municipal de Reguengos de Monsaraz foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia.</description>
+</item>
+<item>
+<title>Câmara Municipal de Montemor-o-Novo — 29 nov 2026 (por confirmar)</title>
+<link>https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico</link>
+<guid isPermaLink="false">ptcyberattack-2026-39</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Évora</category>
+<description>Por confirmar · Autarquias · Évora (Alentejo) · Defacement. Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou.</description>
+</item>
+<item>
+<title>Câmara Municipal de Évora — 29 nov 2026 (por confirmar)</title>
+<link>https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico</link>
+<guid isPermaLink="false">ptcyberattack-2026-38</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Évora</category>
+<description>Por confirmar · Autarquias · Évora (Alentejo) · Defacement. Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou.</description>
+</item>
+<item>
+<title>Câmara Municipal de Oeiras («O Meu Bairro») — 26 nov 2026 (confirmado)</title>
+<link>https://m80.pt/noticia/plataforma-da-camara-de-oeiras-alvo-de-ciberataque</link>
+<guid isPermaLink="false">ptcyberattack-2026-37</guid>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Lisboa</category>
+<description>Confirmado · Autarquias · Lisboa (Área Metropolitana de Lisboa) · Acesso indevido a dados. Acesso não autorizado à plataforma de ocorrências com obtenção indevida de dados dos utilizadores; passwords anuladas e alerta para SMS fraudulentas. Quem reivindica fala em ~74 GB, não confirmado.</description>
+</item>
+<item>
+<title>ADENE (Portal SCE) — 23 nov 2026 (confirmado)</title>
+<link>https://www.comparaja.pt/energia/noticias/adene-suspende-sistema-certificacao-energetica-ciberataque-novembro-2026</link>
+<guid isPermaLink="false">ptcyberattack-2026-36</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Nacional</category>
+<description>Confirmado · Água e energia · Nacional (Nacional) · Intrusão. Sistema de certificação energética suspenso depois de um ciberataque; plano de resposta ativado e sistemas isolados.</description>
+</item>
+<item>
+<title>Ministério Público — 21 nov 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t94979-site-do-ministerio-publico-ve-pagina-alterada-por-gothic-panda</link>
+<guid isPermaLink="false">ptcyberattack-2026-35</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Por confirmar · Administração pública · Nacional (Nacional) · Defacement. Página alterada com a assinatura Gothic Panda. Sem comunicado oficial.</description>
+</item>
+<item>
+<title>Câmara Municipal do Porto — 21 nov 2026 (confirmado)</title>
+<link>https://www.ciberseguranca.pt/camara-do-porto-paginas-oficiais-exibem-assinatura-de-intruso-e-os-seus-dados/</link>
+<guid isPermaLink="false">ptcyberattack-2026-34</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Porto</category>
+<description>Confirmado · Autarquias · Porto (Norte) · Defacement. Páginas de cm-porto.pt com a assinatura Gothic Panda e horas de indisponibilidade. A Câmara diz que não houve dados comprometidos.</description>
+</item>
+<item>
+<title>Câmara Municipal de Felgueiras — 20 nov 2026 (confirmado)</title>
+<link>https://www.felgueirasmagazine.pt/camara-de-felgueiras-alvo-de-ciberataque-informaticos-terao-travado-tentativa-de-ransomware/</link>
+<guid isPermaLink="false">ptcyberattack-2026-33</guid>
+<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Porto</category>
+<description>Confirmado · Autarquias · Porto (Norte) · Ransomware (tentativa travada). Tentativa de ransomware travada pelas equipas informáticas antes de cifrar dados.</description>
+</item>
+<item>
+<title>Botelho &amp; Rodrigues — 17 nov (reivindicado) 2026 (por confirmar)</title>
+<link>https://socradar.io/data-breach/botelho-rodrigues-booba-project/</link>
+<guid isPermaLink="false">ptcyberattack-2026-63</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+<category>Transportes e logística</category>
+<category>Nacional</category>
+<description>Por confirmar · Transportes e logística · Nacional (Nacional) · Ransomware (reivindicado). O grupo Booba Project listou a empresa portuguesa no seu site de fugas e alegou ter roubado 34 GB de dados, ameaçando divulgá-los. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>Novo Banco — 17 nov (revelado) 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda</link>
+<guid isPermaLink="false">ptcyberattack-2026-52</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Alegada fuga de dados. Um vendedor em fórum clandestino alegou ter à venda cerca de 55 mil registos de potenciais clientes, com nome, telefone, email, NIF e morada. O Novo Banco não confirmou qualquer incidente e a autenticidade dos dados continua por verificar.</description>
+</item>
+<item>
+<title>Messes do Exército (servidor) — 15 nov 2026 (confirmado)</title>
+<link>https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico</link>
+<guid isPermaLink="false">ptcyberattack-2026-32</guid>
+<pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Defacement. Imagem do mesmo tipo da ASAE num servidor das messes do Exército.</description>
+</item>
+<item>
+<title>ASAE — 15 nov 2026 (confirmado)</title>
+<link>https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico</link>
+<guid isPermaLink="false">ptcyberattack-2026-31</guid>
+<pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Defacement. Site alterado com a assinatura «Hacked by José Sócrates».</description>
+</item>
+<item>
+<title>IMT — 14–19 nov 2026 (confirmado)</title>
+<link>https://www.imt-ip.pt</link>
+<guid isPermaLink="false">ptcyberattack-2026-30</guid>
+<pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+<category>Transportes e logística</category>
+<category>Nacional</category>
+<description>Confirmado · Transportes e logística · Nacional (Nacional) · Intrusão. Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração.</description>
+</item>
+<item>
+<title>Junta de Freguesia de Aljustrel — 13 nov (detetado) 2026 (por confirmar)</title>
+<link>https://www.ciberseguranca.pt/mais-de-20-mil-euros-sairam-da-conta-de-uma-junta-e-ainda-ninguem-sabe-como/</link>
+<guid isPermaLink="false">ptcyberattack-2026-61</guid>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Beja</category>
+<description>Por confirmar · Autarquias · Beja (Alentejo) · Desvio de fundos (suspeita de intrusão). Uma transferência de mais de 20 mil euros saiu da conta da junta para uma conta não identificada, num movimento detetado a 13 de novembro e confirmado pelo presidente da autarquia. A Polícia Judiciária investiga e a hipótese de ataque informático ainda não está confirmada.</description>
+</item>
+<item>
+<title>SMAS de Sintra — 12 nov (revelado) 2026 (confirmado)</title>
+<link>https://www.publico.pt/2026/11/12/sociedade/noticia/ataque-informatico-smas-sintra-divulga-dados-clientes-2194681</link>
+<guid isPermaLink="false">ptcyberattack-2026-29</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Lisboa</category>
+<description>Confirmado · Água e energia · Lisboa (Área Metropolitana de Lisboa) · Fuga de dados. Cópia de dados de clientes a partir de formulários online: nome, morada, telefone, NIF, CC e IBAN.</description>
+</item>
+<item>
+<title>Worten — 11 nov (revelado) 2026 (confirmado)</title>
+<link>https://www.sabado.pt/dinheiro/amp/worten-alvo-de-ataque-informatico-dados-pessoais-de-clientes-afetados</link>
+<guid isPermaLink="false">ptcyberattack-2026-28</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+<category>Comércio e retalho</category>
+<category>Nacional</category>
+<description>Confirmado · Comércio e retalho · Nacional (Nacional) · Fuga de dados. Dados de um grupo reduzido de clientes e prestadores: NIF, telefone, email e números de encomenda. Sem passwords nem pagamentos.</description>
+</item>
+<item>
+<title>J. J. Louro Pereira — 7 nov (reivindicado) 2026 (por confirmar)</title>
+<link>https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/</link>
+<guid isPermaLink="false">ptcyberattack-2026-67</guid>
+<pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+<category>Indústria e construção</category>
+<category>Nacional</category>
+<description>Por confirmar · Indústria e construção · Nacional (Nacional) · Ransomware (reivindicado). O grupo Qilin listou a J. J. Louro Pereira (jjlouro.pt) no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>Câmara Municipal de Santa Maria da Feira — 5 nov (noite) 2026 (confirmado)</title>
+<link>https://pplware.sapo.pt/?p=1151197</link>
+<guid isPermaLink="false">ptcyberattack-2026-27</guid>
+<pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Aveiro</category>
+<description>Confirmado · Autarquias · Aveiro (Centro) · Intrusão. Ataque noturno que afetou todos os sistemas informáticos do município; email e telefones fixos em baixo.</description>
+</item>
+<item>
+<title>Junta de Freguesia de Adaúfe (Braga) — 5 nov 2026 (confirmado)</title>
+<link>https://bragatv.pt/braga-contas-de-e-mail-da-junta-de-freguesia-de-adaufe-alvo-de-ataque-informatico/</link>
+<guid isPermaLink="false">ptcyberattack-2026-26</guid>
+<pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Braga</category>
+<description>Confirmado · Autarquias · Braga (Norte) · Email comprometido. Contas de email da junta usadas para enviar a pais pedidos de pagamento fraudulentos.</description>
+</item>
+<item>
+<title>IHRU — início de nov 2026 (confirmado)</title>
+<link>https://pplware.sapo.pt/?p=1151194</link>
+<guid isPermaLink="false">ptcyberattack-2026-25</guid>
+<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Defacement. Fotografias do site do instituto da habitação trocadas por um panda acampado.</description>
+</item>
+<item>
+<title>PSP (Segurança Privada online) — início de nov 2026 (confirmado)</title>
+<link>https://pplware.sapo.pt/?p=1151194</link>
+<guid isPermaLink="false">ptcyberattack-2026-24</guid>
+<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Defacement. Mensagem depreciativa colocada no serviço online da Segurança Privada da PSP, na vaga de defacements do Gothic Panda.</description>
+</item>
+<item>
+<title>Ministro da Defesa (telemóvel) — 2 nov (revelado) 2026 (confirmado)</title>
+<link>https://www.sabado.pt/portugal/detalhe/ministro-da-defesa-alvo-de-ataque-informatico-que-permitiu-enviar-mensagens-em-seu-nome</link>
+<guid isPermaLink="false">ptcyberattack-2026-23</guid>
+<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Comprometimento de dispositivo. Telemóvel de Nuno Melo invadido e usado para enviar mensagens em seu nome. A Comissão para a Proteção de Dados pediu esclarecimentos ao Governo.</description>
+</item>
+<item>
+<title>Intermarché (7 lojas) — 2 nov 2026 (confirmado)</title>
+<link>https://www.rtp.pt/noticias/pais/sete-lojas-do-intermarche-atingidas-por-ciberataque-em-portugal_n1776375</link>
+<guid isPermaLink="false">ptcyberattack-2026-22</guid>
+<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+<category>Comércio e retalho</category>
+<category>Nacional</category>
+<description>Confirmado · Comércio e retalho · Nacional (Nacional) · Ataque a fornecedor. Ataque através do prestador externo de refrigeração; três lojas com perdas de produtos.</description>
+</item>
+<item>
+<title>ANEPC — Recenseamento Nacional dos Bombeiros — 24 out (revelado) 2026 (confirmado)</title>
+<link>https://eco.sapo.pt/2026/10/24/piratas-informaticos-atacam-base-de-dados-dos-bombeiros-e-acedem-a-dados-pessoais/</link>
+<guid isPermaLink="false">ptcyberattack-2026-21</guid>
+<pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Fuga de dados. Cópia de cerca de 60 mil registos de bombeiros: CC, NIF, Segurança Social, n.º de utente, carta, morada, fotografia e grupo sanguíneo. App suspensa.</description>
+</item>
+<item>
+<title>Câmara Municipal de Ovar — 18 out 2026 (confirmado)</title>
+<link>https://pplware.sapo.pt/?p=1148011</link>
+<guid isPermaLink="false">ptcyberattack-2026-20</guid>
+<pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Aveiro</category>
+<description>Confirmado · Autarquias · Aveiro (Centro) · Intrusão. Ataque no fim de semana; serviços municipais fechados até 21 out.</description>
+</item>
+<item>
+<title>SIRP (serviços de informações) — 7 out (revelado) 2026 (confirmado)</title>
+<link>https://www.rtp.pt/noticias/pais/ciberataque-expoe-na-internet-dados-nao-classificados-das-secretas-portuguesas_n1770309</link>
+<guid isPermaLink="false">ptcyberattack-2026-19</guid>
+<pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Fuga via fornecedor. Anunciada a venda de 120 GB. A origem foi um servidor de desenvolvimento de um prestador contratado em 2025; dados não classificados e candidaturas.</description>
+</item>
+<item>
+<title>CIM da Região de Leiria — 15 set 2026 (confirmado)</title>
+<link>https://www.ciberseguranca.pt/ciberincidentes-2026/</link>
+<guid isPermaLink="false">ptcyberattack-2026-69</guid>
+<pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Leiria</category>
+<description>Confirmado · Autarquias · Leiria (Centro) · Ransomware. Ransomware infetou o servidor de email partilhado da Comunidade Intermunicipal da Região de Leiria na madrugada de 15 de setembro. O servidor foi isolado e os dados recuperados a partir de cópias de segurança, sem perda ou roubo de dados reportados; Porto de Mós ficou sem email por precaução.</description>
+</item>
+<item>
+<title>MEO — 13–15 set 2026 (confirmado)</title>
+<link>https://rr.pt/noticia/pais/2026/09/14/meo-alvo-de-ataque-em-massa-sem-acesso-a-dados-de-clientes/485439/</link>
+<guid isPermaLink="false">ptcyberattack-2026-18</guid>
+<pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Nacional</category>
+<description>Confirmado · Tecnologia e telecom · Nacional (Nacional) · DDoS. DDoS em massa, com três vagas a 14 set. Sem intrusão nem acesso a dados de clientes.</description>
+</item>
+<item>
+<title>DGEEC (Educação) — 28 ago (reivindicação) 2026 (por confirmar)</title>
+<link>https://socradar.io/data-breach/directorate-general-for-education-panzer-2026/</link>
+<guid isPermaLink="false">ptcyberattack-2026-17</guid>
+<pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
+<category>Educação</category>
+<category>Nacional</category>
+<description>Por confirmar · Educação · Nacional (Nacional) · Ransomware. O grupo Panzer alegou ter roubado 45 GB de dados ao organismo de estatísticas da educação e ameaçou publicá-los. Sem confirmação oficial.</description>
+</item>
+<item>
+<title>Grupo Águas de Portugal — 31 jul (detetado) 2026 (confirmado)</title>
+<link>https://rr.pt/noticia/pais/2026/08/04/aguas-de-portugal-alvo-de-ciberataque-de-elevada-complexidade/480625/</link>
+<guid isPermaLink="false">ptcyberattack-2026-16</guid>
+<pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Nacional</category>
+<description>Confirmado · Água e energia · Nacional (Nacional) · Intrusão. Ataque «de elevada complexidade» a 13 empresas do grupo, confirmado a 4 ago. Abastecimento de água não afetado.</description>
+</item>
+<item>
+<title>Universidade de Aveiro — 20 jul (notificado) 2026 (confirmado)</title>
+<link>https://www.rtp.pt/noticias/economia/equipa-de-resposta-a-incidentes-de-ciberseguranca-notificada-a-20-julho-de-ocorrencia-na-universidade-de-aveiro_n1756821</link>
+<guid isPermaLink="false">ptcyberattack-2026-15</guid>
+<pubDate>Mon, 20 Jul 2026 00:00:00 +0000</pubDate>
+<category>Educação</category>
+<category>Aveiro</category>
+<description>Confirmado · Educação · Aveiro (Centro) · Ransomware. Ransomware com exfiltração de emails e de pelo menos uma base de dados; anunciado a 29 jul.</description>
+</item>
+<item>
+<title>CCDR Algarve — 18–19 jul 2026 (confirmado)</title>
+<link>https://rr.pt/noticia/pais/2026/07/20/ataque-informatico-deixa-servicos-da-ccdr-algarve-temporariamente-indisponiveis/478992/</link>
+<guid isPermaLink="false">ptcyberattack-2026-14</guid>
+<pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Faro</category>
+<description>Confirmado · Administração pública · Faro (Algarve) · Intrusão. Acesso externo indevido durante a noite; email e comunicações em baixo.</description>
+</item>
+<item>
+<title>jscrambler — 11 jul 2026 (confirmado)</title>
+<link>https://jscrambler.com/blog/security-incident-postmortem-jscrambler/</link>
+<guid isPermaLink="false">ptcyberattack-2026-13</guid>
+<pubDate>Sat, 11 Jul 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Porto</category>
+<description>Confirmado · Tecnologia e telecom · Porto (Norte) · Cadeia de fornecimento. Token npm roubado da máquina de um programador; versões 8.14.0 a 8.20.0 publicadas com infostealer (cerca de 1.479 downloads).</description>
+</item>
+<item>
+<title>Metro Mondego — 6 jul 2026 (confirmado)</title>
+<link>https://rr.pt/noticia/pais/2026/07/17/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/478692/</link>
+<guid isPermaLink="false">ptcyberattack-2026-12</guid>
+<pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+<category>Transportes e logística</category>
+<category>Coimbra</category>
+<description>Confirmado · Transportes e logística · Coimbra (Centro) · Ransomware. Ransomware nos sistemas internos, reivindicado pelo The Gentlemen a 16 jul. A empresa avisou de cópia provável de dados de titulares de passe; o serviço continuou.</description>
+</item>
+<item>
+<title>LP Group — 24 jun (reivindicação) 2026 (por confirmar)</title>
+<link>https://www.dexpose.io/nova-ransomware-attack-on-lp-group-in-portugal/</link>
+<guid isPermaLink="false">ptcyberattack-2026-11</guid>
+<pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
+<category>Indústria e construção</category>
+<category>Nacional</category>
+<description>Por confirmar · Indústria e construção · Nacional (Nacional) · Ransomware. O grupo Nova listou a empresa de engenharia e construção no seu site de fugas, alegando cerca de 10 GB de dados internos. Sem confirmação pública da empresa.</description>
+</item>
+<item>
+<title>Santa Casa da Misericórdia de Santo Tirso — 6–7 jun 2026 (confirmado)</title>
+<link>https://observador.pt/2026/06/09/santa-casa-da-misericordia-de-santo-tirso-alvo-de-ciberataque-no-fim-de-semana/</link>
+<guid isPermaLink="false">ptcyberattack-2026-10</guid>
+<pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
+<category>Saúde</category>
+<category>Porto</category>
+<description>Confirmado · Saúde · Porto (Norte) · Ransomware. Ataque no fim de semana, detetado a 8 jun; consultas externas afetadas. O grupo Qilin reivindicou a 16 jun.</description>
+</item>
+<item>
+<title>Câmara Municipal de Serpa — 27 mai 2026 (confirmado)</title>
+<link>https://www.vozdaplanicie.pt/index.php/noticias/camara-municipal-de-serpa-alvo-de-ataque-informatico</link>
+<guid isPermaLink="false">ptcyberattack-2026-9</guid>
+<pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Beja</category>
+<description>Confirmado · Autarquias · Beja (Alentejo) · Ransomware. Ransomware. Comunicações fixas e móveis em baixo; sistemas reconstruídos a partir de cópias de segurança.</description>
+</item>
+<item>
+<title>Rádio Popular — 23 mai 2026 (por confirmar)</title>
+<link>https://pplware.sapo.pt/?p=1120775</link>
+<guid isPermaLink="false">ptcyberattack-2026-8</guid>
+<pubDate>Sat, 23 May 2026 00:00:00 +0000</pubDate>
+<category>Comércio e retalho</category>
+<category>Nacional</category>
+<description>Por confirmar · Comércio e retalho · Nacional (Nacional) · Fuga de dados. Dados de 364 mil clientes postos à venda; sem confirmação da empresa.</description>
+</item>
+<item>
+<title>SNS / SNS24 (SPMS) — 20–21 mai 2026 (confirmado)</title>
+<link>https://rr.pt/noticia/pais/2026/05/25/roubados-dados-de-mais-de-100-mil-utentes-do-sns-diz-judiciaria/472104/</link>
+<guid isPermaLink="false">ptcyberattack-2026-7</guid>
+<pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+<category>Saúde</category>
+<category>Nacional</category>
+<description>Confirmado · Saúde · Nacional (Nacional) · Acesso indevido a dados. Credenciais antigas de um médico da ULS Alto Minho usadas para aceder a dados de mais de 100 mil utentes, incluindo crianças. A PJ suspeita do uso de IA.</description>
+</item>
+<item>
+<title>Câmara Municipal de Oliveira do Hospital — maio 2026 (confirmado)</title>
+<link>https://critecnow.com/diariobeiras/camara-de-oliveira-do-hospital-alvo-de-ataque-informatico/</link>
+<guid isPermaLink="false">ptcyberattack-2026-6</guid>
+<pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Coimbra</category>
+<description>Confirmado · Autarquias · Coimbra (Centro) · Intrusão. Ataque ao final da tarde de uma terça-feira bloqueou todos os serviços municipais dependentes de informática; comunicado ao CNCS e à CNPD, queixa à PJ.</description>
+</item>
+<item>
+<title>IPAM (via Canvas) — 29–30 abr 2026 (confirmado)</title>
+<link>https://executivedigest.sapo.pt/?p=760604</link>
+<guid isPermaLink="false">ptcyberattack-2026-5</guid>
+<pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
+<category>Educação</category>
+<category>Nacional</category>
+<description>Confirmado · Educação · Nacional (Nacional) · Ataque a fornecedor. Atingido pelo mesmo ataque à plataforma Canvas da Instructure; notificou a CNPD.</description>
+</item>
+<item>
+<title>Universidade Europeia (via Canvas) — 29–30 abr 2026 (confirmado)</title>
+<link>https://executivedigest.sapo.pt/?p=760604</link>
+<guid isPermaLink="false">ptcyberattack-2026-4</guid>
+<pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
+<category>Educação</category>
+<category>Lisboa</category>
+<description>Confirmado · Educação · Lisboa (Área Metropolitana de Lisboa) · Ataque a fornecedor. Ataque à Instructure, dona da plataforma Canvas; o ShinyHunters reivindicou 275 milhões de utilizadores e voltou a atacar a 7 mai. A escola notificou a CNPD.</description>
+</item>
+<item>
+<title>CTT — 27 abr 2026 (por confirmar)</title>
+<link>https://haveibeenpwned.com/breach/CTT</link>
+<guid isPermaLink="false">ptcyberattack-2026-3</guid>
+<pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+<category>Transportes e logística</category>
+<category>Nacional</category>
+<description>Por confirmar · Transportes e logística · Nacional (Nacional) · Fuga de dados. «Boogeyman» publicou num fórum 468 mil emails, nomes, telefones e números de seguimento. Os CTT não confirmaram.</description>
+</item>
+<item>
+<title>Navigator — ≈17 mar (revelado a 16 abr) 2026 (confirmado)</title>
+<link>https://eco.sapo.pt/2026/04/16/ciberataque-expoe-contratos-e-dados-da-navigator-na-dark-web/</link>
+<guid isPermaLink="false">ptcyberattack-2026-2</guid>
+<pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+<category>Indústria e construção</category>
+<category>Nacional</category>
+<description>Confirmado · Indústria e construção · Nacional (Nacional) · Ransomware. Ransomware do grupo SafePay; dados de trabalhadores, atas e contratos publicados na dark web.</description>
+</item>
+<item>
+<title>Câmara Municipal da Guarda — 12 fev 2026 (confirmado)</title>
+<link>https://www.sabado.pt/portugal/detalhe/camara-da-guarda-com-varios-servicos-bloqueados-apos-incidente-cibernetico-complexo</link>
+<guid isPermaLink="false">ptcyberattack-2026-1</guid>
+<pubDate>Thu, 12 Feb 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Guarda</category>
+<description>Confirmado · Autarquias · Guarda (Centro) · Intrusão. «Incidente cibernético complexo»: serviços e site em baixo durante semanas, prazos suspensos com efeito retroativo.</description>
+</item>
+</channel>
+</rss>

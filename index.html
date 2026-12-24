@@ -7,6 +7,7 @@
 <meta name="description" content="Registo público dos ciberataques a entidades portuguesas em 2026: quantidade, setor, mês e notícias associadas. Por Daniel Pereira.">
 <meta name="author" content="Daniel Pereira">
 <link rel="canonical" href="https://secbit-a-dpereira.github.io/PTCyberattack/">
+<link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PTCyberattack">
 <meta property="og:title" content="PTCyberattack — 78 ciberataques em Portugal em 2026">
@@ -111,6 +112,20 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .method .panel p{color:var(--muted);margin:0}
 footer{border-top:1px solid var(--border);margin-top:54px;padding:30px 0 44px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.mapwrap{display:grid;grid-template-columns:minmax(300px,520px) 1fr;gap:22px;align-items:start}
+.tilemap{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.tile{min-height:74px;border:1px solid var(--border);border-radius:14px;background:rgba(255,255,255,.025);color:var(--muted);padding:9px 7px;cursor:pointer;font:inherit;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.tile b{font-size:25px;line-height:1;color:var(--text)}
+.tile span{font-size:11.5px;line-height:1.15}
+.tile.has{background:linear-gradient(160deg,rgba(56,189,248,.34),rgba(129,140,248,.20));color:var(--text);border-color:rgba(56,189,248,.55)}
+.tile.strong{background:linear-gradient(160deg,rgba(251,113,133,.48),rgba(129,140,248,.30));border-color:rgba(251,113,133,.65)}
+.tile:hover{filter:brightness(1.25)}.tile.active{outline:3px solid var(--accent);outline-offset:2px}
+.tile:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tile.emptycell{visibility:hidden;cursor:default}
+.regionlist{display:grid;gap:9px}
+.rssbox{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.rssbox a{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;text-decoration:none;border-radius:999px;padding:9px 16px}
+@media(max-width:900px){.mapwrap{grid-template-columns:1fr}}
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.method{grid-template-columns:1fr}.controls-grid{grid-template-columns:1fr 1fr}.controls{position:static}}
 @media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.bar-row{grid-template-columns:128px 1fr 28px}.controls-grid{grid-template-columns:1fr}.months{gap:4px}.month span{font-size:10px}}
 </style>
@@ -119,7 +134,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 <header class="wrap">
   <nav>
     <div class="logo">PT<span>Cyberattack</span></div>
-    <div class="navlinks"><a href="#numeros">Números</a><a href="#setores">Setores</a><a href="#casos">Casos</a><a href="#sinais">Sinais da comunidade</a><a href="#metodologia">Metodologia</a><a href="data.json">Dados (JSON)</a></div>
+    <div class="navlinks"><a href="#numeros">Números</a><a href="#setores">Setores</a><a href="#mapa">Mapa</a><a href="#casos">Casos</a><a href="#sinais">Sinais da comunidade</a><a href="#metodologia">Metodologia</a><a href="feed.xml">RSS</a><a href="data.json">Dados (JSON)</a></div>
   </nav>
   <div class="hero">
     <div class="eyebrow">Portugal · 2026 · Registo público</div>
@@ -166,6 +181,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <div class="grid2">
       <div class="panel"><h3>Por setor</h3><div id="sectorChart" aria-label="Gráfico por setor"></div></div>
       <div class="panel"><h3>Por mês</h3><div class="months" id="monthChart" aria-label="Gráfico por mês"></div></div>
+    </div>
+  </section>
+
+  <section id="mapa">
+    <h2 class="sec">Mapa por distrito e região</h2>
+    <p class="secsub">Mapa esquemático em mosaico: cada distrito/região mostra os casos de entidades locais ou regionais. Entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em <b>Nacional</b>, sem forçar a sede — por isso Lisboa não absorve bancos, ministérios e operadores nacionais. Clica num mosaico ou região para filtrar os casos.</p>
+    <div class="panel mapwrap">
+      <div>
+        <div class="tilemap" id="tileMap" aria-label="Mapa esquemático por distrito"></div>
+        <p class="count" id="mapNote"></p>
+      </div>
+      <div>
+        <h3>Por região</h3>
+        <div class="regionlist" id="regionChart" aria-label="Casos por região"></div>
+        <div class="rssbox"><a href="feed.xml">Subscrever RSS de casos novos</a><span class="count" style="margin:0">Feed atualizado com o registo; cada item liga à notícia/fonte do caso.</span></div>
+      </div>
     </div>
   </section>
 
@@ -216,6 +247,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div class="panel"><h3>Confirmado</h3><p>A entidade, uma autoridade ou uma fonte primária confirmou publicamente o incidente.</p></div>
       <div class="panel"><h3>Por confirmar</h3><p>Alegação, reivindicação de grupo ou venda de dados sem confirmação pública da entidade. Está assinalado em cada cartão.</p></div>
       <div class="panel"><h3>Contratos BASE.gov</h3><p>Nas entidades públicas, cada cartão mostra os contratos de cibersegurança celebrados em 2023–2026 no Portal BASE (IMPIC): total, timeline de compras, fornecedor e link de cada contrato. São <b>preços contratuais</b> (em regra sem IVA), não despesa paga nem anualizada — contratos plurianuais contam inteiros no ano de celebração. Só entra o núcleo cyber explícito no objeto do contrato; segurança dentro de contratos IT genéricos escapa, por isso os totais subestimam. Entidades privadas não têm dados públicos de contratação. Contexto, não prova de eficácia nem de causa do ataque.</p></div>
+      <div class="panel"><h3>Mapa e RSS</h3><p>O mapa usa o distrito/região da entidade quando é local ou regional; âmbito nacional fica separado em “Nacional”. O <a href="feed.xml">feed RSS</a> lista os casos do mais recente para o mais antigo, com estado, setor, distrito/região e link para a notícia.</p></div>
       <div class="panel"><h3>Atualização</h3><p>Os dados vivem em <a href="data.json">data.json</a> e são revistos diariamente à procura de casos novos nas notícias. Correções são bem-vindas.</p></div>
     </div>
   </section>
@@ -224,7 +256,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 <footer>
   <div class="wrap">
     <div><b style="color:var(--text)">PTCyberattack</b> · Autor: Daniel Pereira</div>
-    <div>Fontes ligadas em cada caso · <a href="data.json">data.json</a></div>
+    <div>Fontes ligadas em cada caso · <a href="feed.xml">RSS</a> · <a href="data.json">data.json</a></div>
   </div>
 </footer>
 
@@ -233,7 +265,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-let incidents=[], activeMonth='';
+let incidents=[], activeMonth='', activeDistrict='';
 let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
 
 function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(c).sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=`${v} (${c[v]})`;$(id).appendChild(o)})}
@@ -251,7 +283,7 @@ function baseBlock(i){
 function card(i){
   const ok=i.status==='confirmado';
   return `<article class="card${ok?'':' unconfirmed'}">
-    <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
+    <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.district||'Nacional')}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
     <h4>${esc(i.entity)}</h4><p>${esc(i.summary)}</p>
     ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}
     ${baseBlock(i)}
@@ -261,23 +293,25 @@ function card(i){
 function render(focusKey){
   const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
   const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
-      &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)
+      &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)&&(!activeDistrict||(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict)
       &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
     .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
-  const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,q&&`pesquisa: “${q}”`].filter(Boolean);
+  const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
   [['q',q],['sector',sec],['status',st],['type',ty]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
   document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
+  document.querySelectorAll('#tileMap .tile[data-district]').forEach(b=>b.classList.toggle('active',b.dataset.district===activeDistrict&&!!activeDistrict));
+  document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.region===activeDistrict&&!!activeDistrict));
   // Mudança de filtros repõe o estado das abas: sem filtros abre só o último mês;
   // com pesquisa/filtros abre todos os meses com resultados, para nada ficar escondido.
-  const sig=JSON.stringify([q,sec,st,ty,activeMonth]);
+  const sig=JSON.stringify([q,sec,st,ty,activeMonth,activeDistrict]);
   if(sig!==prevFilterSig){openMonths=null;prevFilterSig=sig}
   if(!rows.length){currentKeys=[];currentOpen=[];$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';return}
   const groups={};rows.forEach(i=>{const k=i.occurredOn.slice(0,7);(groups[k]??=[]).push(i)});
   const keys=Object.keys(groups).sort().reverse();
   currentKeys=keys;
-  const filtering=!!(q||sec||st||ty||activeMonth);
+  const filtering=!!(q||sec||st||ty||activeMonth||activeDistrict);
   const openSet=openMonths?new Set([...openMonths].filter(k=>keys.includes(k))):new Set(filtering?keys:keys.slice(0,1));
   currentOpen=[...openSet];
   $('list').innerHTML='<div class="month-tabs">'+keys.map(k=>{
@@ -336,6 +370,27 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     document.getElementById('casos').scrollIntoView({behavior:'smooth'});
   }));
 
+  const districts=countBy('district'), regions=countBy('region');
+  const TILES=[['Açores',0,0],['Viana do Castelo',1,0],['Braga',2,0],['Vila Real',3,0],['Bragança',4,0],
+    ['Porto',1,1],['Viseu',2,1],['Guarda',3,1],['Aveiro',1,2],['Coimbra',2,2],['Castelo Branco',3,2],
+    ['Leiria',1,3],['Santarém',2,3],['Portalegre',3,3],['Lisboa',1,4],['Évora',2,4],
+    ['Madeira',0,5],['Setúbal',1,5],['Beja',2,5],['Faro',2,6],['Nacional',4,5]];
+  const maxD=Math.max(...Object.values(districts),1);
+  $('tileMap').innerHTML=TILES.map(([name,x,y])=>{
+    const n=districts[name]||0;
+    const cls=n>=Math.max(4,maxD*.5)?'tile strong':n?'tile has':'tile';
+    return `<button type="button" class="${cls}" data-district="${esc(name)}" style="grid-column:${x+1};grid-row:${y+1}" title="${esc(name)}: ${n} casos — clicar para filtrar" aria-label="${esc(name)}: ${n} casos"><b>${n}</b><span>${esc(name)}</span></button>`;
+  }).join('');
+  $('mapNote').textContent=`${districts['Nacional']||0} casos de âmbito nacional; ${incidents.length-(districts['Nacional']||0)} localizados por distrito/região.`;
+  const regionRows=Object.entries(regions).sort((a,b)=>b[1]-a[1]);
+  const maxR=Math.max(...Object.values(regions),1);
+  $('regionChart').innerHTML=regionRows.map(([r,n])=>{
+    return `<button type="button" class="bar-row" data-region="${esc(r)}" title="Filtrar por ${esc(r)}"><span>${esc(r)}</span><span class="bar"><i style="width:${n/maxR*100}%"></i></span><b>${n}</b></button>`;
+  }).join('');
+  const pickDistrict=v=>{activeDistrict=activeDistrict===v?'':v;render();document.getElementById('casos').scrollIntoView({behavior:'smooth'})};
+  document.querySelectorAll('#tileMap .tile').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.district)));
+  document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.region)));
+
   fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
   ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',()=>render()));
   $('list').addEventListener('click',e=>{
@@ -346,7 +401,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   });
   $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
-  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';render()});
+  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
   render();
 }).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
