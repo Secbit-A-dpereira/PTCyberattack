@@ -122,12 +122,69 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .tile:hover{filter:brightness(1.25)}.tile.active{outline:3px solid var(--accent);outline-offset:2px}
 .tile:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .tile.emptycell{visibility:hidden;cursor:default}
+.tile.zero{opacity:.5}.tile.zero b{color:var(--muted)}
 .regionlist{display:grid;gap:9px}
 .rssbox{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}
 .rssbox a{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;text-decoration:none;border-radius:999px;padding:9px 16px}
 @media(max-width:900px){.mapwrap{grid-template-columns:1fr}}
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.method{grid-template-columns:1fr}.controls-grid{grid-template-columns:1fr 1fr}.controls{position:static}}
-@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.bar-row{grid-template-columns:128px 1fr 28px}.controls-grid{grid-template-columns:1fr}.months{gap:4px}.month span{font-size:10px}}
+@media(max-width:640px){
+  body{overflow-x:clip}
+  .wrap{padding:0 14px}
+  nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}
+  .navlinks{flex-wrap:nowrap;overflow-x:auto;max-width:100%;gap:16px;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .navlinks::-webkit-scrollbar{display:none}
+  .navlinks a{white-space:nowrap}
+  .hero{padding:26px 0 20px}
+  h1{font-size:39px;margin:10px 0 12px}
+  .lede{font-size:16.5px}
+  .author{margin-top:16px}
+  .stats{gap:10px;margin:24px 0}
+  .stat{padding:16px;border-radius:16px}
+  .stat b{font-size:36px}.stat span{font-size:13px}.stat small{font-size:12px;margin-top:5px}
+  .cncs,.alert,.latest{padding:18px;border-radius:16px}
+  .cncs h2,.alert h2,.latest h2{font-size:22px}
+  .cncs .nums{gap:16px 20px}
+  .cncs .nums div b{font-size:28px}
+  section{padding:26px 0 4px}
+  h2.sec{font-size:27px}
+  .secsub{font-size:15px;margin-bottom:16px}
+  .panel{padding:16px;border-radius:16px}
+  .panel h3{margin-bottom:12px}
+  .bar-row{grid-template-columns:104px 1fr 26px;gap:8px;font-size:13px;min-height:36px;margin:5px 0}
+  .months{height:150px;gap:3px}
+  .month b{font-size:12px}.month span{font-size:9.5px;letter-spacing:0}
+  /* Mapa mobile: grelha compacta sem células vazias; Nacional como faixa larga */
+  .mapwrap{gap:18px}
+  .tilemap{grid-template-columns:repeat(4,1fr);gap:6px}
+  .tile{grid-column:auto!important;grid-row:auto!important;min-height:60px;padding:7px 3px;border-radius:12px}
+  .tile b{font-size:20px}
+  .tile span{font-size:10px}
+  .tile[data-district="Nacional"]{grid-column:1/-1!important;flex-direction:row;min-height:48px;gap:9px}
+  .tile[data-district="Nacional"] span{font-size:12.5px;font-weight:700}
+  #mapNote{margin-top:10px;font-size:13px}
+  .rssbox{flex-direction:column;align-items:stretch;gap:8px;margin-top:14px}
+  .rssbox a{text-align:center;padding:12px 16px}
+  .rssbox .count{text-align:center;font-size:13px}
+  .controls{padding:14px;border-radius:16px}
+  .controls-grid{grid-template-columns:1fr}
+  input,select,button.clear{font-size:16px}
+  button.clear{width:100%}
+  .month-tab{padding:15px 16px;gap:6px 12px}
+  .month-tab .mname{font-size:21px}
+  .month-tab .mcount{order:3;flex-basis:100%;font-size:13px}
+  .month-panel{padding:2px 12px 16px}
+  .timeline{padding-left:18px}
+  .timeline::before{left:5px}
+  .card{padding:16px;border-radius:16px}
+  .card::before{left:-18px;top:22px;width:10px;height:10px}
+  .card h4{font-size:18px}.card p{font-size:15px}
+  .meta{font-size:11.5px;gap:5px}
+  .tag{padding:2px 7px}
+  .base .btotal{font-size:20px}
+  .method{gap:12px}
+  footer .wrap{flex-direction:column;gap:8px}
+}
 </style>
 </head>
 <body>
@@ -186,7 +243,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 
   <section id="mapa">
     <h2 class="sec">Mapa por distrito e região</h2>
-    <p class="secsub">Mapa esquemático em mosaico: cada distrito/região mostra os casos de entidades locais ou regionais. Entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em <b>Nacional</b>, sem forçar a sede — por isso Lisboa não absorve bancos, ministérios e operadores nacionais. Clica num mosaico ou região para filtrar os casos.</p>
+    <p class="secsub">Cada mosaico mostra os casos de entidades locais ou regionais. O âmbito nacional fica em <b>Nacional</b>, sem forçar a sede. Toca num mosaico ou região para filtrar.</p>
     <div class="panel mapwrap">
       <div>
         <div class="tilemap" id="tileMap" aria-label="Mapa esquemático por distrito"></div>
@@ -195,7 +252,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div>
         <h3>Por região</h3>
         <div class="regionlist" id="regionChart" aria-label="Casos por região"></div>
-        <div class="rssbox"><a href="feed.xml">Subscrever RSS de casos novos</a><span class="count" style="margin:0">Feed atualizado com o registo; cada item liga à notícia/fonte do caso.</span></div>
+        <div class="rssbox"><a href="feed.xml">Subscrever RSS de casos novos</a><span class="count" style="margin:0">Casos novos no teu leitor de feeds.</span></div>
       </div>
     </div>
   </section>
@@ -376,10 +433,11 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     ['Leiria',1,3],['Santarém',2,3],['Portalegre',3,3],['Lisboa',1,4],['Évora',2,4],
     ['Madeira',0,5],['Setúbal',1,5],['Beja',2,5],['Faro',2,6],['Nacional',4,5]];
   const maxD=Math.max(...Object.values(districts),1);
+  const SHORT={'Viana do Castelo':'Viana','Castelo Branco':'Castelo Br.','Vila Real':'Vila Real'};
   $('tileMap').innerHTML=TILES.map(([name,x,y])=>{
     const n=districts[name]||0;
-    const cls=n>=Math.max(4,maxD*.5)?'tile strong':n?'tile has':'tile';
-    return `<button type="button" class="${cls}" data-district="${esc(name)}" style="grid-column:${x+1};grid-row:${y+1}" title="${esc(name)}: ${n} casos — clicar para filtrar" aria-label="${esc(name)}: ${n} casos"><b>${n}</b><span>${esc(name)}</span></button>`;
+    const cls=n>=Math.max(4,maxD*.5)?'tile strong':n?'tile has':'tile zero';
+    return `<button type="button" class="${cls}" data-district="${esc(name)}" style="grid-column:${x+1};grid-row:${y+1}" title="${esc(name)}: ${n} casos — clicar para filtrar" aria-label="${esc(name)}: ${n} casos"><b>${n}</b><span>${esc(SHORT[name]||name)}</span></button>`;
   }).join('');
   $('mapNote').textContent=`${districts['Nacional']||0} casos de âmbito nacional; ${incidents.length-(districts['Nacional']||0)} localizados por distrito/região.`;
   const regionRows=Object.entries(regions).sort((a,b)=>b[1]-a[1]);
