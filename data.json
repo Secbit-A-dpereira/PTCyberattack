@@ -1,8 +1,11 @@
 {
-  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
-  "year": 2026,
-  "updatedAt": "2026-12-24T08:43:56Z",
-  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 74 incidentes",
+  "baseGov": {
+    "contracts": 197,
+    "method": "Contratos cyber núcleo explícitos por palavras-chave no objeto/CPV, adjudicante = NIPC da entidade. Preço contratual (em regra s/IVA), data de celebração; plurianuais contam inteiros no ano de celebração. Não é despesa paga nem anualizada; cyber dentro de contratos IT genéricos e lotes sem objeto explícito escapa — subestima.",
+    "publicEntities": 38,
+    "source": "Portal BASE (IMPIC) via dados.gov.pt, contratos 2023–2026 (dataset atualizado 20 dez 2026)",
+    "total": 32759950.38
+  },
   "incidents": [
     {
       "attackType": "Intrusão",
@@ -775,8 +778,8 @@
     {
       "attackType": "Ransomware",
       "baseGov": {
-        "status": "sem_adjudicante",
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso."
+        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
+        "status": "sem_adjudicante"
       },
       "dateLabel": "15 set",
       "entity": "CIM da Região de Leiria",
@@ -1862,8 +1865,8 @@
     {
       "attackType": "Defacement",
       "baseGov": {
-        "status": "sem_adjudicante",
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso."
+        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
+        "status": "sem_adjudicante"
       },
       "dateLabel": "29 nov",
       "entity": "Câmara Municipal de Reguengos de Monsaraz",
@@ -1878,8 +1881,8 @@
     {
       "attackType": "Defacement",
       "baseGov": {
-        "status": "sem_adjudicante",
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso."
+        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
+        "status": "sem_adjudicante"
       },
       "dateLabel": "29 nov",
       "entity": "Câmara Municipal de Vila Viçosa",
@@ -2175,8 +2178,8 @@
     {
       "attackType": "Intrusão",
       "baseGov": {
-        "status": "sem_adjudicante",
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso."
+        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
+        "status": "sem_adjudicante"
       },
       "dateLabel": "9–10 dez",
       "entity": "Vimágua (Guimarães)",
@@ -2275,6 +2278,22 @@
       "sourceUrl": "https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas",
       "status": "confirmado",
       "summary": "Atacantes comprometeram um servidor Windows sem atualizar da Libax, cuja plataforma é usada por cerca de 600 mediadores de seguros, e usaram-no para minerar criptomoedas. A empresa substituiu o servidor, renovou credenciais e diz não ter encontrado indícios de acesso à base de dados."
+    },
+    {
+      "attackType": "Ciberataque a servidor de sócios",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "10 dez",
+      "entity": "Vitória FC (Setúbal)",
+      "id": 75,
+      "occurredOn": "2026-12-10",
+      "sector": "Política e sociedade",
+      "sourceName": "ThreatMap24",
+      "sourceUrl": "https://threatmap24.com/incidents/2026-12-10-vitoria-fc-football-club-in-setubal",
+      "status": "confirmado",
+      "summary": "Um ciberataque obrigou o Vitória FC a isolar o servidor de gestão de sócios. O pagamento online de quotas foi reposto, mas o atendimento presencial manteve-se encerrado."
     },
     {
       "attackType": "Intrusão",
@@ -2658,6 +2677,22 @@
       "summary": "Um utilizador reportou uma autenticação que não fez; a ARTE, com o CNCS, corrigiu a falha de segurança na madrugada de 19 de dezembro e encerrou por precaução todas as sessões ativas. A agência diz não ter encontrado indícios de acesso indevido a dados pessoais dos cidadãos."
     },
     {
+      "attackType": "Acesso indevido a dados de clientes",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "19 dez",
+      "entity": "GoFit (Lisboa)",
+      "id": 76,
+      "occurredOn": "2026-12-19",
+      "sector": "Política e sociedade",
+      "sourceName": "CA Notícias",
+      "sourceUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
+      "status": "confirmado",
+      "summary": "A cadeia de ginásios GoFit sofreu um ciberataque que expôs dados de identificação, contactos, moradas, emails, datas de nascimento e cópias de cartões de cidadão de clientes. A empresa diz ter bloqueado novos acessos e comunicado o caso à CNPD, sem divulgar o número de afetados."
+    },
+    {
       "attackType": "Defacement",
       "baseGov": {
         "note": "SRPCBA sem adjudicante identificado no Portal BASE.",
@@ -2768,13 +2803,42 @@
       "sourceUrl": "https://www.nowcanal.pt/ultimas/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal",
       "status": "confirmado",
       "summary": "Ciberataque ao fornecedor externo de avaliações (Yotpo): dados de clientes foram acedidos e transferidos sem autorização. A 23 dez a IKEA avisou por email clientes em Portugal que enviaram ou foram convidados a enviar avaliações em 2024 ou antes; podem estar afetados nome/alcunha, email e informação da encomenda avaliada. Fuga dada como contida e autoridades notificadas."
+    },
+    {
+      "attackType": "Incidente num fornecedor tecnológico",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "23 dez (confirmado)",
+      "entity": "Endesa Portugal",
+      "id": 77,
+      "occurredOn": "2026-12-23",
+      "sector": "Água e energia",
+      "sourceName": "CA Notícias",
+      "sourceUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
+      "status": "confirmado",
+      "summary": "A Endesa bloqueou por precaução o acesso à My Endesa, a sua área de cliente em Portugal, após um incidente de cibersegurança num fornecedor tecnológico não identificado. A empresa diz não ter encontrado, até ao momento, sinais de acesso indevido a dados de clientes, e o fornecimento de eletricidade e gás não foi afetado."
+    },
+    {
+      "attackType": "Acesso indevido via plataforma externa",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "revelado a 24 dez",
+      "entity": "Banco Credibom",
+      "id": 78,
+      "occurredOn": "2026-12-24",
+      "sector": "Banca e finanças",
+      "sourceName": "Banco Credibom (aviso oficial) / Pplware",
+      "sourceUrl": "https://www.credibom.pt/institucional/informacoes-gerais",
+      "status": "confirmado",
+      "summary": "Incidente numa plataforma externa com acesso não autorizado a informação de utilizadores do simulador de crédito: nome, contactos, NIF e rendimento mensal poderão ter sido acedidos (Pplware, 24 dez). O banco diz ter resolvido o incidente e notificado as autoridades competentes."
     }
   ],
-  "baseGov": {
-    "contracts": 197,
-    "method": "Contratos cyber núcleo explícitos por palavras-chave no objeto/CPV, adjudicante = NIPC da entidade. Preço contratual (em regra s/IVA), data de celebração; plurianuais contam inteiros no ano de celebração. Não é despesa paga nem anualizada; cyber dentro de contratos IT genéricos e lotes sem objeto explícito escapa — subestima.",
-    "publicEntities": 38,
-    "source": "Portal BASE (IMPIC) via dados.gov.pt, contratos 2023–2026 (dataset atualizado 20 dez 2026)",
-    "total": 32759950.38
-  }
+  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 78 incidentes",
+  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
+  "updatedAt": "2026-12-24T10:29:20Z",
+  "year": 2026
 }
