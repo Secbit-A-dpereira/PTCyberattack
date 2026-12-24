@@ -62,7 +62,9 @@ section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:
 .month b{color:var(--text);font-size:14px}.month span{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .month:hover .col,.month.active .col{filter:brightness(1.35)}
 .controls{position:sticky;top:0;z-index:5;background:rgba(7,13,24,.92);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin:10px 0 22px}
-.controls-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px}
+.controls-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px;align-items:end}
+.field{display:grid;gap:6px}.field label{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+select.active-filter,input.active-filter{border-color:var(--accent);box-shadow:0 0 0 2px rgba(56,189,248,.25)}
 input,select,button.clear{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit}
 button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{border-color:var(--accent)}
 .count{color:var(--muted);margin:12px 2px 0;font-size:14px}
@@ -172,10 +174,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <p class="secsub">Casos agrupados em abas por mês, do mais recente para o mais antigo — o último mês vem aberto, os restantes abrem ao clicar. Pesquisa por entidade, resumo, tipo de ataque ou fonte.</p>
     <div class="controls">
       <div class="controls-grid">
-        <input id="q" type="search" placeholder="Pesquisar entidade, resumo, fonte…" aria-label="Pesquisar">
-        <select id="sector" aria-label="Setor"><option value="">Todos os setores</option></select>
-        <select id="status" aria-label="Estado"><option value="">Confirmados + por confirmar</option><option value="confirmado">Confirmados</option><option value="por_confirmar">Por confirmar</option></select>
-        <select id="type" aria-label="Tipo de ataque"><option value="">Todos os tipos</option></select>
+        <div class="field"><label for="q">Pesquisa</label><input id="q" type="search" placeholder="Entidade, resumo, fonte…"></div>
+        <div class="field"><label for="sector">Setor</label><select id="sector"><option value="">Todos os setores</option></select></div>
+        <div class="field"><label for="status">Estado</label><select id="status"><option value="">Confirmados + por confirmar</option><option value="confirmado">Confirmados</option><option value="por_confirmar">Por confirmar</option></select></div>
+        <div class="field"><label for="type">Tipo de ataque</label><select id="type"><option value="">Todos os tipos</option></select></div>
         <button class="clear" id="clear" type="button">Limpar filtros</button>
       </div>
       <p class="count" id="count" role="status"></p>
@@ -234,7 +236,7 @@ const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out',
 let incidents=[], activeMonth='';
 let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
 
-function fill(id,vals){[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;$(id).appendChild(o)})}
+function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(c).sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=`${v} (${c[v]})`;$(id).appendChild(o)})}
 function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
 
 const eur=v=>v.toLocaleString('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
@@ -262,7 +264,9 @@ function render(focusKey){
       &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)
       &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
     .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
-  $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(activeMonth?` · mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`:'');
+  const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,q&&`pesquisa: “${q}”`].filter(Boolean);
+  $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
+  [['q',q],['sector',sec],['status',st],['type',ty]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
   document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
   // Mudança de filtros repõe o estado das abas: sem filtros abre só o último mês;
@@ -301,6 +305,9 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   $('confirmed').textContent=confirmed;
   $('unconfirmed').textContent=incidents.length-confirmed;
   $('confirmedPct').textContent=incidents.length?Math.round(confirmed/incidents.length*100)+'% do total':'';
+  $('status').options[0].textContent=`Confirmados + por confirmar (${incidents.length})`;
+  $('status').options[1].textContent=`Confirmados (${confirmed})`;
+  $('status').options[2].textContent=`Por confirmar (${incidents.length-confirmed})`;
   const sectors=countBy('sector');
   $('sectors').textContent=Object.keys(sectors).length;
   const top=Object.entries(sectors).sort((a,b)=>b[1]-a[1]);

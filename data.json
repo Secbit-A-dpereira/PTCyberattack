@@ -1,10 +1,10 @@
 {
   "baseGov": {
-    "contracts": 197,
+    "contracts": 205,
     "method": "Contratos cyber núcleo explícitos por palavras-chave no objeto/CPV, adjudicante = NIPC da entidade. Preço contratual (em regra s/IVA), data de celebração; plurianuais contam inteiros no ano de celebração. Não é despesa paga nem anualizada; cyber dentro de contratos IT genéricos e lotes sem objeto explícito escapa — subestima.",
     "publicEntities": 38,
     "source": "Portal BASE (IMPIC) via dados.gov.pt, contratos 2023–2026 (dataset atualizado 20 dez 2026)",
-    "total": 32759950.38
+    "total": 32890092.82
   },
   "incidents": [
     {
@@ -778,8 +778,21 @@
     {
       "attackType": "Ransomware",
       "baseGov": {
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
-        "status": "sem_adjudicante"
+        "status": "publico",
+        "baseEntity": "CIMRL - Comunidade Intermunicipal da Região de Leiria",
+        "nipc": "508035546",
+        "period": "2023–2026",
+        "count": 1,
+        "total": 15000,
+        "contracts": [
+          {
+            "date": "2026-09-28",
+            "object": "Análise Forense Digital (bolsa de 100 horas)",
+            "price": 15000,
+            "supplier": "CIPHER - CONSULTORIA EM SEGURANÇA DE INFORMAÇÃO, PORTUGAL, UNIPESSOAL, LDA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15695181"
+          }
+        ]
       },
       "dateLabel": "15 set",
       "entity": "CIM da Região de Leiria",
@@ -1865,8 +1878,28 @@
     {
       "attackType": "Defacement",
       "baseGov": {
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
-        "status": "sem_adjudicante"
+        "status": "publico",
+        "baseEntity": "Município de Reguengos de Monsaraz",
+        "nipc": "507040589",
+        "period": "2023–2026",
+        "count": 2,
+        "total": 20652,
+        "contracts": [
+          {
+            "date": "2026-06-02",
+            "object": "42/AD/GCP/2026 - Aquisição de Serviços de Cibersegurança",
+            "price": 10800,
+            "supplier": "SCOPELIZE LDA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15066209"
+          },
+          {
+            "date": "2025-05-27",
+            "object": "04/AD/GCP/2025 - Aquisição de serviços de Cibersegurança",
+            "price": 9852,
+            "supplier": "Decsis - Sistemas de Informação SA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11469064"
+          }
+        ]
       },
       "dateLabel": "29 nov",
       "entity": "Câmara Municipal de Reguengos de Monsaraz",
@@ -1881,8 +1914,29 @@
     {
       "attackType": "Defacement",
       "baseGov": {
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
-        "status": "sem_adjudicante"
+        "status": "publico",
+        "baseEntity": "Município de Vila Viçosa",
+        "nipc": "506613461",
+        "period": "2023–2026",
+        "count": 2,
+        "total": 26988,
+        "contracts": [
+          {
+            "date": "2026-11-18",
+            "object": "Aquisição de Serviços de DPO e implementação e acompanhamento de RGPD e RJSC",
+            "price": 18000,
+            "supplier": "Manuel Luís Angélico Giroto Ferreira",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986061"
+          },
+          {
+            "date": "2025-09-29",
+            "object": "Serviços de DPO e implementação e acompanhamento de RGPD e RJSC",
+            "price": 8988,
+            "supplier": "Digisentinel - Data Protection Solutions Unipessoal, Lda.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11755602"
+          }
+        ],
+        "note": "Contratos mistos DPO/RGPD + RJSC (Regime Jurídico da Segurança do Ciberespaço); preço contratual integral, sem repartição por componente."
       },
       "dateLabel": "29 nov",
       "entity": "Câmara Municipal de Vila Viçosa",
@@ -2178,8 +2232,36 @@
     {
       "attackType": "Intrusão",
       "baseGov": {
-        "note": "Entidade pública: análise de contratos de cibersegurança no Portal BASE ainda por fazer para este caso.",
-        "status": "sem_adjudicante"
+        "status": "publico",
+        "baseEntity": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
+        "nipc": "505993082",
+        "period": "2023–2026",
+        "count": 3,
+        "total": 67502.44,
+        "contracts": [
+          {
+            "date": "2024-07-08",
+            "object": "Aquisição de Serviços de Comunicações Fixas de Voz, Dados e Firewall",
+            "price": 42535.44,
+            "supplier": "Vodafone Portugal, Comunicações Pessoais, S.A.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10829227"
+          },
+          {
+            "date": "2023-11-03",
+            "object": "Aquisição de Serviços de Avaliação e Implementação do Decreto Lei n.º 65/2021, de 30 julho - Cibersegurança",
+            "price": 19900,
+            "supplier": "Timestamp - Sistemas de Informação, S.A.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10339895"
+          },
+          {
+            "date": "2023-05-19",
+            "object": "Contratação de Serviço de Subscrição de Licenciamento do Software Antivírus Trend Micro",
+            "price": 5067,
+            "supplier": "A2ITwb Tecnologia, S.A",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10000211"
+          }
+        ],
+        "note": "Inclui contrato misto de comunicações fixas de voz/dados e firewall pelo preço contratual integral, sem repartição por componente."
       },
       "dateLabel": "9–10 dez",
       "entity": "Vimágua (Guimarães)",
