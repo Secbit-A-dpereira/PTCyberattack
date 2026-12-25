@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 91,
+  "total": 94,
   "confirmados": 65,
-  "porConfirmar": 26,
-  "atualizadoEm": "2026-12-25T10:01:08Z",
+  "porConfirmar": 29,
+  "atualizadoEm": "2026-12-25T10:31:03Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,11 +15,11 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 36
+   "2026-12": 39
   },
   "casosPorSetor": {
    "Autarquias": 19,
-   "Administração pública": 13,
+   "Administração pública": 16,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Banca e finanças": 8,
@@ -37,8 +37,8 @@
    "Ransomware (reivindicado)": 11,
    "Fuga de dados": 9,
    "Ransomware": 8,
+   "Alegada fuga de dados": 8,
    "Ataque a fornecedor": 5,
-   "Alegada fuga de dados": 5,
    "Fuga via fornecedor": 3,
    "Acesso indevido a dados": 2,
    "Email comprometido": 2,
@@ -3601,11 +3601,17 @@
    },
    "defacement": false,
    "disclosedOn": "2026-12-21",
-   "updatedOn": "2026-12-21",
+   "updatedOn": "2026-12-24",
    "sources": [
     {
      "name": "ITJobs (Lusa)",
      "url": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "Cibersegurança.pt",
+     "url": "https://www.ciberseguranca.pt/caixadirecta-o-que-confirmar-antes-de-voltar-a-entrar/",
      "type": "imprensa especializada",
      "position": "corrobora"
     }
@@ -3618,6 +3624,10 @@
     {
      "date": "2026-12-21",
      "text": "Ataque confirmado publicamente; sem indícios, até agora, de dados ou contas de clientes comprometidos."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "App Caixadirecta e homebanking repostos na manhã de 24 dez, com atualização obrigatória da app; a CGD reiterou não haver evidências de comprometimento de dados ou contas de clientes."
     }
    ]
   },
@@ -5710,10 +5720,139 @@
      "text": "CNPD notificada; reporte ao CERT.PT/CNCS e comunicação à Polícia Judiciária."
     }
    ]
+  },
+  {
+   "id": 92,
+   "entity": "GNR — Guarda Nacional Republicana",
+   "sector": "Administração pública",
+   "attackType": "Alegada fuga de dados",
+   "status": "por_confirmar",
+   "occurredOn": "2026-12-11",
+   "dateLabel": "11 dez (revelado)",
+   "summary": "Publicação num fórum da dark web disponibilizou para descarga gratuita ficheiros alegadamente da GNR, num pacote com outras entidades públicas que o autor diz conter documentos confidenciais, NIF, moradas e emails privados. Sem confirmação da entidade nem validação independente; não se sabe se os dados são autênticos, atuais ou de incidentes antigos (TugaTech, 11 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "sem_adjudicante",
+    "note": "Entidade pública: análise BASE pendente."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-11",
+   "updatedOn": "2026-12-11",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web",
+     "type": "imprensa especializada",
+     "position": "neutro"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Publicação em fórum da dark web disponibiliza ficheiros alegadamente desta entidade, sem confirmação pública nem validação independente (TugaTech)."
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "entity": "DGRM — Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos",
+   "sector": "Administração pública",
+   "attackType": "Alegada fuga de dados",
+   "status": "por_confirmar",
+   "occurredOn": "2026-12-11",
+   "dateLabel": "11 dez (revelado)",
+   "summary": "A mesma publicação em fórum da dark web incluiu ficheiros alegadamente da DGRM, num pacote que o autor diz conter documentos confidenciais, NIF, moradas e emails privados. Sem confirmação da entidade nem validação independente; autenticidade e atualidade por verificar (TugaTech, 11 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "sem_adjudicante",
+    "note": "Entidade pública: análise BASE pendente."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-11",
+   "updatedOn": "2026-12-11",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web",
+     "type": "imprensa especializada",
+     "position": "neutro"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Publicação em fórum da dark web disponibiliza ficheiros alegadamente desta entidade, sem confirmação pública nem validação independente (TugaTech)."
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "entity": "IGAMAOT — Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território",
+   "sector": "Administração pública",
+   "attackType": "Alegada fuga de dados",
+   "status": "por_confirmar",
+   "occurredOn": "2026-12-11",
+   "dateLabel": "11 dez (revelado)",
+   "summary": "A mesma publicação em fórum da dark web incluiu ficheiros alegadamente do IGAMAOT, num pacote que o autor diz conter documentos confidenciais, NIF, moradas e emails privados. Sem confirmação da entidade nem validação independente; autenticidade e atualidade por verificar (TugaTech, 11 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "sem_adjudicante",
+    "note": "Entidade pública: análise BASE pendente."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-11",
+   "updatedOn": "2026-12-11",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web",
+     "type": "imprensa especializada",
+     "position": "neutro"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Publicação em fórum da dark web disponibiliza ficheiros alegadamente desta entidade, sem confirmação pública nem validação independente (TugaTech)."
+    }
+   ]
   }
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-25T10:01:08Z",
+ "updatedAt": "2026-12-25T10:31:03Z",
  "year": 2026
 }

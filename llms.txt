@@ -5,11 +5,11 @@
 > ligada a cada caso e distinção entre confirmado e por confirmar. Atualizado
 > diariamente. Não é uma estatística oficial.
 
-## Números atuais (atualizado em 2026-12-25T10:01:08Z)
+## Números atuais (atualizado em 2026-12-25T10:31:03Z)
 
-- Total de casos: 91 (65 confirmados, 26 por confirmar)
-- Casos por mês: 2026-02: 1, 2026-03: 1, 2026-04: 3, 2026-05: 5, 2026-06: 5, 2026-07: 6, 2026-08: 1, 2026-09: 4, 2026-10: 3, 2026-11: 26, 2026-12: 36
-- Casos por setor: Autarquias: 19, Administração pública: 13, Comércio e retalho: 8, Tecnologia e telecom: 8, Banca e finanças: 8, Educação: 7, Água e energia: 7, Indústria e construção: 6, Transportes e logística: 5, Saúde: 4, Política e sociedade: 4, Jogos: 2
+- Total de casos: 94 (65 confirmados, 29 por confirmar)
+- Casos por mês: 2026-02: 1, 2026-03: 1, 2026-04: 3, 2026-05: 5, 2026-06: 5, 2026-07: 6, 2026-08: 1, 2026-09: 4, 2026-10: 3, 2026-11: 26, 2026-12: 39
+- Casos por setor: Autarquias: 19, Administração pública: 16, Comércio e retalho: 8, Tecnologia e telecom: 8, Banca e finanças: 8, Educação: 7, Água e energia: 7, Indústria e construção: 6, Transportes e logística: 5, Saúde: 4, Política e sociedade: 4, Jogos: 2
 - Geografia: 55 de âmbito nacional/sem distrito; restantes por distrito no resumo.json
 - Contexto oficial: CNCS registou 5.797 incidentes até 14 dez 2026 (agregados apenas, sem lista de entidades — não comparável um para um)
 - Portal BASE: 205 contratos cyber, 32890092.82 EUR de preço contratual 2023–2026 em 38 entidades públicas atacadas (preço contratual, não despesa paga)

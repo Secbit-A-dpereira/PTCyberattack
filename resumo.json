@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 91,
+  "total": 94,
   "confirmados": 65,
-  "porConfirmar": 26,
-  "atualizadoEm": "2026-12-25T10:01:08Z",
+  "porConfirmar": 29,
+  "atualizadoEm": "2026-12-25T10:31:03Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,11 +15,11 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 36
+   "2026-12": 39
   },
   "casosPorSetor": {
    "Autarquias": 19,
-   "Administração pública": 13,
+   "Administração pública": 16,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Banca e finanças": 8,
@@ -37,8 +37,8 @@
    "Ransomware (reivindicado)": 11,
    "Fuga de dados": 9,
    "Ransomware": 8,
+   "Alegada fuga de dados": 8,
    "Ataque a fornecedor": 5,
-   "Alegada fuga de dados": 5,
    "Fuga via fornecedor": 3,
    "Acesso indevido a dados": 2,
    "Email comprometido": 2,
