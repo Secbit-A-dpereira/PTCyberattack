@@ -56,6 +56,16 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
 .related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
 .back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
+.sources{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sources li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02);overflow-wrap:break-word}
+.sources a{font-weight:700;text-decoration:none}.sources a:hover{text-decoration:underline}
+.sources .smeta{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+.pos-ok{color:var(--ok)}.pos-no{color:var(--warn)}
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.timeline li{position:relative;padding:0 0 16px 12px;overflow-wrap:break-word}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{content:'';position:absolute;left:-21px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 @media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
@@ -83,18 +93,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     
     <p style="margin:16px 0 0"><a class="source" href="https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato" target="_blank" rel="noopener noreferrer">Notícia: ITJobs (Lusa) ↗</a></p>
   </section>
-  <section class="panel">
-    <h2>Detalhes</h2>
-    <dl class="facts">
-      <div><dt>Entidade</dt><dd>Caixa Geral de Depósitos</dd></div>
-      <div><dt>Estado</dt><dd>Confirmado</dd></div>
-      <div><dt>Data</dt><dd>20 de dezembro de 2026 (20 dez (confirmado a 21 dez))</dd></div>
-      <div><dt>Setor</dt><dd>Banca e finanças</dd></div>
-      <div><dt>Distrito / região</dt><dd>Nacional</dd></div>
-      <div><dt>Tipo de ataque</dt><dd>Intrusão</dd></div>
-      <div><dt>Fonte</dt><dd>ITJobs (Lusa)</dd></div>
-    </dl>
-  </section>
+  <section class="panel"><h2>Detalhes</h2><dl class="facts"><div><dt>Veredicto</dt><dd>Confirmado</dd></div><div><dt>Ator</dt><dd>não reivindicado</dd></div><div><dt>Dados expostos</dt><dd>sem evidência de exposição</dd></div><div><dt>Defacement</dt><dd>não</dd></div><div><dt>Data do ataque</dt><dd>20 de dezembro de 2026 (20 dez (confirmado a 21 dez))</dd></div><div><dt>Divulgação</dt><dd>21 de dezembro de 2026</dd></div><div><dt>Atualizado em</dt><dd>21 de dezembro de 2026</dd></div><div><dt>Setor</dt><dd>Banca e finanças</dd></div><div><dt>Distrito / região</dt><dd>Nacional</dd></div><div><dt>Tipo de ataque</dt><dd>Intrusão</dd></div></dl></section>
+  <section class="panel"><h2>Como se desenrolou</h2><ol class="timeline"><li><span class="tdate">20 de dezembro de 2026</span>Ciberataque detetado pelos sistemas internos da CGD; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar.</li><li><span class="tdate">21 de dezembro de 2026</span>Ataque confirmado publicamente; sem indícios, até agora, de dados ou contas de clientes comprometidos.</li></ol></section>
+  <section class="panel"><h2>Fontes</h2><ul class="sources"><li><a href="https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato" target="_blank" rel="noopener noreferrer">ITJobs (Lusa) ↗</a><span class="smeta">imprensa especializada · <span class="pos-ok">corrobora</span></span></li></ul><p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, <b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>
   <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Portal BASE</p><p class="bnote">CGD sem contratos como adjudicante no Portal BASE (banco público fora do regime geral de contratação).</p></section>
   <section class="panel"><h2>Outros casos em Banca e finanças</h2><ul class="related"><li><a href="banco-credibom.html">Banco Credibom</a><span>revelado a 24 dez 2026 · Confirmado · Acesso indevido via plataforma externa</span></li><li><a href="fidelidade.html">Fidelidade</a><span>23 dez (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li><li><a href="caixa-agricola-de-mafra.html">Caixa Agrícola de Mafra</a><span>21 dez (anunciado) 2026 · Confirmado · Intrusão</span></li><li><a href="caixa-economica-da-misericordia-de-angra-do-heroismo.html">Caixa Económica da Misericórdia de Angra do Heroísmo</a><span>16 dez (revelado) 2026 · Confirmado · Tentativa de ciberataque</span></li><li><a href="banco-bai-europa.html">Banco BAI Europa</a><span>11–12 dez 2026 · Confirmado · Intrusão</span></li><li><a href="moey.html">moey!</a><span>8 dez (revelado) 2026 · Por confirmar · Alegada fuga de dados</span></li></ul></section>
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>

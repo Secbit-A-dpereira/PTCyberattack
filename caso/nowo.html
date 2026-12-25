@@ -56,6 +56,16 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
 .related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
 .back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
+.sources{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sources li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02);overflow-wrap:break-word}
+.sources a{font-weight:700;text-decoration:none}.sources a:hover{text-decoration:underline}
+.sources .smeta{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+.pos-ok{color:var(--ok)}.pos-no{color:var(--warn)}
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.timeline li{position:relative;padding:0 0 16px 12px;overflow-wrap:break-word}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{content:'';position:absolute;left:-21px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 @media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
@@ -83,20 +93,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <p class="note">Caso <b>por confirmar</b>: alegação, reivindicação de grupo ou venda de dados sem confirmação pública da entidade. Só passa a confirmado com corroboração da entidade, de uma autoridade ou da imprensa.</p>
     <p style="margin:16px 0 0"><a class="source" href="https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web" target="_blank" rel="noopener noreferrer">Notícia: TugaTech ↗</a></p>
   </section>
-  <section class="panel">
-    <h2>Detalhes</h2>
-    <dl class="facts">
-      <div><dt>Entidade</dt><dd>NOWO</dd></div>
-      <div><dt>Estado</dt><dd>Por confirmar</dd></div>
-      <div><dt>Data</dt><dd>8 de dezembro de 2026 (8 dez (revelado))</dd></div>
-      <div><dt>Setor</dt><dd>Tecnologia e telecom</dd></div>
-      <div><dt>Distrito / região</dt><dd>Nacional</dd></div>
-      <div><dt>Tipo de ataque</dt><dd>Alegada fuga de dados</dd></div>
-      <div><dt>Fonte</dt><dd>TugaTech</dd></div>
-    </dl>
-  </section>
+  <section class="panel"><h2>Detalhes</h2><dl class="facts"><div><dt>Veredicto</dt><dd>Por confirmar</dd></div><div><dt>Ator</dt><dd>desconhecido</dd></div><div><dt>Dados expostos</dt><dd>exposição alegada — dados pessoais</dd></div><div><dt>Defacement</dt><dd>não</dd></div><div><dt>Data do ataque</dt><dd>8 de dezembro de 2026 (8 dez (revelado))</dd></div><div><dt>Atualizado em</dt><dd>8 de dezembro de 2026</dd></div><div><dt>Setor</dt><dd>Tecnologia e telecom</dd></div><div><dt>Distrito / região</dt><dd>Nacional</dd></div><div><dt>Tipo de ataque</dt><dd>Alegada fuga de dados</dd></div></dl></section>
+  <section class="panel"><h2>Como se desenrolou</h2><ol class="timeline"><li><span class="tdate">8 de dezembro de 2026</span>Alegada fuga de dados — NOWO (8 dez (revelado) 2026).</li></ol></section>
+  <section class="panel"><h2>Fontes</h2><ul class="sources"><li><a href="https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web" target="_blank" rel="noopener noreferrer">TugaTech ↗</a><span class="smeta">imprensa especializada · <span class="pos-ok">corrobora</span></span></li></ul><p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, <b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>
   <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Portal BASE</p><p class="bnote">Entidade privada: sem dados públicos de contratação no Portal BASE.</p></section>
-  <section class="panel"><h2>Outros casos em Tecnologia e telecom</h2><ul class="related"><li><a href="outsystems.html">OutSystems</a><span>15 dez (revelado) 2026 · Confirmado · Intrusão e roubo de dados</span></li><li><a href="dominios-pt.html">Dominios.pt</a><span>14 dez (identificado) 2026 · Confirmado · Acesso não autorizado</span></li><li><a href="ocr.html">OCR</a><span>12 dez (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li><li><a href="libax.html">Libax</a><span>10–11 dez 2026 · Confirmado · Intrusão e mineração de criptomoedas</span></li><li><a href="meo.html">MEO</a><span>13–15 set 2026 · Confirmado · DDoS</span></li><li><a href="jscrambler.html">jscrambler</a><span>11 jul 2026 · Confirmado · Cadeia de fornecimento</span></li></ul></section>
+  <section class="panel"><h2>Outros casos em Tecnologia e telecom</h2><ul class="related"><li><a href="outsystems.html">OutSystems</a><span>15 dez (revelado) 2026 · Confirmado · Intrusão e roubo de dados</span></li><li><a href="dominios-pt.html">Dominios.pt</a><span>14 dez (identificado) 2026 · Confirmado · Acesso não autorizado</span></li><li><a href="ocr.html">OCR</a><span>12 dez (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li><li><a href="libax.html">Libax</a><span>10–11 dez 2026 · Confirmado · Intrusão e mineração de criptomoedas</span></li><li><a href="volt-games.html">Volt Games</a><span>19 set (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li><li><a href="meo.html">MEO</a><span>13–15 set 2026 · Confirmado · DDoS</span></li></ul></section>
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>
 </main>
 <footer>

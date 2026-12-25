@@ -91,6 +91,16 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
 .related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
 .back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
+.sources{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sources li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02);overflow-wrap:break-word}
+.sources a{font-weight:700;text-decoration:none}.sources a:hover{text-decoration:underline}
+.sources .smeta{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+.pos-ok{color:var(--ok)}.pos-no{color:var(--warn)}
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.timeline li{position:relative;padding:0 0 16px 12px;overflow-wrap:break-word}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{content:'';position:absolute;left:-21px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 @media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
@@ -125,6 +135,61 @@ def base_block(c) -> str:
     label = "Análise BASE pendente" if pending else "Portal BASE"
     return (f'<section class="panel base"><h2>Contratação pública (Portal BASE)</h2>'
             f'<p class="bhead">{label}</p><p class="bnote">{esc(note)}</p></section>')
+
+
+EXPOSURE_LABEL = {"confirmado": "exposição confirmada", "alegado": "exposição alegada",
+                  "sem_evidencia": "sem evidência de exposição",
+                  "desconhecido": "desconhecido"}
+
+
+def structured_block(c, status_label, geo_label) -> str:
+    exp = c.get("dataExposure") or {}
+    exp_label = EXPOSURE_LABEL.get(exp.get("status"), "desconhecido")
+    if exp.get("categories"):
+        exp_label += " — " + ", ".join(exp["categories"])
+    rows = [
+        ("Veredicto", status_label),
+        ("Ator", c.get("actor") or "desconhecido"),
+        ("Dados expostos", exp_label),
+        ("Defacement", "sim" if c.get("defacement") else "não"),
+        ("Data do ataque", f"{long_date(c['occurredOn'])} ({c['dateLabel']})"),
+    ]
+    if c.get("disclosedOn"):
+        rows.append(("Divulgação", long_date(c["disclosedOn"])))
+    if c.get("updatedOn"):
+        rows.append(("Atualizado em", long_date(c["updatedOn"])))
+    rows += [("Setor", c["sector"]), ("Distrito / região", geo_label),
+             ("Tipo de ataque", c["attackType"])]
+    dl = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in rows)
+    return f'<section class="panel"><h2>Detalhes</h2><dl class="facts">{dl}</dl></section>'
+
+
+def sources_block(c) -> str:
+    sources = c.get("sources") or []
+    if not sources:
+        return ""
+    lis = ""
+    for s in sources:
+        name = (f'<a href="{esc(s["url"])}" target="_blank" rel="noopener noreferrer">'
+                f'{esc(s["name"])} ↗</a>') if s.get("url") else f"<b>{esc(s['name'])}</b>"
+        pos = s.get("position") or "neutro"
+        pos_cls = "pos-ok" if pos == "corrobora" else "pos-no" if pos == "contradiz" else ""
+        lis += (f'<li>{name}<span class="smeta">{esc(s.get("type", ""))} · '
+                f'<span class="{pos_cls}">{esc(pos)}</span></span></li>')
+    return (f'<section class="panel"><h2>Fontes</h2><ul class="sources">{lis}</ul>'
+            f'<p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, '
+            f'<b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>')
+
+
+def timeline_block(c) -> str:
+    steps = c.get("timeline") or []
+    if not steps:
+        return ""
+    lis = "".join(
+        f'<li><span class="tdate">{esc(long_date(s["date"]))}</span>{esc(s["text"])}</li>'
+        for s in steps)
+    return (f'<section class="panel"><h2>Como se desenrolou</h2>'
+            f'<ol class="timeline">{lis}</ol></section>')
 
 
 def case_page(c, cases) -> str:
@@ -205,18 +270,9 @@ def case_page(c, cases) -> str:
     {caveat}
     <p style="margin:16px 0 0">{source_html}</p>
   </section>
-  <section class="panel">
-    <h2>Detalhes</h2>
-    <dl class="facts">
-      <div><dt>Entidade</dt><dd>{esc(c['entity'])}</dd></div>
-      <div><dt>Estado</dt><dd>{status_label}</dd></div>
-      <div><dt>Data</dt><dd>{esc(long_date(c['occurredOn']))} ({esc(c['dateLabel'])})</dd></div>
-      <div><dt>Setor</dt><dd>{esc(c['sector'])}</dd></div>
-      <div><dt>Distrito / região</dt><dd>{esc(geo_label)}</dd></div>
-      <div><dt>Tipo de ataque</dt><dd>{esc(c['attackType'])}</dd></div>
-      <div><dt>Fonte</dt><dd>{esc(c['sourceName'])}</dd></div>
-    </dl>
-  </section>
+  {structured_block(c, status_label, geo_label)}
+  {timeline_block(c)}
+  {sources_block(c)}
   {base_block(c)}
   {related_html}
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>
