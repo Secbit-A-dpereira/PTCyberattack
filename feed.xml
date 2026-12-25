@@ -5,7 +5,7 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Fri, 25 Dec 2026 10:01:08 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 10:31:37 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
 <item>
@@ -190,7 +190,7 @@
 </item>
 <item>
 <title>Dominios.pt — 14 dez (identificado) 2026 (confirmado)</title>
-<link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
+<link>https://secbit-a-dpereira.github.io/PTCyberattack/caso/dominios-pt.html</link>
 <guid isPermaLink="false">ptcyberattack-2026-47</guid>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <category>Tecnologia e telecom</category>
@@ -205,6 +205,33 @@
 <category>Tecnologia e telecom</category>
 <category>Nacional</category>
 <description>Por confirmar · Tecnologia e telecom · Nacional (Nacional) · Ransomware (reivindicado). O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.</description>
+</item>
+<item>
+<title>IGAMAOT — Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território — 11 dez (revelado) 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web</link>
+<guid isPermaLink="false">ptcyberattack-2026-94</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Por confirmar · Administração pública · Nacional (Nacional) · Alegada fuga de dados. A mesma publicação em fórum da dark web incluiu ficheiros alegadamente do IGAMAOT, num pacote que o autor diz conter documentos confidenciais, NIF, moradas e emails privados. Sem confirmação da entidade nem validação independente; autenticidade e atualidade por verificar (TugaTech, 11 dez).</description>
+</item>
+<item>
+<title>DGRM — Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos — 11 dez (revelado) 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web</link>
+<guid isPermaLink="false">ptcyberattack-2026-93</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Por confirmar · Administração pública · Nacional (Nacional) · Alegada fuga de dados. A mesma publicação em fórum da dark web incluiu ficheiros alegadamente da DGRM, num pacote que o autor diz conter documentos confidenciais, NIF, moradas e emails privados. Sem confirmação da entidade nem validação independente; autenticidade e atualidade por verificar (TugaTech, 11 dez).</description>
+</item>
+<item>
+<title>GNR — Guarda Nacional Republicana — 11 dez (revelado) 2026 (por confirmar)</title>
+<link>https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web</link>
+<guid isPermaLink="false">ptcyberattack-2026-92</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Por confirmar · Administração pública · Nacional (Nacional) · Alegada fuga de dados. Publicação num fórum da dark web disponibilizou para descarga gratuita ficheiros alegadamente da GNR, num pacote com outras entidades públicas que o autor diz conter documentos confidenciais, NIF, moradas e emails privados. Sem confirmação da entidade nem validação independente; não se sabe se os dados são autênticos, atuais ou de incidentes antigos (TugaTech, 11 dez).</description>
 </item>
 <item>
 <title>Banco BAI Europa — 11–12 dez 2026 (confirmado)</title>

@@ -10,16 +10,16 @@
 <link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="PTCyberattack — 91 ciberataques em Portugal em 2026">
-<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 91 casos, por setor, com notícias associadas. Por Daniel Pereira.">
+<meta property="og:title" content="PTCyberattack — 94 ciberataques em Portugal em 2026">
+<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 94 casos, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — 91 casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — 94 casos registados em Portugal em 2026">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PTCyberattack — 91 ciberataques em Portugal em 2026">
+<meta name="twitter:title" content="PTCyberattack — 94 ciberataques em Portugal em 2026">
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
@@ -42,6 +42,17 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .author{margin-top:20px;display:flex;align-items:center;gap:12px;color:var(--muted);flex-wrap:wrap}
 .avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#06121f;background:linear-gradient(135deg,var(--accent),var(--accent2))}
 .author b{color:var(--text)}
+.ai-summary{margin-top:16px;max-width:760px}
+.ai-btn{cursor:pointer;font:inherit;font-weight:800;font-size:15px;color:#06121f;background:linear-gradient(135deg,var(--accent),var(--accent2));border:0;border-radius:999px;padding:11px 20px}
+.ai-btn:hover{filter:brightness(1.08)}
+.ai-btn:focus-visible,.ai-copy:focus-visible,.ai-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ai-box{margin-top:14px;border:1px solid var(--border);background:rgba(16,28,48,.9);border-radius:var(--radius);padding:18px}
+.ai-box p{color:var(--muted);margin:0 0 12px}
+.ai-box textarea{width:100%;min-height:220px;resize:vertical;padding:14px;border-radius:12px;border:1px solid var(--border);background:var(--bg2);color:var(--text);font:inherit;font-size:14px;line-height:1.55}
+.ai-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.ai-copy{cursor:pointer;font:inherit;font-weight:800;color:#06121f;background:var(--ok);border:0;border-radius:999px;padding:10px 18px}
+.ai-close{cursor:pointer;font:inherit;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:999px;padding:10px 16px}
+.ai-msg{color:var(--ok);font-weight:700;font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0;padding:0}
 .stat{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
 .stat b{font-size:clamp(38px,5vw,56px);line-height:1;display:block;letter-spacing:-.03em}
@@ -221,6 +232,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <h1>Quantos ciberataques sofreram entidades portuguesas em <span class="grad">2026?</span></h1>
     <p class="lede">Quantidade, setor e notícias associadas — e, nas entidades públicas, quanto contrataram em cibersegurança no Portal BASE. Cada caso com fonte ligada e distinção clara entre o que está confirmado e o que é apenas alegação ou reivindicação sem confirmação pública.</p>
     <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span id="updated" role="status" aria-live="polite">A carregar dados…</span></div></div>
+    <div class="ai-summary">
+      <button type="button" class="ai-btn" id="aiToggle" aria-expanded="false" aria-controls="aiBox">✨ Resumir com IA</button>
+      <div class="ai-box" id="aiBox" hidden>
+        <p>Copia este prompt e cola-o no teu chat de IA para obteres um resumo dos dados.</p>
+        <label for="aiPrompt" style="position:absolute;left:-9999px">Prompt para resumir o PTCyberattack com IA</label>
+        <textarea id="aiPrompt" readonly></textarea>
+        <div class="ai-actions">
+          <button type="button" class="ai-copy" id="aiCopy">Copiar prompt</button>
+          <button type="button" class="ai-close" id="aiClose">Fechar</button>
+          <span class="ai-msg" id="aiMsg" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -331,6 +355,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div class="panel"><h3>CTT</h3><p>Registo no Have I Been Pwned. Por confirmar publicamente pela entidade.</p></div>
       <div class="panel"><h3>Novo Banco · moey! · NOWO · Placard</h3><p>Alegadas vendas de dados reportadas pelo TugaTech. Por confirmar.</p></div>
       <div class="panel"><h3>Fidelidade · 23 dez</h3><p>Reivindicação N0n inicialmente anónima como «Company #396» (16 dez) e nomeada a 23 dez como Fidelidade, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo, abriu investigação e diz não ter encontrado indícios de acesso não autorizado — caso continua por confirmar.</p></div>
+      <div class="panel"><h3>GNR · DGRM · IGAMAOT · 11 dez</h3><p>Publicação em fórum da dark web com ficheiros alegadamente destas entidades públicas (e da Universidade da Madeira, caso confirmado à parte), sem confirmação das entidades nem validação independente — por confirmar. <a href="https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web" target="_blank" rel="noopener">TugaTech ↗</a></p></div>
       <div class="panel"><h3>Heymondo · 23 dez</h3><p>Corretora espanhola de seguros de viagem com clientes em Portugal confirmou acesso não autorizado detetado a 19 dez, com descarga de relatórios com nome, email e n.º de documento/passaporte (TugaTech, 23 dez). Entidade estrangeira sem operação portuguesa autónoma — sinal acompanhado, não contado como caso de entidade portuguesa.</p></div>
       <div class="panel"><h3>Cegid · 20 dez</h3><p>A fabricante francesa de software de gestão desligou por precaução as plataformas bancárias Cegid Relations Bancaires (CRB) e Cegid Serveur Bancaire (CSB) após um ataque detetado a 20 dez, com tentativas de teste em contas de empresas clientes da Qonto (TugaTech, com base no The Record). A Cegid tem presença forte em Portugal (Primavera, PHC), mas sem indicação pública de impacto nos sistemas usados no mercado português — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa. <a href="https://tugatech.com.pt/t96306-ciberataque-a-cegid-desliga-plataformas-bancarias-apos-testes-em-contas-de-empresas" target="_blank" rel="noopener">TugaTech ↗</a></p></div>
       <div class="panel"><h3>11 milhões de registos</h3><p>Anúncio em fórum de cibercrime (7 dez), conta nova a imitar o CNCS. CNCS/PJ a avaliar, sem indícios de exfiltração dessa escala — não entrou como caso.</p></div>
@@ -448,6 +473,60 @@ function render(focusKey){
   if(focusKey){const b=document.querySelector(`.month-tab[data-month="${focusKey}"]`);if(b)b.focus()}
 }
 
+// --- Resumir com IA: prompt dinâmico com a contagem atual ---
+let aiCounts=null;
+function aiPromptText(){
+  const base='https://secbit-a-dpereira.github.io/PTCyberattack/';
+  const counts=aiCounts?` À data de hoje o registo tem ${aiCounts.total} casos (${aiCounts.confirmed} confirmados e ${aiCounts.total-aiCounts.confirmed} por confirmar), mas confirma sempre estes números nos dados que leres.`:'';
+  return `Resume a informação do PTCyberattack, um registo público de ciberataques a entidades portuguesas em 2026, da autoria de Daniel Pereira.
+
+Fontes a consultar, por esta ordem:
+- Resumo em JSON (ficheiro pequeno, agregados e casos recentes — começa por aqui): ${base}resumo.json
+- Guia para IA (llms.txt): ${base}llms.txt
+- Dados completos em JSON (bloco "resumo" no topo, depois todos os casos): ${base}data.json
+- Site: ${base}
+- Feed RSS: ${base}feed.xml
+
+Se não conseguires aceder a estes links, diz-mo claramente em vez de inventares números ou casos.${counts}
+
+No resumo, inclui:
+1. Total de casos e a divisão entre confirmados e por confirmar.
+2. Evolução por mês, com destaque para dezembro.
+3. Setores mais atingidos e, se relevante, distritos/regiões (entidades de âmbito nacional não devem ser forçadas a um distrito).
+4. Casos recentes e mais relevantes, com a fonte/notícia associada a cada um.
+5. Tipos de ataque predominantes (ransomware, fuga de dados, defacement, ataque a fornecedor…) e atores quando reivindicados.
+
+Regras de rigor:
+- Distingue sempre, de forma rigorosa, casos confirmados de alegações/reivindicações por confirmar; nunca apresentes uma alegação como facto.
+- É um registo de casos que se tornaram públicos nas notícias, não uma estatística oficial.
+- Contexto oficial: o CNCS registou 5.797 incidentes até 14 de dezembro de 2026, mas publica apenas agregados, sem lista de entidades — os dois números não são comparáveis um para um.
+- Os valores do Portal BASE são preço contratual de contratos de cibersegurança celebrados por entidades públicas, não despesa paga nem prova de eficácia.
+- Cita os links das fontes dos casos que mencionares e indica a data a que os dados se referem.`;
+}
+function aiRefresh(){const t=document.getElementById('aiPrompt');if(t)t.value=aiPromptText()}
+(function(){
+  const toggle=document.getElementById('aiToggle'),box=document.getElementById('aiBox'),
+        copy=document.getElementById('aiCopy'),close=document.getElementById('aiClose'),
+        msg=document.getElementById('aiMsg'),ta=document.getElementById('aiPrompt');
+  if(!toggle||!box)return;
+  aiRefresh();
+  function setOpen(open){box.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open){aiRefresh();ta.focus();ta.setSelectionRange(0,0)}else{msg.textContent='';toggle.focus()}}
+  toggle.addEventListener('click',()=>setOpen(box.hidden));
+  close.addEventListener('click',()=>setOpen(false));
+  box.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+  copy.addEventListener('click',async()=>{
+    aiRefresh();
+    try{
+      if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(ta.value)}
+      else{ta.focus();ta.select();if(!document.execCommand('copy'))throw new Error('copy failed')}
+      msg.textContent='Prompt copiado — é só colar no teu chat de IA (ChatGPT, Claude, Gemini…) e enviar.';
+    }catch(e){
+      ta.focus();ta.select();
+      msg.textContent='Não foi possível copiar automaticamente — o texto está selecionado, copia-o manualmente (Ctrl/Cmd + C) e cola no teu chat de IA.';
+    }
+  });
+})();
+
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   incidents=d.incidents||[];
   buildCaseSlugs();
@@ -465,6 +544,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   const top=Object.entries(sectors).sort((a,b)=>b[1]-a[1]);
   $('topSector').textContent=top.length?`líder: ${top[0][0]} (${top[0][1]})`:'';
   $('updated').textContent='Atualizado: '+new Date(d.updatedAt).toLocaleString('pt-PT')+'.';
+  aiCounts={total:incidents.length,confirmed};aiRefresh();
 
   const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
   if(latest){const el=$('latest');el.hidden=false;
