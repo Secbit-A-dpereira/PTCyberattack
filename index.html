@@ -54,21 +54,37 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .stat b{font-size:clamp(38px,5vw,56px);line-height:1;display:block;letter-spacing:-.03em}
 .stat span{color:var(--muted);font-size:14px}.stat small{display:block;color:var(--muted);margin-top:8px}
 .stat.ok b{color:var(--ok)}.stat.warn b{color:var(--warn)}.stat.accent b{color:var(--accent)}
-.latest{border:1px solid rgba(251,113,133,.45);background:linear-gradient(135deg,rgba(251,113,133,.14),rgba(56,189,248,.08));border-radius:var(--radius);padding:22px;margin:6px 0 10px}
+.latest{border:1px solid rgba(251,113,133,.45);background:linear-gradient(135deg,rgba(251,113,133,.14),rgba(56,189,248,.08));border-radius:var(--radius);padding:22px;margin:6px 0 10px;min-height:200px}
+.latest[hidden]{display:none}
 .cncs{border:1px solid var(--border);background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(129,140,248,.08));border-radius:var(--radius);padding:22px;margin:6px 0 14px}
 .cncs h2{margin:4px 0 6px;font-size:26px;letter-spacing:-.02em}.cncs p{color:var(--muted);margin:6px 0}.cncs b{color:var(--text)}
 .cncs .nums{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0 6px}.cncs .nums div b{font-size:34px;display:block;line-height:1;color:var(--accent)}.cncs .nums div span{color:var(--muted);font-size:13.5px}
 .alert{border:1px solid rgba(251,191,36,.55);background:linear-gradient(135deg,rgba(251,191,36,.16),rgba(251,113,133,.10));border-radius:var(--radius);padding:22px;margin:6px 0 14px}
 .alert .eyebrow{color:var(--warn)}.alert h2{margin:4px 0 6px;font-size:26px;letter-spacing:-.02em}.alert p{color:var(--muted);margin:6px 0}.alert b{color:var(--text)}.alert .badge{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
 .latest h2{margin:4px 0 6px;font-size:26px}.latest p{color:var(--muted);margin:6px 0}
-section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;margin:0 0 6px}.secsub{color:var(--muted);margin:0 0 20px;max-width:720px}
+section{padding:34px 0 8px}section[id],#numeros{scroll-margin-top:16px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;margin:0 0 6px}.secsub{color:var(--muted);margin:0 0 20px;max-width:720px}
 .grid2{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
 .panel{background:rgba(16,28,48,.82);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
 .panel h3{margin:0 0 16px}
 .bar-row{display:grid;grid-template-columns:190px 1fr 34px;gap:10px;align-items:center;margin:9px 0;font-size:14px;width:100%;background:none;border:0;color:var(--text);text-align:left;padding:2px;border-radius:8px;cursor:pointer;font:inherit}
 .bar-row:hover{background:rgba(56,189,248,.08)}.bar-row.active{outline:1px solid var(--accent)}
 .bar{height:15px;background:#1b2b47;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
-.months{display:flex;align-items:flex-end;gap:8px;height:190px;padding-top:18px}
+.months{display:flex;align-items:flex-end;gap:8px;height:190px;min-height:190px;padding-top:18px}
+#sectorChart{min-height:440px}
+#regionChart{min-height:510px}
+#distTable.is-loading{display:block;min-height:760px}
+@keyframes skel-shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.skel-line{height:14px;border-radius:8px;margin:10px 0;background:linear-gradient(90deg,rgba(148,163,184,.12) 25%,rgba(56,189,248,.18) 50%,rgba(148,163,184,.12) 75%);background-size:200% 100%;animation:skel-shimmer 1.6s ease-in-out infinite}
+.skel-line.skel-sm{width:32%;height:12px;margin-top:0}
+.skel-line.skel-lg{width:64%;height:26px;margin:10px 0 14px}
+.skel-line.skel-md{width:78%}
+#sectorChart.is-loading,#regionChart.is-loading,#distTable.is-loading,#mapHist.is-loading{border-radius:10px;background:repeating-linear-gradient(180deg,rgba(148,163,184,.12) 0 18px,transparent 18px 34px),linear-gradient(90deg,rgba(148,163,184,.06) 25%,rgba(56,189,248,.12) 50%,rgba(148,163,184,.06) 75%);background-size:100% 100%,200% 100%;animation:skel-shimmer 1.6s ease-in-out infinite}
+#mapHist.is-loading{background:repeating-linear-gradient(90deg,rgba(148,163,184,.14) 0 16px,transparent 16px 26px),linear-gradient(90deg,rgba(148,163,184,.06) 25%,rgba(56,189,248,.12) 50%,rgba(148,163,184,.06) 75%);background-size:100% 100%,200% 100%}
+#monthChart.is-loading .skel-col{flex:1;max-width:44px;border-radius:10px 10px 4px 4px;background:linear-gradient(90deg,rgba(148,163,184,.12) 25%,rgba(56,189,248,.18) 50%,rgba(148,163,184,.12) 75%);background-size:200% 100%;animation:skel-shimmer 1.6s ease-in-out infinite;height:42%}
+#monthChart.is-loading .skel-col:nth-child(3n){height:68%}
+#monthChart.is-loading .skel-col:nth-child(4n){height:30%}
+#monthChart.is-loading .skel-col:nth-child(5n){height:82%}
+@media(prefers-reduced-motion:reduce){.skel-line,#sectorChart.is-loading,#regionChart.is-loading,#distTable.is-loading,#mapHist.is-loading,#monthChart.is-loading .skel-col{animation:none}}
 .month{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end;background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0}
 .month .col{width:100%;max-width:44px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--danger),var(--accent2));min-height:4px;position:relative}
 .month b{color:var(--text);font-size:14px}.month span{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
@@ -175,6 +191,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   .stat{padding:16px;border-radius:16px}
   .stat b{font-size:36px}.stat span{font-size:13px}.stat small{font-size:12px;margin-top:5px}
   .cncs,.alert,.latest{padding:18px;border-radius:16px}
+  .latest{min-height:360px}
+  #sectorChart{min-height:540px}
+  #regionChart{min-height:520px}
   .cncs h2,.alert h2,.latest h2{font-size:22px}
   .cncs .nums{gap:16px 20px}
   .cncs .nums div b{font-size:28px}
@@ -184,7 +203,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   .panel{padding:16px;border-radius:16px}
   .panel h3{margin-bottom:12px}
   .bar-row{grid-template-columns:104px 1fr 26px;gap:8px;font-size:13px;min-height:36px;margin:5px 0}
-  .months{height:150px;gap:3px}
+  .months{height:150px;min-height:150px;gap:3px}
   .month b{font-size:12px}.month span{font-size:9.5px;letter-spacing:0}
   .mapwrap{gap:18px}
   .maplegend{font-size:11.5px;gap:9px}
@@ -269,14 +288,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <p><a href="https://portugal.gov.pt/gc25/comunicacao/comunicados/reuniao-do-conselho-superior-de-seguranca-do-ciberespaco" target="_blank" rel="noopener">Comunicado oficial — portugal.gov.pt ↗</a> · <a href="https://portugal.gov.pt/gc25/comunicacao/noticias/ciberseguranca-gabinete-de-crise-ativado-em-modo-de-alerta-" target="_blank" rel="noopener">Notícia do Governo ↗</a></p>
   </div>
 
-  <div class="latest" id="latest" hidden></div>
+  <div class="latest is-loading" id="latest" aria-busy="true">
+    <div class="skel-line skel-sm" aria-hidden="true"></div>
+    <div class="skel-line skel-lg" aria-hidden="true"></div>
+    <div class="skel-line" aria-hidden="true"></div>
+    <div class="skel-line skel-md" aria-hidden="true"></div>
+  </div>
 
   <section id="setores">
     <h2 class="sec">Onde estão a bater?</h2>
     <p class="secsub">Casos por setor e por mês. Clica numa barra ou num mês para filtrar a lista de casos.</p>
     <div class="grid2">
-      <div class="panel"><h3>Por setor</h3><div id="sectorChart" aria-label="Gráfico por setor"></div></div>
-      <div class="panel"><h3>Por mês</h3><div class="months" id="monthChart" aria-label="Gráfico por mês"></div></div>
+      <div class="panel"><h3>Por setor</h3><div id="sectorChart" class="is-loading" aria-label="Gráfico por setor" aria-busy="true"></div></div>
+      <div class="panel"><h3>Por mês</h3><div class="months is-loading" id="monthChart" aria-label="Gráfico por mês" aria-busy="true"><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span><span class="skel-col" aria-hidden="true"></span></div></div>
     </div>
   </section>
 
@@ -298,15 +322,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
         <p class="count" id="mapNote" role="status"></p>
         <div class="mapctl">
           <button type="button" class="play" id="mapPlay" aria-label="Reproduzir evolução mensal de 2026">▶</button>
-          <div class="hist" id="mapHist" aria-label="Casos por mês em 2026 — clica num mês para ver o mapa acumulado até esse mês"></div>
+          <div class="hist is-loading" id="mapHist" aria-label="Casos por mês em 2026 — clica num mês para ver o mapa acumulado até esse mês" aria-busy="true"></div>
         </div>
         <p class="count" id="mapPeriod"></p>
       </div>
       <div>
         <h3>Por região</h3>
-        <div class="regionlist" id="regionChart" aria-label="Casos por região"></div>
+        <div class="regionlist is-loading" id="regionChart" aria-label="Casos por região" aria-busy="true"></div>
         <h3 style="margin-top:20px">Por distrito (tabela)</h3>
-        <table class="disttable" id="distTable" aria-label="Casos por distrito"></table>
+        <table class="disttable is-loading" id="distTable" aria-label="Casos por distrito" aria-busy="true"></table>
         <div class="rssbox"><a href="feed.xml">Subscrever RSS de casos novos</a><span class="count" style="margin:0">Casos novos no teu leitor de feeds.</span></div>
       </div>
     </div>
@@ -510,6 +534,64 @@ function aiRefresh(){const t=document.getElementById('aiPrompt');if(t)t.value=ai
   });
 })();
 
+const LOADING_IDS=['latest','sectorChart','monthChart','mapHist','regionChart','distTable'];
+function clearLoadingStates(clearContent){
+  LOADING_IDS.forEach(id=>{
+    const el=$(id);
+    if(!el)return;
+    el.classList.remove('is-loading');
+    el.removeAttribute('aria-busy');
+    if(clearContent)el.innerHTML='';
+  });
+}
+
+let userScrolled=false, pointerDown=false;
+const SCROLL_KEYS=new Set(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' ']);
+function onUserScrollInput(){userScrolled=true}
+function onUserKeydown(e){if(SCROLL_KEYS.has(e.key))userScrolled=true}
+function onPointerDown(){pointerDown=true}
+function onPointerUp(){pointerDown=false}
+function onWindowScroll(){if(pointerDown)userScrolled=true}
+function onHashChangeDuringLoad(){userScrolled=false}
+window.addEventListener('wheel',onUserScrollInput,{passive:true});
+window.addEventListener('touchmove',onUserScrollInput,{passive:true});
+window.addEventListener('keydown',onUserKeydown,{passive:true});
+window.addEventListener('pointerdown',onPointerDown,{passive:true});
+window.addEventListener('pointerup',onPointerUp,{passive:true});
+window.addEventListener('pointercancel',onPointerUp,{passive:true});
+window.addEventListener('scroll',onWindowScroll,{passive:true});
+window.addEventListener('hashchange',onHashChangeDuringLoad);
+function cleanupScrollWatch(){
+  window.removeEventListener('wheel',onUserScrollInput);
+  window.removeEventListener('touchmove',onUserScrollInput);
+  window.removeEventListener('keydown',onUserKeydown);
+  window.removeEventListener('pointerdown',onPointerDown);
+  window.removeEventListener('pointerup',onPointerUp);
+  window.removeEventListener('pointercancel',onPointerUp);
+  window.removeEventListener('scroll',onWindowScroll);
+  window.removeEventListener('hashchange',onHashChangeDuringLoad);
+}
+function getHashTarget(){
+  const raw=window.location.hash;
+  if(!raw||raw.length<=1)return null;
+  let id=raw.slice(1);
+  try{id=decodeURIComponent(id)}catch(_){}
+  return document.getElementById(id);
+}
+function restoreHashScroll(){
+  if(userScrolled)return;
+  const target=getHashTarget();
+  if(!target)return;
+  const root=document.documentElement;
+  const prevBehavior=root.style.scrollBehavior;
+  root.style.scrollBehavior='auto';
+  target.scrollIntoView({behavior:'instant',block:'start'});
+  requestAnimationFrame(()=>{
+    if(!userScrolled)target.scrollIntoView({behavior:'instant',block:'start'});
+    root.style.scrollBehavior=prevBehavior;
+  });
+}
+
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   incidents=d.incidents||[];
   buildCaseSlugs();
@@ -530,10 +612,16 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   aiCounts={total:incidents.length,confirmed};aiRefresh();
 
   const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
-  if(latest){const el=$('latest');el.hidden=false;
-    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
+  const latestEl=$('latest');
+  if(latest){
+    latestEl.hidden=false;
+    latestEl.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;
+  }else{
+    latestEl.hidden=true;
+    latestEl.innerHTML='';
+  }
 
-  const maxS=Math.max(...Object.values(sectors));
+  const maxS=Math.max(...Object.values(sectors),1);
   $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.addEventListener('click',()=>{
     $('sector').value=$('sector').value===b.dataset.sector?'':b.dataset.sector;render();
@@ -541,7 +629,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   }));
 
   const byMonth={};incidents.forEach(i=>{const k=i.occurredOn.slice(0,7);byMonth[k]=(byMonth[k]||0)+1});
-  const maxM=Math.max(...Object.values(byMonth));
+  const maxM=Math.max(...Object.values(byMonth),1);
   $('monthChart').innerHTML=Array.from({length:12},(_,idx)=>{
     const k='2026-'+String(idx+1).padStart(2,'0'),n=byMonth[k]||0;
     return `<button type="button" class="month" data-month="${k}" title="${MONTHS[idx]}: ${n} casos"><b>${n||''}</b><span class="col" style="height:${Math.max(n/maxM*120,n?10:3)}px"></span><span>${MONTHS_SHORT[idx]}</span></button>`;
@@ -616,8 +704,17 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
   $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
+  clearLoadingStates(false);
   render();
-}).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
+  cleanupScrollWatch();
+  restoreHashScroll();
+}).catch(()=>{
+  cleanupScrollWatch();
+  clearLoadingStates(true);
+  $('latest').hidden=true;
+  $('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';
+  $('updated').textContent='Dados indisponíveis.';
+});
 </script>
 </body>
 </html>
