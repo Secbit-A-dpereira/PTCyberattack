@@ -56,6 +56,16 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
 .related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
 .back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
+.sources{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sources li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02);overflow-wrap:break-word}
+.sources a{font-weight:700;text-decoration:none}.sources a:hover{text-decoration:underline}
+.sources .smeta{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+.pos-ok{color:var(--ok)}.pos-no{color:var(--warn)}
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.timeline li{position:relative;padding:0 0 16px 12px;overflow-wrap:break-word}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{content:'';position:absolute;left:-21px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 @media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
@@ -83,18 +93,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     
     <p style="margin:16px 0 0"><a class="source" href="https://rr.pt/noticia/pais/2026/07/17/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/478692/" target="_blank" rel="noopener noreferrer">Notícia: Renascença ↗</a></p>
   </section>
-  <section class="panel">
-    <h2>Detalhes</h2>
-    <dl class="facts">
-      <div><dt>Entidade</dt><dd>Metro Mondego</dd></div>
-      <div><dt>Estado</dt><dd>Confirmado</dd></div>
-      <div><dt>Data</dt><dd>6 de julho de 2026 (6 jul)</dd></div>
-      <div><dt>Setor</dt><dd>Transportes e logística</dd></div>
-      <div><dt>Distrito / região</dt><dd>Coimbra · Centro</dd></div>
-      <div><dt>Tipo de ataque</dt><dd>Ransomware</dd></div>
-      <div><dt>Fonte</dt><dd>Renascença</dd></div>
-    </dl>
-  </section>
+  <section class="panel"><h2>Detalhes</h2><dl class="facts"><div><dt>Veredicto</dt><dd>Confirmado</dd></div><div><dt>Ator</dt><dd>The Gentlemen</dd></div><div><dt>Dados expostos</dt><dd>exposição confirmada — dados pessoais</dd></div><div><dt>Defacement</dt><dd>não</dd></div><div><dt>Data do ataque</dt><dd>6 de julho de 2026 (6 jul)</dd></div><div><dt>Atualizado em</dt><dd>16 de julho de 2026</dd></div><div><dt>Setor</dt><dd>Transportes e logística</dd></div><div><dt>Distrito / região</dt><dd>Coimbra · Centro</dd></div><div><dt>Tipo de ataque</dt><dd>Ransomware</dd></div></dl></section>
+  <section class="panel"><h2>Como se desenrolou</h2><ol class="timeline"><li><span class="tdate">6 de julho de 2026</span>Ransomware nos sistemas internos do Metro Mondego; serviço continua, com aviso de cópia provável de dados de titulares de passe.</li><li><span class="tdate">16 de julho de 2026</span>O grupo The Gentlemen reivindica o ataque.</li></ol></section>
+  <section class="panel"><h2>Fontes</h2><ul class="sources"><li><a href="https://rr.pt/noticia/pais/2026/07/17/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/478692/" target="_blank" rel="noopener noreferrer">Renascença ↗</a><span class="smeta">imprensa nacional · <span class="pos-ok">corrobora</span></span></li></ul><p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, <b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>
   <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Contratos cyber no Portal BASE · 2023–2026</p><div class="btotal">129 640 €</div><p class="bnote">6 contratos · Metro Mondego, SA · NIPC 503671320 · <b>preço contratual</b> (em regra sem IVA), não despesa paga nem anualizada — contratos plurianuais contam inteiros no ano de celebração.</p><details><summary>Timeline de compras (6)</summary><ul><li><b>2026-12-15</b> · <span class="bprice">23 775 €</span><br>Consultoria para recuperação de incidente de cibersegurança<br><span>Reload - Consultoria Informática Unipessoal, Lda</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=16123997" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2026-12-15</b> · <span class="bprice">9 315 €</span><br>Licenciamento de software Endpoint Detection and Response (EDR)<br><span>Reload - Consultoria Informática Unipessoal, Lda</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=16124020" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2026-05-22</b> · <span class="bprice">9 320 €</span><br>Aquisição de equipamentos de firewall e equipamentos de rede para o centro de dados de recurso da rede corporativa da MM a instalar em Coimbra B<br><span>ESPECTRO - Sistemas de Informação, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=14993842" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2025-12-26</b> · <span class="bprice">19 990 €</span><br>Renovação de licença de plataforma de monitorização de cibersegurança<br><span>GRAMICODIGO, LDA.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=12213115" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2025-12-14</b> · <span class="bprice">47 250 €</span><br>Consultoria para avaliação de maturidade e revisão de avaliação de risco e de plano de cibersegurança à luz da diretiva NIS2<br><span>Reload - Consultoria Informática Unipessoal, Lda</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=12127816" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2024-10-21</b> · <span class="bprice">19 990 €</span><br>Aquisição e implementação de plataforma de monitorização de cibersegurança<br><span>GRAMICODIGO, LDA.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=10983367" target="_blank" rel="noopener noreferrer">BASE ↗</a></li></ul></details></section>
   <section class="panel"><h2>Outros casos em Transportes e logística</h2><ul class="related"><li><a href="topatlantico.html">TopAtlântico</a><span>24 dez (clientes avisados) 2026 · Confirmado · Ataque a fornecedor</span></li><li><a href="botelho-rodrigues.html">Botelho &amp; Rodrigues</a><span>17 nov (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li><li><a href="imt.html">IMT</a><span>14–19 nov 2026 · Confirmado · Intrusão</span></li><li><a href="ctt.html">CTT</a><span>27 abr 2026 · Confirmado · Fuga de dados</span></li></ul></section>
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>

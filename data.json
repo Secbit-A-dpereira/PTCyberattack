@@ -58,7 +58,29 @@
    "sourceName": "Sábado",
    "sourceUrl": "https://www.sabado.pt/portugal/detalhe/camara-da-guarda-com-varios-servicos-bloqueados-apos-incidente-cibernetico-complexo",
    "status": "confirmado",
-   "summary": "«Incidente cibernético complexo»: serviços e site em baixo durante semanas, prazos suspensos com efeito retroativo."
+   "summary": "«Incidente cibernético complexo»: serviços e site em baixo durante semanas, prazos suspensos com efeito retroativo.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-02-12",
+   "sources": [
+    {
+     "name": "Sábado",
+     "url": "https://www.sabado.pt/portugal/detalhe/camara-da-guarda-com-varios-servicos-bloqueados-apos-incidente-cibernetico-complexo",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-02-12",
+     "text": "Intrusão — Câmara Municipal da Guarda (12 fev 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -76,7 +98,36 @@
    "sourceName": "ECO",
    "sourceUrl": "https://eco.sapo.pt/2026/04/16/ciberataque-expoe-contratos-e-dados-da-navigator-na-dark-web/",
    "status": "confirmado",
-   "summary": "Ransomware do grupo SafePay; dados de trabalhadores, atas e contratos publicados na dark web."
+   "summary": "Ransomware do grupo SafePay; dados de trabalhadores, atas e contratos publicados na dark web.",
+   "actor": "SafePay",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-04-16",
+   "updatedOn": "2026-04-16",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/04/16/ciberataque-expoe-contratos-e-dados-da-navigator-na-dark-web/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-03-17",
+     "text": "Ransomware do grupo SafePay atinge a Navigator (data aproximada)."
+    },
+    {
+     "date": "2026-04-16",
+     "text": "Caso revelado; dados de trabalhadores, atas e contratos publicados na dark web."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -94,7 +145,43 @@
    "sourceName": "Leak.pt / CTT",
    "sourceUrl": "https://www.leak.pt/mega-leak-ctt/",
    "status": "confirmado",
-   "summary": "Os CTT confirmaram, a 27 abr, a exposição externa de dados de contacto associados à rede de cacifos Locky, com o CNCS notificado. Um fórum alegou mais de 1 milhão de registos e o Have I Been Pwned catalogou 468 mil emails únicos; o volume total continua alegação."
+   "summary": "Os CTT confirmaram, a 27 abr, a exposição externa de dados de contacto associados à rede de cacifos Locky, com o CNCS notificado. Um fórum alegou mais de 1 milhão de registos e o Have I Been Pwned catalogou 468 mil emails únicos; o volume total continua alegação.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-04-27",
+   "sources": [
+    {
+     "name": "Leak.pt",
+     "url": "https://www.leak.pt/mega-leak-ctt/",
+     "type": "fórum/venda de dados",
+     "position": "corrobora"
+    },
+    {
+     "name": "CTT",
+     "url": null,
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": null,
+     "type": "fórum/venda de dados",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-04-27",
+     "text": "Os CTT confirmam a exposição externa de dados de contacto associados à rede de cacifos Locky, com o CNCS notificado. Um fórum alega mais de 1 milhão de registos; o Have I Been Pwned cataloga 468 mil emails únicos — o volume total continua alegação."
+    }
+   ]
   },
   {
    "attackType": "Ataque a fornecedor",
@@ -112,7 +199,33 @@
    "sourceName": "Executive Digest",
    "sourceUrl": "https://executivedigest.sapo.pt/?p=760604",
    "status": "confirmado",
-   "summary": "Ataque à Instructure, dona da plataforma Canvas; o ShinyHunters reivindicou 275 milhões de utilizadores e voltou a atacar a 7 mai. A escola notificou a CNPD."
+   "summary": "Ataque à Instructure, dona da plataforma Canvas; o ShinyHunters reivindicou 275 milhões de utilizadores e voltou a atacar a 7 mai. A escola notificou a CNPD.",
+   "actor": "ShinyHunters",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-05-07",
+   "sources": [
+    {
+     "name": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/?p=760604",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-04-29",
+     "text": "Ataque à Instructure (plataforma Canvas), reivindicado pelo ShinyHunters; a Universidade Europeia notifica a CNPD."
+    },
+    {
+     "date": "2026-05-07",
+     "text": "O ShinyHunters volta a atacar a plataforma."
+    }
+   ]
   },
   {
    "attackType": "Ataque a fornecedor",
@@ -130,7 +243,29 @@
    "sourceName": "Executive Digest",
    "sourceUrl": "https://executivedigest.sapo.pt/?p=760604",
    "status": "confirmado",
-   "summary": "Atingido pelo mesmo ataque à plataforma Canvas da Instructure; notificou a CNPD."
+   "summary": "Atingido pelo mesmo ataque à plataforma Canvas da Instructure; notificou a CNPD.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-04-29",
+   "sources": [
+    {
+     "name": "Executive Digest",
+     "url": "https://executivedigest.sapo.pt/?p=760604",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-04-29",
+     "text": "Ataque a fornecedor — IPAM (via Canvas) (29–30 abr 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -161,7 +296,29 @@
    "sourceName": "Diário As Beiras (Lusa)",
    "sourceUrl": "https://critecnow.com/diariobeiras/camara-de-oliveira-do-hospital-alvo-de-ataque-informatico/",
    "status": "confirmado",
-   "summary": "Ataque ao final da tarde de uma terça-feira bloqueou todos os serviços municipais dependentes de informática; comunicado ao CNCS e à CNPD, queixa à PJ."
+   "summary": "Ataque ao final da tarde de uma terça-feira bloqueou todos os serviços municipais dependentes de informática; comunicado ao CNCS e à CNPD, queixa à PJ.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-05-15",
+   "sources": [
+    {
+     "name": "Diário As Beiras (Lusa)",
+     "url": "https://critecnow.com/diariobeiras/camara-de-oliveira-do-hospital-alvo-de-ataque-informatico/",
+     "type": "imprensa local",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05-15",
+     "text": "Intrusão — Câmara Municipal de Oliveira do Hospital (maio 2026)."
+    }
+   ]
   },
   {
    "attackType": "Acesso indevido a dados",
@@ -417,7 +574,31 @@
    "sourceName": "Renascença",
    "sourceUrl": "https://rr.pt/noticia/pais/2026/05/25/roubados-dados-de-mais-de-100-mil-utentes-do-sns-diz-judiciaria/472104/",
    "status": "confirmado",
-   "summary": "Credenciais antigas de um médico da ULS Alto Minho usadas para aceder a dados de mais de 100 mil utentes, incluindo crianças. A PJ suspeita do uso de IA."
+   "summary": "Credenciais antigas de um médico da ULS Alto Minho usadas para aceder a dados de mais de 100 mil utentes, incluindo crianças. A PJ suspeita do uso de IA.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-05-20",
+   "sources": [
+    {
+     "name": "Renascença",
+     "url": "https://rr.pt/noticia/pais/2026/05/25/roubados-dados-de-mais-de-100-mil-utentes-do-sns-diz-judiciaria/472104/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05-20",
+     "text": "Acesso indevido a dados — SNS / SNS24 (SPMS) (20–21 mai 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -435,7 +616,31 @@
    "sourceName": "Pplware",
    "sourceUrl": "https://pplware.sapo.pt/?p=1120775",
    "status": "por_confirmar",
-   "summary": "Dados de 364 mil clientes postos à venda; sem confirmação da empresa."
+   "summary": "Dados de 364 mil clientes postos à venda; sem confirmação da empresa.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-05-23",
+   "sources": [
+    {
+     "name": "Pplware",
+     "url": "https://pplware.sapo.pt/?p=1120775",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05-23",
+     "text": "Fuga de dados — Rádio Popular (23 mai 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -458,7 +663,29 @@
    "sourceName": "Voz da Planície",
    "sourceUrl": "https://www.vozdaplanicie.pt/index.php/noticias/camara-municipal-de-serpa-alvo-de-ataque-informatico",
    "status": "confirmado",
-   "summary": "Ransomware. Comunicações fixas e móveis em baixo; sistemas reconstruídos a partir de cópias de segurança."
+   "summary": "Ransomware. Comunicações fixas e móveis em baixo; sistemas reconstruídos a partir de cópias de segurança.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-05-27",
+   "sources": [
+    {
+     "name": "Voz da Planície",
+     "url": "https://www.vozdaplanicie.pt/index.php/noticias/camara-municipal-de-serpa-alvo-de-ataque-informatico",
+     "type": "imprensa local",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05-27",
+     "text": "Ransomware — Câmara Municipal de Serpa (27 mai 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -476,7 +703,37 @@
    "sourceName": "Observador",
    "sourceUrl": "https://observador.pt/2026/06/09/santa-casa-da-misericordia-de-santo-tirso-alvo-de-ciberataque-no-fim-de-semana/",
    "status": "confirmado",
-   "summary": "Ataque no fim de semana, detetado a 8 jun; consultas externas afetadas. O grupo Qilin reivindicou a 16 jun."
+   "summary": "Ataque no fim de semana, detetado a 8 jun; consultas externas afetadas. O grupo Qilin reivindicou a 16 jun.",
+   "actor": "Qilin",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-06-16",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/06/09/santa-casa-da-misericordia-de-santo-tirso-alvo-de-ciberataque-no-fim-de-semana/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-06-06",
+     "text": "Ataque de ransomware à Santa Casa da Misericórdia de Santo Tirso durante o fim de semana; consultas externas afetadas."
+    },
+    {
+     "date": "2026-06-08",
+     "text": "Ataque detetado."
+    },
+    {
+     "date": "2026-06-16",
+     "text": "O grupo Qilin reivindica o ataque."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -494,7 +751,31 @@
    "sourceName": "DeXpose",
    "sourceUrl": "https://www.dexpose.io/nova-ransomware-attack-on-lp-group-in-portugal/",
    "status": "por_confirmar",
-   "summary": "O grupo Nova listou a empresa de engenharia e construção no seu site de fugas, alegando cerca de 10 GB de dados internos. Sem confirmação pública da empresa."
+   "summary": "O grupo Nova listou a empresa de engenharia e construção no seu site de fugas, alegando cerca de 10 GB de dados internos. Sem confirmação pública da empresa.",
+   "actor": "Nova",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-06-24",
+   "sources": [
+    {
+     "name": "DeXpose",
+     "url": "https://www.dexpose.io/nova-ransomware-attack-on-lp-group-in-portugal/",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-06-24",
+     "text": "Ransomware — LP Group (24 jun (reivindicação) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -560,7 +841,35 @@
    "sourceName": "Renascença",
    "sourceUrl": "https://rr.pt/noticia/pais/2026/07/17/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/478692/",
    "status": "confirmado",
-   "summary": "Ransomware nos sistemas internos, reivindicado pelo The Gentlemen a 16 jul. A empresa avisou de cópia provável de dados de titulares de passe; o serviço continuou."
+   "summary": "Ransomware nos sistemas internos, reivindicado pelo The Gentlemen a 16 jul. A empresa avisou de cópia provável de dados de titulares de passe; o serviço continuou.",
+   "actor": "The Gentlemen",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-07-16",
+   "sources": [
+    {
+     "name": "Renascença",
+     "url": "https://rr.pt/noticia/pais/2026/07/17/metro-mondego-alvo-de-ataque-informatico-que-afetou-sistemas-internos/478692/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-06",
+     "text": "Ransomware nos sistemas internos do Metro Mondego; serviço continua, com aviso de cópia provável de dados de titulares de passe."
+    },
+    {
+     "date": "2026-07-16",
+     "text": "O grupo The Gentlemen reivindica o ataque."
+    }
+   ]
   },
   {
    "attackType": "Cadeia de fornecimento",
@@ -578,7 +887,31 @@
    "sourceName": "jscrambler (post-mortem)",
    "sourceUrl": "https://jscrambler.com/blog/security-incident-postmortem-jscrambler/",
    "status": "confirmado",
-   "summary": "Token npm roubado da máquina de um programador; versões 8.14.0 a 8.20.0 publicadas com infostealer (cerca de 1.479 downloads)."
+   "summary": "Token npm roubado da máquina de um programador; versões 8.14.0 a 8.20.0 publicadas com infostealer (cerca de 1.479 downloads).",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-07-11",
+   "sources": [
+    {
+     "name": "jscrambler (post-mortem)",
+     "url": "https://jscrambler.com/blog/security-incident-postmortem-jscrambler/",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-11",
+     "text": "Cadeia de fornecimento — jscrambler (11 jul 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -644,7 +977,31 @@
    "sourceName": "Renascença",
    "sourceUrl": "https://rr.pt/noticia/pais/2026/07/20/ataque-informatico-deixa-servicos-da-ccdr-algarve-temporariamente-indisponiveis/478992/",
    "status": "confirmado",
-   "summary": "Acesso externo indevido durante a noite; email e comunicações em baixo."
+   "summary": "Acesso externo indevido durante a noite; email e comunicações em baixo.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-07-18",
+   "sources": [
+    {
+     "name": "Renascença",
+     "url": "https://rr.pt/noticia/pais/2026/07/20/ataque-informatico-deixa-servicos-da-ccdr-algarve-temporariamente-indisponiveis/478992/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-18",
+     "text": "Intrusão — CCDR Algarve (18–19 jul 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -703,7 +1060,35 @@
    "sourceName": "RTP",
    "sourceUrl": "https://www.rtp.pt/noticias/economia/equipa-de-resposta-a-incidentes-de-ciberseguranca-notificada-a-20-julho-de-ocorrencia-na-universidade-de-aveiro_n1756821",
    "status": "confirmado",
-   "summary": "Ransomware com exfiltração de emails e de pelo menos uma base de dados; anunciado a 29 jul."
+   "summary": "Ransomware com exfiltração de emails e de pelo menos uma base de dados; anunciado a 29 jul.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-07-29",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/economia/equipa-de-resposta-a-incidentes-de-ciberseguranca-notificada-a-20-julho-de-ocorrencia-na-universidade-de-aveiro_n1756821",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-20",
+     "text": "Ransomware com exfiltração de emails e de pelo menos uma base de dados da Universidade de Aveiro (data de notificação registada)."
+    },
+    {
+     "date": "2026-07-29",
+     "text": "Ataque anunciado publicamente."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -798,7 +1183,33 @@
    "sourceName": "Renascença",
    "sourceUrl": "https://rr.pt/noticia/pais/2026/08/04/aguas-de-portugal-alvo-de-ciberataque-de-elevada-complexidade/480625/",
    "status": "confirmado",
-   "summary": "Ataque «de elevada complexidade» a 13 empresas do grupo, confirmado a 4 ago. Abastecimento de água não afetado."
+   "summary": "Ataque «de elevada complexidade» a 13 empresas do grupo, confirmado a 4 ago. Abastecimento de água não afetado.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-08-04",
+   "sources": [
+    {
+     "name": "Renascença",
+     "url": "https://rr.pt/noticia/pais/2026/08/04/aguas-de-portugal-alvo-de-ciberataque-de-elevada-complexidade/480625/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-31",
+     "text": "Ataque «de elevada complexidade» detetado a 13 empresas do Grupo Águas de Portugal; abastecimento não afetado."
+    },
+    {
+     "date": "2026-08-04",
+     "text": "Ataque confirmado publicamente."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -821,7 +1232,31 @@
    "sourceName": "SOCRadar",
    "sourceUrl": "https://socradar.io/data-breach/directorate-general-for-education-panzer-2026/",
    "status": "por_confirmar",
-   "summary": "O grupo Panzer alegou ter roubado 45 GB de dados ao organismo de estatísticas da educação e ameaçou publicá-los. Sem confirmação oficial."
+   "summary": "O grupo Panzer alegou ter roubado 45 GB de dados ao organismo de estatísticas da educação e ameaçou publicá-los. Sem confirmação oficial.",
+   "actor": "Panzer",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-08-28",
+   "sources": [
+    {
+     "name": "SOCRadar",
+     "url": "https://socradar.io/data-breach/directorate-general-for-education-panzer-2026/",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-08-28",
+     "text": "Ransomware — DGEEC (Educação) (28 ago (reivindicação) 2026)."
+    }
+   ]
   },
   {
    "attackType": "DDoS",
@@ -839,7 +1274,29 @@
    "sourceName": "Renascença",
    "sourceUrl": "https://rr.pt/noticia/pais/2026/09/14/meo-alvo-de-ataque-em-massa-sem-acesso-a-dados-de-clientes/485439/",
    "status": "confirmado",
-   "summary": "DDoS em massa, com três vagas a 14 set. Sem intrusão nem acesso a dados de clientes."
+   "summary": "DDoS em massa, com três vagas a 14 set. Sem intrusão nem acesso a dados de clientes.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-09-13",
+   "sources": [
+    {
+     "name": "Renascença",
+     "url": "https://rr.pt/noticia/pais/2026/09/14/meo-alvo-de-ataque-em-massa-sem-acesso-a-dados-de-clientes/485439/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-09-13",
+     "text": "DDoS — MEO (13–15 set 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga via fornecedor",
@@ -857,7 +1314,29 @@
    "sourceName": "RTP",
    "sourceUrl": "https://www.rtp.pt/noticias/pais/ciberataque-expoe-na-internet-dados-nao-classificados-das-secretas-portuguesas_n1770309",
    "status": "confirmado",
-   "summary": "Anunciada a venda de 120 GB. A origem foi um servidor de desenvolvimento de um prestador contratado em 2025; dados não classificados e candidaturas."
+   "summary": "Anunciada a venda de 120 GB. A origem foi um servidor de desenvolvimento de um prestador contratado em 2025; dados não classificados e candidaturas.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-10-07",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/ciberataque-expoe-na-internet-dados-nao-classificados-das-secretas-portuguesas_n1770309",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-07",
+     "text": "Fuga via fornecedor — SIRP (serviços de informações) (7 out (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -895,7 +1374,29 @@
    "sourceName": "Pplware",
    "sourceUrl": "https://pplware.sapo.pt/?p=1148011",
    "status": "confirmado",
-   "summary": "Ataque no fim de semana; serviços municipais fechados até 21 out."
+   "summary": "Ataque no fim de semana; serviços municipais fechados até 21 out.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-10-18",
+   "sources": [
+    {
+     "name": "Pplware",
+     "url": "https://pplware.sapo.pt/?p=1148011",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-18",
+     "text": "Intrusão — Câmara Municipal de Ovar (18 out 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -918,7 +1419,31 @@
    "sourceName": "ECO",
    "sourceUrl": "https://eco.sapo.pt/2026/10/24/piratas-informaticos-atacam-base-de-dados-dos-bombeiros-e-acedem-a-dados-pessoais/",
    "status": "confirmado",
-   "summary": "Cópia de cerca de 60 mil registos de bombeiros: CC, NIF, Segurança Social, n.º de utente, carta, morada, fotografia e grupo sanguíneo. App suspensa."
+   "summary": "Cópia de cerca de 60 mil registos de bombeiros: CC, NIF, Segurança Social, n.º de utente, carta, morada, fotografia e grupo sanguíneo. App suspensa.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-10-24",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/10/24/piratas-informaticos-atacam-base-de-dados-dos-bombeiros-e-acedem-a-dados-pessoais/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-24",
+     "text": "Fuga de dados — ANEPC — Recenseamento Nacional dos Bombeiros (24 out (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ataque a fornecedor",
@@ -936,7 +1461,29 @@
    "sourceName": "RTP",
    "sourceUrl": "https://www.rtp.pt/noticias/pais/sete-lojas-do-intermarche-atingidas-por-ciberataque-em-portugal_n1776375",
    "status": "confirmado",
-   "summary": "Ataque através do prestador externo de refrigeração; três lojas com perdas de produtos."
+   "summary": "Ataque através do prestador externo de refrigeração; três lojas com perdas de produtos.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-02",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/sete-lojas-do-intermarche-atingidas-por-ciberataque-em-portugal_n1776375",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-02",
+     "text": "Ataque a fornecedor — Intermarché (7 lojas) (2 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Comprometimento de dispositivo",
@@ -960,7 +1507,31 @@
    "sourceName": "Sábado",
    "sourceUrl": "https://www.sabado.pt/portugal/detalhe/ministro-da-defesa-alvo-de-ataque-informatico-que-permitiu-enviar-mensagens-em-seu-nome",
    "status": "confirmado",
-   "summary": "Telemóvel de Nuno Melo invadido e usado para enviar mensagens em seu nome. A Comissão para a Proteção de Dados pediu esclarecimentos ao Governo."
+   "summary": "Telemóvel de Nuno Melo invadido e usado para enviar mensagens em seu nome. A Comissão para a Proteção de Dados pediu esclarecimentos ao Governo.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-02",
+   "sources": [
+    {
+     "name": "Sábado",
+     "url": "https://www.sabado.pt/portugal/detalhe/ministro-da-defesa-alvo-de-ataque-informatico-que-permitiu-enviar-mensagens-em-seu-nome",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-02",
+     "text": "Comprometimento de dispositivo — Ministro da Defesa (telemóvel) (2 nov (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -983,7 +1554,29 @@
    "sourceName": "Pplware",
    "sourceUrl": "https://pplware.sapo.pt/?p=1151194",
    "status": "confirmado",
-   "summary": "Mensagem depreciativa colocada no serviço online da Segurança Privada da PSP, na vaga de defacements do Gothic Panda."
+   "summary": "Mensagem depreciativa colocada no serviço online da Segurança Privada da PSP, na vaga de defacements do Gothic Panda.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-03",
+   "sources": [
+    {
+     "name": "Pplware",
+     "url": "https://pplware.sapo.pt/?p=1151194",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-03",
+     "text": "Defacement — PSP (Segurança Privada online) (início de nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1021,7 +1614,31 @@
    "sourceName": "Pplware",
    "sourceUrl": "https://pplware.sapo.pt/?p=1151194",
    "status": "confirmado",
-   "summary": "Fotografias do site do instituto da habitação trocadas por um panda acampado."
+   "summary": "Fotografias do site do instituto da habitação trocadas por um panda acampado.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-03",
+   "sources": [
+    {
+     "name": "Pplware",
+     "url": "https://pplware.sapo.pt/?p=1151194",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-03",
+     "text": "Defacement — IHRU (início de nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Email comprometido",
@@ -1044,7 +1661,31 @@
    "sourceName": "Braga TV",
    "sourceUrl": "https://bragatv.pt/braga-contas-de-e-mail-da-junta-de-freguesia-de-adaufe-alvo-de-ataque-informatico/",
    "status": "confirmado",
-   "summary": "Contas de email da junta usadas para enviar a pais pedidos de pagamento fraudulentos."
+   "summary": "Contas de email da junta usadas para enviar a pais pedidos de pagamento fraudulentos.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-05",
+   "sources": [
+    {
+     "name": "Braga TV",
+     "url": "https://bragatv.pt/braga-contas-de-e-mail-da-junta-de-freguesia-de-adaufe-alvo-de-ataque-informatico/",
+     "type": "imprensa local",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-05",
+     "text": "Email comprometido — Junta de Freguesia de Adaúfe (Braga) (5 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -1089,7 +1730,31 @@
    "sourceName": "Pplware",
    "sourceUrl": "https://pplware.sapo.pt/?p=1151197",
    "status": "confirmado",
-   "summary": "Ataque noturno que afetou todos os sistemas informáticos do município; email e telefones fixos em baixo."
+   "summary": "Ataque noturno que afetou todos os sistemas informáticos do município; email e telefones fixos em baixo.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-05",
+   "sources": [
+    {
+     "name": "Pplware",
+     "url": "https://pplware.sapo.pt/?p=1151197",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-05",
+     "text": "Intrusão — Câmara Municipal de Santa Maria da Feira (5 nov (noite) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -1107,7 +1772,29 @@
    "sourceName": "Sábado",
    "sourceUrl": "https://www.sabado.pt/dinheiro/amp/worten-alvo-de-ataque-informatico-dados-pessoais-de-clientes-afetados",
    "status": "confirmado",
-   "summary": "Dados de um grupo reduzido de clientes e prestadores: NIF, telefone, email e números de encomenda. Sem passwords nem pagamentos."
+   "summary": "Dados de um grupo reduzido de clientes e prestadores: NIF, telefone, email e números de encomenda. Sem passwords nem pagamentos.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-11",
+   "sources": [
+    {
+     "name": "Sábado",
+     "url": "https://www.sabado.pt/dinheiro/amp/worten-alvo-de-ataque-informatico-dados-pessoais-de-clientes-afetados",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-11",
+     "text": "Fuga de dados — Worten (11 nov (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -1187,7 +1874,32 @@
    "sourceName": "Público",
    "sourceUrl": "https://www.publico.pt/2026/11/12/sociedade/noticia/ataque-informatico-smas-sintra-divulga-dados-clientes-2194681",
    "status": "confirmado",
-   "summary": "Cópia de dados de clientes a partir de formulários online: nome, morada, telefone, NIF, CC e IBAN."
+   "summary": "Cópia de dados de clientes a partir de formulários online: nome, morada, telefone, NIF, CC e IBAN.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-12",
+   "sources": [
+    {
+     "name": "Público",
+     "url": "https://www.publico.pt/2026/11/12/sociedade/noticia/ataque-informatico-smas-sintra-divulga-dados-clientes-2194681",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-12",
+     "text": "Fuga de dados — SMAS de Sintra (12 nov (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -1309,7 +2021,33 @@
    "sourceName": "IMT",
    "sourceUrl": "https://www.imt-ip.pt",
    "status": "confirmado",
-   "summary": "Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração."
+   "summary": "Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-19",
+   "sources": [
+    {
+     "name": "IMT",
+     "url": "https://www.imt-ip.pt",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-14",
+     "text": "Portal de serviços do IMT instável."
+    },
+    {
+     "date": "2026-11-19",
+     "text": "O IMT confirma «vários ciberataques» e suspende serviços, sem indícios de exfiltração."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1332,7 +2070,29 @@
    "sourceName": "Notícias ao Minuto",
    "sourceUrl": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico",
    "status": "confirmado",
-   "summary": "Site alterado com a assinatura «Hacked by José Sócrates»."
+   "summary": "Site alterado com a assinatura «Hacked by José Sócrates».",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-15",
+   "sources": [
+    {
+     "name": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-15",
+     "text": "Defacement — ASAE (15 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1385,7 +2145,29 @@
    "sourceName": "Notícias ao Minuto",
    "sourceUrl": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico",
    "status": "confirmado",
-   "summary": "Imagem do mesmo tipo da ASAE num servidor das messes do Exército."
+   "summary": "Imagem do mesmo tipo da ASAE num servidor das messes do Exército.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-15",
+   "sources": [
+    {
+     "name": "Notícias ao Minuto",
+     "url": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-15",
+     "text": "Defacement — Messes do Exército (servidor) (15 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (tentativa travada)",
@@ -1430,7 +2212,29 @@
    "sourceName": "Felgueiras Magazine",
    "sourceUrl": "https://www.felgueirasmagazine.pt/camara-de-felgueiras-alvo-de-ciberataque-informaticos-terao-travado-tentativa-de-ransomware/",
    "status": "confirmado",
-   "summary": "Tentativa de ransomware travada pelas equipas informáticas antes de cifrar dados."
+   "summary": "Tentativa de ransomware travada pelas equipas informáticas antes de cifrar dados.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-20",
+   "sources": [
+    {
+     "name": "Felgueiras Magazine",
+     "url": "https://www.felgueirasmagazine.pt/camara-de-felgueiras-alvo-de-ciberataque-informaticos-terao-travado-tentativa-de-ransomware/",
+     "type": "imprensa local",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-20",
+     "text": "Ransomware (tentativa travada) — Câmara Municipal de Felgueiras (20 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1517,7 +2321,29 @@
    "sourceName": "Cibersegurança.PT",
    "sourceUrl": "https://www.ciberseguranca.pt/camara-do-porto-paginas-oficiais-exibem-assinatura-de-intruso-e-os-seus-dados/",
    "status": "confirmado",
-   "summary": "Páginas de cm-porto.pt com a assinatura Gothic Panda e horas de indisponibilidade. A Câmara diz que não houve dados comprometidos."
+   "summary": "Páginas de cm-porto.pt com a assinatura Gothic Panda e horas de indisponibilidade. A Câmara diz que não houve dados comprometidos.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-21",
+   "sources": [
+    {
+     "name": "Cibersegurança.PT",
+     "url": "https://www.ciberseguranca.pt/camara-do-porto-paginas-oficiais-exibem-assinatura-de-intruso-e-os-seus-dados/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-21",
+     "text": "Defacement — Câmara Municipal do Porto (21 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1570,7 +2396,29 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t94979-site-do-ministerio-publico-ve-pagina-alterada-por-gothic-panda",
    "status": "por_confirmar",
-   "summary": "Página alterada com a assinatura Gothic Panda. Sem comunicado oficial."
+   "summary": "Página alterada com a assinatura Gothic Panda. Sem comunicado oficial.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-21",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t94979-site-do-ministerio-publico-ve-pagina-alterada-por-gothic-panda",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-21",
+     "text": "Defacement — Ministério Público (21 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -1629,7 +2477,29 @@
    "sourceName": "ComparaJá",
    "sourceUrl": "https://www.comparaja.pt/energia/noticias/adene-suspende-sistema-certificacao-energetica-ciberataque-novembro-2026",
    "status": "confirmado",
-   "summary": "Sistema de certificação energética suspenso depois de um ciberataque; plano de resposta ativado e sistemas isolados."
+   "summary": "Sistema de certificação energética suspenso depois de um ciberataque; plano de resposta ativado e sistemas isolados.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-23",
+   "sources": [
+    {
+     "name": "ComparaJá",
+     "url": "https://www.comparaja.pt/energia/noticias/adene-suspende-sistema-certificacao-energetica-ciberataque-novembro-2026",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-23",
+     "text": "Intrusão — ADENE (Portal SCE) (23 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Acesso indevido a dados",
@@ -1772,7 +2642,31 @@
    "sourceName": "M80 (Lusa)",
    "sourceUrl": "https://m80.pt/noticia/plataforma-da-camara-de-oeiras-alvo-de-ciberataque",
    "status": "confirmado",
-   "summary": "Acesso não autorizado à plataforma de ocorrências com obtenção indevida de dados dos utilizadores; passwords anuladas e alerta para SMS fraudulentas. Quem reivindica fala em ~74 GB, não confirmado."
+   "summary": "Acesso não autorizado à plataforma de ocorrências com obtenção indevida de dados dos utilizadores; passwords anuladas e alerta para SMS fraudulentas. Quem reivindica fala em ~74 GB, não confirmado.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-26",
+   "sources": [
+    {
+     "name": "M80 (Lusa)",
+     "url": "https://m80.pt/noticia/plataforma-da-camara-de-oeiras-alvo-de-ciberataque",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-26",
+     "text": "Acesso indevido a dados — Câmara Municipal de Oeiras («O Meu Bairro») (26 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1810,7 +2704,29 @@
    "sourceName": "Zone-H",
    "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
    "status": "por_confirmar",
-   "summary": "Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou."
+   "summary": "Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-29",
+   "sources": [
+    {
+     "name": "Zone-H",
+     "url": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-29",
+     "text": "Defacement — Câmara Municipal de Évora (29 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1883,7 +2799,29 @@
    "sourceName": "Zone-H",
    "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
    "status": "por_confirmar",
-   "summary": "Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou."
+   "summary": "Página principal reclamada pelo Panda_Gótico no Zone-H. A câmara não comunicou.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-29",
+   "sources": [
+    {
+     "name": "Zone-H",
+     "url": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-29",
+     "text": "Defacement — Câmara Municipal de Montemor-o-Novo (29 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1901,7 +2839,29 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
    "status": "confirmado",
-   "summary": "Três sites da CDU desfigurados com a assinatura Gothic Panda, no defacement em massa da plataforma GESAutarquia."
+   "summary": "Três sites da CDU desfigurados com a assinatura Gothic Panda, no defacement em massa da plataforma GESAutarquia.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-01",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Defacement — CDU (1 dez 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1919,7 +2879,29 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
    "status": "confirmado",
-   "summary": "Pelo menos 31 subdomínios da plataforma GESAutarquia desfigurados, incluindo o de suporte."
+   "summary": "Pelo menos 31 subdomínios da plataforma GESAutarquia desfigurados, incluindo o de suporte.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-01",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "text": "Defacement — Juntas de freguesia (plataforma GESAutarquia) (1 dez 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -1942,7 +2924,35 @@
    "sourceName": "Zone-H",
    "sourceUrl": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
    "status": "confirmado",
-   "summary": "Cinco sites no mesmo servidor alterados pelo Panda_Gótico (catálogo, PORBASE, Depósito Legal, ISSN, ISMN); a BNP confirmou depois intrusão e acesso não autorizado a servidores, sem alterações a registos bibliográficos."
+   "summary": "Cinco sites no mesmo servidor alterados pelo Panda_Gótico (catálogo, PORBASE, Depósito Legal, ISSN, ISMN); a BNP confirmou depois intrusão e acesso não autorizado a servidores, sem alterações a registos bibliográficos.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-07",
+   "sources": [
+    {
+     "name": "Zone-H",
+     "url": "https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-07",
+     "text": "Cinco sites da Biblioteca Nacional no mesmo servidor alterados pelo Panda_Gótico (catálogo, PORBASE, Depósito Legal, ISSN, ISMN)."
+    },
+    {
+     "date": "2026-12-07",
+     "text": "A BNP confirma depois intrusão e acesso não autorizado a servidores, sem alterações a registos bibliográficos."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -2002,7 +3012,33 @@
    "sourceName": "Portal do Governo",
    "sourceUrl": "https://portugal.gov.pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca",
    "status": "confirmado",
-   "summary": "Página desfigurada com a assinatura Gothic Panda na noite de 7 dez; plataforma reposta a 9 dez. O ministério diz que o Citius não foi afetado e não há indícios de acesso a dados pessoais; CNCS e PJ investigam."
+   "summary": "Página desfigurada com a assinatura Gothic Panda na noite de 7 dez; plataforma reposta a 9 dez. O ministério diz que o Citius não foi afetado e não há indícios de acesso a dados pessoais; CNCS e PJ investigam.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-09",
+   "sources": [
+    {
+     "name": "Portal do Governo",
+     "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/incidente-de-ciberseguranca",
+     "type": "autoridade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-07",
+     "text": "Página da Plataforma Digital da Justiça desfigurada durante a noite com a assinatura Gothic Panda; CNCS e PJ investigam."
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Plataforma reposta; ministério diz que o Citius não foi afetado e não há indícios de acesso a dados pessoais."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -2110,7 +3146,35 @@
    "sourceName": "Renascença",
    "sourceUrl": "https://rr.pt/noticia/pais/2026/12/10/piratas-informaticos-acederam-a-dados-de-trabalhadores-e-clientes-da-epal/496994/",
    "status": "confirmado",
-   "summary": "Ataque reivindicado pelo Islanders New Generation Cartel; a 10 dez a EPAL admitiu acesso a dados de trabalhadores e clientes. Abastecimento e qualidade da água sem impacto."
+   "summary": "Ataque reivindicado pelo Islanders New Generation Cartel; a 10 dez a EPAL admitiu acesso a dados de trabalhadores e clientes. Abastecimento e qualidade da água sem impacto.",
+   "actor": "Islanders New Generation Cartel",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-10",
+   "sources": [
+    {
+     "name": "Renascença",
+     "url": "https://rr.pt/noticia/pais/2026/12/10/piratas-informaticos-acederam-a-dados-de-trabalhadores-e-clientes-da-epal/496994/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "text": "Ataque à EPAL reivindicado pelo Islanders New Generation Cartel."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "A EPAL admite acesso a dados de trabalhadores e clientes; abastecimento e qualidade da água sem impacto."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -2184,7 +3248,31 @@
    "sourceName": "RTP",
    "sourceUrl": "https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027",
    "status": "confirmado",
-   "summary": "Ciberataque aos sistemas de jogo; a Santa Casa admitiu a exposição de dados de uma «pequena fração» dos apostadores."
+   "summary": "Ciberataque aos sistemas de jogo; a Santa Casa admitiu a exposição de dados de uma «pequena fração» dos apostadores.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-10",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Intrusão — Jogos Santa Casa (10 dez 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -2202,7 +3290,29 @@
    "sourceName": "Expresso (via ITJobs)",
    "sourceUrl": "https://www.itjobs.pt/noticias/2041/bai-europa-alvo-de-ataque-informatico-clientes-continuam-sem-acesso-aos-canais-digitais",
    "status": "confirmado",
-   "summary": "Incidente de segurança afetou os canais digitais, suspensos por precaução; clientes sem homebanking/app durante dias. O banco garante que não houve prejuízo para os clientes."
+   "summary": "Incidente de segurança afetou os canais digitais, suspensos por precaução; clientes sem homebanking/app durante dias. O banco garante que não houve prejuízo para os clientes.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-11",
+   "sources": [
+    {
+     "name": "Expresso (via ITJobs)",
+     "url": "https://www.itjobs.pt/noticias/2041/bai-europa-alvo-de-ataque-informatico-clientes-continuam-sem-acesso-aos-canais-digitais",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Intrusão — Banco BAI Europa (11–12 dez 2026)."
+    }
+   ]
   },
   {
    "attackType": "Acesso não autorizado",
@@ -2220,7 +3330,35 @@
    "sourceName": "Comunicado Dominios.pt aos clientes",
    "sourceUrl": null,
    "status": "confirmado",
-   "summary": "Acesso não autorizado a dados de acesso da área de cliente; passwords e configuração 2FA invalidadas e clientes avisados a 15 dez."
+   "summary": "Acesso não autorizado a dados de acesso da área de cliente; passwords e configuração 2FA invalidadas e clientes avisados a 15 dez.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-15",
+   "sources": [
+    {
+     "name": "Comunicado Dominios.pt aos clientes",
+     "url": null,
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-14",
+     "text": "Acesso não autorizado identificado a dados de acesso da área de cliente da Dominios.pt."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Clientes avisados; passwords e configuração 2FA invalidadas."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -2258,7 +3396,36 @@
    "sourceName": "TugaTech (Lusa)",
    "sourceUrl": "https://tugatech.com.pt/t96032-universidade-da-madeira-sofre-ciberataque-com-fuga-de-dados-e-limita-plataformas",
    "status": "confirmado",
-   "summary": "Extração e divulgação externa de dados pessoais da comunidade académica; plataformas limitadas, subsites desatualizados desligados e pedido de mudança de password institucional."
+   "summary": "Extração e divulgação externa de dados pessoais da comunidade académica; plataformas limitadas, subsites desatualizados desligados e pedido de mudança de password institucional.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais",
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-16",
+   "updatedOn": "2026-12-16",
+   "sources": [
+    {
+     "name": "TugaTech (Lusa)",
+     "url": "https://tugatech.com.pt/t96032-universidade-da-madeira-sofre-ciberataque-com-fuga-de-dados-e-limita-plataformas",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Fuga de dados — Universidade da Madeira (meados de dez (revelado a 16 dez) 2026)."
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Caso divulgado/confirmado publicamente."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -2276,7 +3443,29 @@
    "sourceName": "CrimeSite (Lusa/Público)",
    "sourceUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443",
    "status": "confirmado",
-   "summary": "Site desfigurado às 08:00 locais com «HACKED by GOTHIC PANDA ENTERPRISES», reposto cerca das 08:45. Sem indícios de dados pessoais sensíveis comprometidos; capacidade de socorro intacta."
+   "summary": "Site desfigurado às 08:00 locais com «HACKED by GOTHIC PANDA ENTERPRISES», reposto cerca das 08:45. Sem indícios de dados pessoais sensíveis comprometidos; capacidade de socorro intacta.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-20",
+   "sources": [
+    {
+     "name": "CrimeSite (Lusa/Público)",
+     "url": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Site da Proteção Civil dos Açores desfigurado às 08:00 locais e reposto cerca das 08:45; sem indícios de dados pessoais sensíveis comprometidos."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -2294,7 +3483,33 @@
    "sourceName": "ITJobs (Lusa)",
    "sourceUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato",
    "status": "confirmado",
-   "summary": "Ciberataque detetado pelos sistemas internos no domingo; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar. Sem indícios, até agora, de dados ou contas de clientes comprometidos."
+   "summary": "Ciberataque detetado pelos sistemas internos no domingo; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar. Sem indícios, até agora, de dados ou contas de clientes comprometidos.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-21",
+   "updatedOn": "2026-12-21",
+   "sources": [
+    {
+     "name": "ITJobs (Lusa)",
+     "url": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "text": "Ciberataque detetado pelos sistemas internos da CGD; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar."
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Ataque confirmado publicamente; sem indícios, até agora, de dados ou contas de clientes comprometidos."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -2312,7 +3527,29 @@
    "sourceName": "Público (via Nelson Brilhante)",
    "sourceUrl": "https://nelsonbrilhante.com/record/NB-L212",
    "status": "confirmado",
-   "summary": "Suspendeu o homebanking «por razões de segurança e prevenção» depois de detetar ataques dirigidos à sua infraestrutura; agências físicas abertas."
+   "summary": "Suspendeu o homebanking «por razões de segurança e prevenção» depois de detetar ataques dirigidos à sua infraestrutura; agências físicas abertas.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-21",
+   "sources": [
+    {
+     "name": "Público (via Nelson Brilhante)",
+     "url": "https://nelsonbrilhante.com/record/NB-L212",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "Intrusão — Caixa Agrícola de Mafra (21 dez (anunciado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Alegada fuga de dados",
@@ -2330,7 +3567,31 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda",
    "status": "por_confirmar",
-   "summary": "Um vendedor em fórum clandestino alegou ter à venda cerca de 55 mil registos de potenciais clientes, com nome, telefone, email, NIF e morada. O Novo Banco não confirmou qualquer incidente e a autenticidade dos dados continua por verificar."
+   "summary": "Um vendedor em fórum clandestino alegou ter à venda cerca de 55 mil registos de potenciais clientes, com nome, telefone, email, NIF e morada. O Novo Banco não confirmou qualquer incidente e a autenticidade dos dados continua por verificar.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-17",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "text": "Alegada fuga de dados — Novo Banco (17 nov (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Alegada fuga de dados",
@@ -2348,7 +3609,37 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
    "status": "por_confirmar",
-   "summary": "Um vendedor na dark web alegou ter cerca de 617 mil registos de clientes da moey!, num pacote com contactos, moradas e NIF. A moey! disse não ter identificado indícios de acesso indevido aos seus sistemas nem aos do Grupo Crédito Agrícola."
+   "summary": "Um vendedor na dark web alegou ter cerca de 617 mil registos de clientes da moey!, num pacote com contactos, moradas e NIF. A moey! disse não ter identificado indícios de acesso indevido aos seus sistemas nem aos do Grupo Crédito Agrícola.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-08",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "moey! (declarações registadas)",
+     "url": null,
+     "type": "comunicado da entidade",
+     "position": "contradiz"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "text": "Alegada fuga de dados — moey! (8 dez (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Alegada fuga de dados",
@@ -2366,7 +3657,31 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
    "status": "por_confirmar",
-   "summary": "Um vendedor na dark web alegou ter cerca de 533 mil registos de clientes da NOWO, num pacote com contactos, moradas e NIF. Não há confirmação de que a empresa tenha sido atacada nem verificação independente da alegação."
+   "summary": "Um vendedor na dark web alegou ter cerca de 533 mil registos de clientes da NOWO, num pacote com contactos, moradas e NIF. Não há confirmação de que a empresa tenha sido atacada nem verificação independente da alegação.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-08",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "text": "Alegada fuga de dados — NOWO (8 dez (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Alegada fuga de dados",
@@ -2384,7 +3699,31 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
    "status": "por_confirmar",
-   "summary": "Um vendedor na dark web alegou ter cerca de 449 mil registos ligados ao Placard, incluindo contactos, NIF e registos de verificação de identidade de apostas. Não há confirmação de que a entidade tenha sido atacada nem verificação independente da alegação."
+   "summary": "Um vendedor na dark web alegou ter cerca de 449 mil registos ligados ao Placard, incluindo contactos, NIF e registos de verificação de identidade de apostas. Não há confirmação de que a entidade tenha sido atacada nem verificação independente da alegação.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-08",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "text": "Alegada fuga de dados — Placard (8 dez (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão e mineração de criptomoedas",
@@ -2402,7 +3741,29 @@
    "sourceName": "DUPIN Noticias",
    "sourceUrl": "https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas",
    "status": "confirmado",
-   "summary": "Atacantes comprometeram um servidor Windows sem atualizar da Libax, cuja plataforma é usada por cerca de 600 mediadores de seguros, e usaram-no para minerar criptomoedas. A empresa substituiu o servidor, renovou credenciais e diz não ter encontrado indícios de acesso à base de dados."
+   "summary": "Atacantes comprometeram um servidor Windows sem atualizar da Libax, cuja plataforma é usada por cerca de 600 mediadores de seguros, e usaram-no para minerar criptomoedas. A empresa substituiu o servidor, renovou credenciais e diz não ter encontrado indícios de acesso à base de dados.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-10",
+   "sources": [
+    {
+     "name": "DUPIN Noticias",
+     "url": "https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Intrusão e mineração de criptomoedas — Libax (10–11 dez 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -2420,7 +3781,31 @@
    "sourceName": "CtrlShift",
    "sourceUrl": "https://ctrlshift.pt/ciberataque-bimby-vorwerk-dados/",
    "status": "confirmado",
-   "summary": "A Vorwerk Portugal confirmou acesso não autorizado a uma aplicação informática local e a cópia e publicação de dados pessoais de clientes e agentes, podendo incluir nome, morada, email e telefone. A aplicação foi colocada offline e a empresa diz não haver indícios de impacto nos equipamentos Bimby/Kobold nem nas aplicações Cookidoo e My Kobold."
+   "summary": "A Vorwerk Portugal confirmou acesso não autorizado a uma aplicação informática local e a cópia e publicação de dados pessoais de clientes e agentes, podendo incluir nome, morada, email e telefone. A aplicação foi colocada offline e a empresa diz não haver indícios de impacto nos equipamentos Bimby/Kobold nem nas aplicações Cookidoo e My Kobold.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-16",
+   "sources": [
+    {
+     "name": "CtrlShift",
+     "url": "https://ctrlshift.pt/ciberataque-bimby-vorwerk-dados/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "text": "Fuga de dados — Vorwerk Portugal (Bimby/Kobold) (16 dez (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Tentativa de ciberataque",
@@ -2438,7 +3823,29 @@
    "sourceName": "MATT",
    "sourceUrl": "https://www.matt.security/incidents/caixa-economica-de-angra-2026",
    "status": "confirmado",
-   "summary": "A caixa económica açoriana neutralizou uma tentativa de ciberataque e garante que os dados dos clientes estão seguros. Alguns serviços ficaram indisponíveis por precaução, sem que fossem identificados publicamente."
+   "summary": "A caixa económica açoriana neutralizou uma tentativa de ciberataque e garante que os dados dos clientes estão seguros. Alguns serviços ficaram indisponíveis por precaução, sem que fossem identificados publicamente.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-16",
+   "sources": [
+    {
+     "name": "MATT",
+     "url": "https://www.matt.security/incidents/caixa-economica-de-angra-2026",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "text": "Tentativa de ciberataque — Caixa Económica da Misericórdia de Angra do Heroísmo (16 dez (revelado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga via fornecedor",
@@ -2456,7 +3863,31 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao",
    "status": "confirmado",
-   "summary": "Acesso indevido numa empresa externa que gere as avaliações de clientes expôs email, referência/data da encomenda e produtos comprados, com possível acesso à morada de entrega e ao número do Cartão de Cidadão. Clientes notificados por email; site e apps sem impacto."
+   "summary": "Acesso indevido numa empresa externa que gere as avaliações de clientes expôs email, referência/data da encomenda e produtos comprados, com possível acesso à morada de entrega e ao número do Cartão de Cidadão. Clientes notificados por email; site e apps sem impacto.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-21",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "Fuga via fornecedor — Brico Depôt (21 dez (notificado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Autenticação não autorizada",
@@ -2691,7 +4122,33 @@
    "sourceName": "TechBit",
    "sourceUrl": "https://techbit.pt/autenticacao-gov-falha-sessoes-encerradas/",
    "status": "confirmado",
-   "summary": "Um utilizador reportou uma autenticação que não fez; a ARTE, com o CNCS, corrigiu a falha de segurança na madrugada de 19 de dezembro e encerrou por precaução todas as sessões ativas. A agência diz não ter encontrado indícios de acesso indevido a dados pessoais dos cidadãos."
+   "summary": "Um utilizador reportou uma autenticação que não fez; a ARTE, com o CNCS, corrigiu a falha de segurança na madrugada de 19 de dezembro e encerrou por precaução todas as sessões ativas. A agência diz não ter encontrado indícios de acesso indevido a dados pessoais dos cidadãos.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-19",
+   "sources": [
+    {
+     "name": "TechBit",
+     "url": "https://techbit.pt/autenticacao-gov-falha-sessoes-encerradas/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Utilizador reporta uma autenticação que não fez no Autenticação.gov."
+    },
+    {
+     "date": "2026-12-19",
+     "text": "ARTE, com o CNCS, corrige a falha de madrugada e encerra por precaução todas as sessões ativas; sem indícios de acesso indevido a dados pessoais."
+    }
+   ]
   },
   {
    "attackType": "Desvio de fundos (suspeita de intrusão)",
@@ -2714,7 +4171,29 @@
    "sourceName": "Cibersegurança.PT",
    "sourceUrl": "https://www.ciberseguranca.pt/mais-de-20-mil-euros-sairam-da-conta-de-uma-junta-e-ainda-ninguem-sabe-como/",
    "status": "por_confirmar",
-   "summary": "Uma transferência de mais de 20 mil euros saiu da conta da junta para uma conta não identificada, num movimento detetado a 13 de novembro e confirmado pelo presidente da autarquia. A Polícia Judiciária investiga e a hipótese de ataque informático ainda não está confirmada."
+   "summary": "Uma transferência de mais de 20 mil euros saiu da conta da junta para uma conta não identificada, num movimento detetado a 13 de novembro e confirmado pelo presidente da autarquia. A Polícia Judiciária investiga e a hipótese de ataque informático ainda não está confirmada.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-13",
+   "sources": [
+    {
+     "name": "Cibersegurança.PT",
+     "url": "https://www.ciberseguranca.pt/mais-de-20-mil-euros-sairam-da-conta-de-uma-junta-e-ainda-ninguem-sabe-como/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-13",
+     "text": "Desvio de fundos (suspeita de intrusão) — Junta de Freguesia de Aljustrel (13 nov (detetado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão e roubo de dados",
@@ -2732,7 +4211,31 @@
    "sourceName": "ITJobs",
    "sourceUrl": "https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro",
    "status": "confirmado",
-   "summary": "Um ataque informático à OutSystems comprometeu cópias de segurança com dados de cerca de 28 mil pessoas e informações sobre projetos científicos do Conselho de Investigação da Noruega, antigo cliente da tecnológica. Segundo o organismo norueguês, os ficheiros deveriam ter sido eliminados em setembro."
+   "summary": "Um ataque informático à OutSystems comprometeu cópias de segurança com dados de cerca de 28 mil pessoas e informações sobre projetos científicos do Conselho de Investigação da Noruega, antigo cliente da tecnológica. Segundo o organismo norueguês, os ficheiros deveriam ter sido eliminados em setembro.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-15",
+   "sources": [
+    {
+     "name": "ITJobs",
+     "url": "https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "text": "Revelado o ataque à OutSystems: cópias de segurança com dados de cerca de 28 mil pessoas e projetos científicos do Conselho de Investigação da Noruega comprometidas; os ficheiros deveriam ter sido eliminados em setembro."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -2750,7 +4253,31 @@
    "sourceName": "SOCRadar",
    "sourceUrl": "https://socradar.io/data-breach/botelho-rodrigues-booba-project/",
    "status": "por_confirmar",
-   "summary": "O grupo Booba Project listou a empresa portuguesa no seu site de fugas e alegou ter roubado 34 GB de dados, ameaçando divulgá-los. Não há confirmação pública da entidade."
+   "summary": "O grupo Booba Project listou a empresa portuguesa no seu site de fugas e alegou ter roubado 34 GB de dados, ameaçando divulgá-los. Não há confirmação pública da entidade.",
+   "actor": "Booba Project",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-17",
+   "sources": [
+    {
+     "name": "SOCRadar",
+     "url": "https://socradar.io/data-breach/botelho-rodrigues-booba-project/",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-17",
+     "text": "Ransomware (reivindicado) — Botelho & Rodrigues (17 nov (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -2768,7 +4295,31 @@
    "sourceName": "Ransomware.live",
    "sourceUrl": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
    "status": "por_confirmar",
-   "summary": "O grupo The Gentlemen reivindicou um ataque à empresa portuguesa por trás da cadeia O Melhor Croissant da Rua e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade."
+   "summary": "O grupo The Gentlemen reivindicou um ataque à empresa portuguesa por trás da cadeia O Melhor Croissant da Rua e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade.",
+   "actor": "The Gentlemen",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-04",
+   "sources": [
+    {
+     "name": "Ransomware.live",
+     "url": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Ransomware (reivindicado) — The Best 3C (O Melhor Croissant da Rua) (4 dez (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -2786,7 +4337,31 @@
    "sourceName": "Ransomware.live",
    "sourceUrl": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE",
    "status": "por_confirmar",
-   "summary": "O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade."
+   "summary": "O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.",
+   "actor": "Rhysida",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-12",
+   "sources": [
+    {
+     "name": "Ransomware.live",
+     "url": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Ransomware (reivindicado) — OCR (12 dez (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -2804,7 +4379,31 @@
    "sourceName": "SOCRadar",
    "sourceUrl": "https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9",
    "status": "por_confirmar",
-   "summary": "O grupo Qilin listou o Grupo JRC (grupojrc.pt), grupo industrial português, no seu site de fugas, alegando um ataque de ransomware com roubo de dados. Não há confirmação pública da entidade."
+   "summary": "O grupo Qilin listou o Grupo JRC (grupojrc.pt), grupo industrial português, no seu site de fugas, alegando um ataque de ransomware com roubo de dados. Não há confirmação pública da entidade.",
+   "actor": "Qilin",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-14",
+   "sources": [
+    {
+     "name": "SOCRadar",
+     "url": "https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-14",
+     "text": "Ransomware (reivindicado) — Grupo JRC (14 dez (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -2822,7 +4421,31 @@
    "sourceName": "DeXpose",
    "sourceUrl": "https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/",
    "status": "por_confirmar",
-   "summary": "O grupo Qilin listou a J. J. Louro Pereira (jjlouro.pt) no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade."
+   "summary": "O grupo Qilin listou a J. J. Louro Pereira (jjlouro.pt) no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade.",
+   "actor": "Qilin",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-07",
+   "sources": [
+    {
+     "name": "DeXpose",
+     "url": "https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-07",
+     "text": "Ransomware (reivindicado) — J. J. Louro Pereira (7 nov (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -2840,7 +4463,31 @@
    "sourceName": "SOCRadar",
    "sourceUrl": "https://ransomware.socradar.io/victims/grupo-azevedos-the-gentlemen-6c5e073b",
    "status": "por_confirmar",
-   "summary": "O grupo The Gentlemen listou o Grupo Azevedos (grupoazevedos.com), grupo farmacêutico português, no seu site de fugas e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade."
+   "summary": "O grupo The Gentlemen listou o Grupo Azevedos (grupoazevedos.com), grupo farmacêutico português, no seu site de fugas e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade.",
+   "actor": "The Gentlemen",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-22",
+   "sources": [
+    {
+     "name": "SOCRadar",
+     "url": "https://ransomware.socradar.io/victims/grupo-azevedos-the-gentlemen-6c5e073b",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "Ransomware (reivindicado) — Grupo Azevedos (22 dez (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware",
@@ -2871,7 +4518,29 @@
    "sourceName": "Cibersegurança.PT",
    "sourceUrl": "https://www.ciberseguranca.pt/ciberincidentes-2026/",
    "status": "confirmado",
-   "summary": "Ransomware infetou o servidor de email partilhado da Comunidade Intermunicipal da Região de Leiria na madrugada de 15 de setembro. O servidor foi isolado e os dados recuperados a partir de cópias de segurança, sem perda ou roubo de dados reportados; Porto de Mós ficou sem email por precaução."
+   "summary": "Ransomware infetou o servidor de email partilhado da Comunidade Intermunicipal da Região de Leiria na madrugada de 15 de setembro. O servidor foi isolado e os dados recuperados a partir de cópias de segurança, sem perda ou roubo de dados reportados; Porto de Mós ficou sem email por precaução.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-09-15",
+   "sources": [
+    {
+     "name": "Cibersegurança.PT",
+     "url": "https://www.ciberseguranca.pt/ciberincidentes-2026/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-09-15",
+     "text": "Ransomware — CIM da Região de Leiria (15 set 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -2909,7 +4578,29 @@
    "sourceName": "OFFCEPT",
    "sourceUrl": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
    "status": "por_confirmar",
-   "summary": "O site da Câmara Municipal de Reguengos de Monsaraz foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia."
+   "summary": "O site da Câmara Municipal de Reguengos de Monsaraz foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-29",
+   "sources": [
+    {
+     "name": "OFFCEPT",
+     "url": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-29",
+     "text": "Defacement — Câmara Municipal de Reguengos de Monsaraz (29 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Defacement",
@@ -2948,7 +4639,29 @@
    "sourceName": "OFFCEPT",
    "sourceUrl": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
    "status": "por_confirmar",
-   "summary": "O site da Câmara Municipal de Vila Viçosa foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia."
+   "summary": "O site da Câmara Municipal de Vila Viçosa foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia.",
+   "actor": "Gothic Panda",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": true,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-29",
+   "sources": [
+    {
+     "name": "OFFCEPT",
+     "url": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-29",
+     "text": "Defacement — Câmara Municipal de Vila Viçosa (29 nov 2026)."
+    }
+   ]
   },
   {
    "attackType": "Intrusão",
@@ -2994,7 +4707,35 @@
    "sourceName": "Vimágua (comunicado)",
    "sourceUrl": "https://www.vimagua.pt/n/i/1045",
    "status": "confirmado",
-   "summary": "A Vimágua EIM SA confirmou atividade maliciosa em servidores com dados pessoais de clientes (nome e contactos) entre 9 e 10 dez; acesso ou extração de dados não confirmado nem excluído. SIG isolado da Internet, investigação forense e notificação à CNPD."
+   "summary": "A Vimágua EIM SA confirmou atividade maliciosa em servidores com dados pessoais de clientes (nome e contactos) entre 9 e 10 dez; acesso ou extração de dados não confirmado nem excluído. SIG isolado da Internet, investigação forense e notificação à CNPD.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-09",
+   "sources": [
+    {
+     "name": "Vimágua (comunicado)",
+     "url": "https://www.vimagua.pt/n/i/1045",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "Atividade maliciosa em servidores da Vimágua com dados pessoais de clientes (9–10 dez)."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Vimágua confirma a atividade maliciosa; acesso ou extração de dados não confirmado nem excluído; SIG isolado, investigação forense e notificação à CNPD."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -3012,7 +4753,57 @@
    "sourceName": "SOCRadar / ransomware.live",
    "sourceUrl": "https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35",
    "status": "por_confirmar",
-   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar."
+   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar.",
+   "actor": "n0n",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-24",
+   "sources": [
+    {
+     "name": "SOCRadar",
+     "url": "https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    },
+    {
+     "name": "ransomware.live",
+     "url": null,
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    },
+    {
+     "name": "Fidelidade (declarações registadas a 24 dez)",
+     "url": null,
+     "type": "comunicado da entidade",
+     "position": "contradiz"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "text": "O grupo n0n lista anonimamente uma «Company #396» no seu site de fugas."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "O grupo nomeia a Fidelidade, alegando exfiltração de sinistros de saúde, faturas de prémios, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "A Fidelidade confirma ter sido contactada pelo grupo, abre investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Prazo alegado pelo grupo para divulgar os dados."
+    }
+   ]
   },
   {
    "attackType": "Fuga via fornecedor",
@@ -3030,7 +4821,37 @@
    "sourceName": "Jornal de Negócios / Now",
    "sourceUrl": "https://www.nowcanal.pt/ultimas/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal",
    "status": "confirmado",
-   "summary": "Ciberataque ao fornecedor externo de avaliações (Yotpo): dados de clientes foram acedidos e transferidos sem autorização. A 23 dez a IKEA avisou por email clientes em Portugal que enviaram ou foram convidados a enviar avaliações em 2024 ou antes; podem estar afetados nome/alcunha, email e informação da encomenda avaliada. Fuga dada como contida e autoridades notificadas."
+   "summary": "Ciberataque ao fornecedor externo de avaliações (Yotpo): dados de clientes foram acedidos e transferidos sem autorização. A 23 dez a IKEA avisou por email clientes em Portugal que enviaram ou foram convidados a enviar avaliações em 2024 ou antes; podem estar afetados nome/alcunha, email e informação da encomenda avaliada. Fuga dada como contida e autoridades notificadas.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-23",
+   "sources": [
+    {
+     "name": "Jornal de Negócios",
+     "url": "https://www.nowcanal.pt/ultimas/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "Now",
+     "url": null,
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "IKEA avisa por email clientes em Portugal: ciberataque ao fornecedor de avaliações Yotpo, com dados de clientes acedidos e transferidos sem autorização; fuga dada como contida e autoridades notificadas."
+    }
+   ]
   },
   {
    "attackType": "Ciberataque a servidor de sócios",
@@ -3048,7 +4869,29 @@
    "sourceName": "ThreatMap24",
    "sourceUrl": "https://threatmap24.com/incidents/2026-12-10-vitoria-fc-football-club-in-setubal",
    "status": "confirmado",
-   "summary": "Um ciberataque obrigou o Vitória FC a isolar o servidor de gestão de sócios. O pagamento online de quotas foi reposto, mas o atendimento presencial manteve-se encerrado."
+   "summary": "Um ciberataque obrigou o Vitória FC a isolar o servidor de gestão de sócios. O pagamento online de quotas foi reposto, mas o atendimento presencial manteve-se encerrado.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-10",
+   "sources": [
+    {
+     "name": "ThreatMap24",
+     "url": "https://threatmap24.com/incidents/2026-12-10-vitoria-fc-football-club-in-setubal",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "text": "Ciberataque a servidor de sócios — Vitória FC (Setúbal) (10 dez 2026)."
+    }
+   ]
   },
   {
    "attackType": "Acesso indevido a dados de clientes",
@@ -3066,7 +4909,32 @@
    "sourceName": "CA Notícias",
    "sourceUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
    "status": "confirmado",
-   "summary": "A cadeia de ginásios GoFit sofreu um ciberataque que expôs dados de identificação, contactos, moradas, emails, datas de nascimento e cópias de cartões de cidadão de clientes. A empresa diz ter bloqueado novos acessos e comunicado o caso à CNPD, sem divulgar o número de afetados."
+   "summary": "A cadeia de ginásios GoFit sofreu um ciberataque que expôs dados de identificação, contactos, moradas, emails, datas de nascimento e cópias de cartões de cidadão de clientes. A empresa diz ter bloqueado novos acessos e comunicado o caso à CNPD, sem divulgar o número de afetados.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-19",
+   "sources": [
+    {
+     "name": "CA Notícias",
+     "url": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "text": "Ciberataque à GoFit expõe dados de identificação, contactos, moradas, emails, datas de nascimento e cópias de cartões de cidadão de clientes; empresa bloqueia novos acessos e comunica à CNPD."
+    }
+   ]
   },
   {
    "attackType": "Incidente num fornecedor tecnológico",
@@ -3084,7 +4952,31 @@
    "sourceName": "CA Notícias",
    "sourceUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
    "status": "confirmado",
-   "summary": "A Endesa bloqueou por precaução o acesso à My Endesa, a sua área de cliente em Portugal, após um incidente de cibersegurança num fornecedor tecnológico não identificado. A empresa diz não ter encontrado, até ao momento, sinais de acesso indevido a dados de clientes, e o fornecimento de eletricidade e gás não foi afetado."
+   "summary": "A Endesa bloqueou por precaução o acesso à My Endesa, a sua área de cliente em Portugal, após um incidente de cibersegurança num fornecedor tecnológico não identificado. A empresa diz não ter encontrado, até ao momento, sinais de acesso indevido a dados de clientes, e o fornecimento de eletricidade e gás não foi afetado.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-23",
+   "sources": [
+    {
+     "name": "CA Notícias",
+     "url": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Endesa bloqueia por precaução o acesso à My Endesa após incidente num fornecedor tecnológico; sem sinais de acesso indevido a dados de clientes."
+    }
+   ]
   },
   {
    "attackType": "Acesso indevido via plataforma externa",
@@ -3102,7 +4994,38 @@
    "sourceName": "Banco Credibom (aviso oficial) / Pplware",
    "sourceUrl": "https://www.credibom.pt/institucional/informacoes-gerais",
    "status": "confirmado",
-   "summary": "Incidente numa plataforma externa com acesso não autorizado a informação de utilizadores do simulador de crédito: nome, contactos, NIF e rendimento mensal poderão ter sido acedidos (Pplware, 24 dez). O banco diz ter resolvido o incidente e notificado as autoridades competentes."
+   "summary": "Incidente numa plataforma externa com acesso não autorizado a informação de utilizadores do simulador de crédito: nome, contactos, NIF e rendimento mensal poderão ter sido acedidos (Pplware, 24 dez). O banco diz ter resolvido o incidente e notificado as autoridades competentes.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-24",
+   "sources": [
+    {
+     "name": "Banco Credibom (aviso oficial)",
+     "url": "https://www.credibom.pt/institucional/informacoes-gerais",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    },
+    {
+     "name": "Pplware",
+     "url": null,
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Revelado o incidente numa plataforma externa do Banco Credibom: nome, contactos, NIF e rendimento de utilizadores do simulador poderão ter sido acedidos. O banco diz ter resolvido o incidente e notificado as autoridades."
+    }
+   ]
   },
   {
    "attackType": "Ataque a fornecedor",
@@ -3120,7 +5043,37 @@
    "sourceName": "Ciberseguranca.pt / TVI",
    "sourceUrl": "https://www.ciberseguranca.pt/topatlantico-avisa-clientes-dados-reservas-fornecedor/",
    "status": "confirmado",
-   "summary": "A agência avisou clientes por email, a 24 dez, de um incidente de segurança num fornecedor de transferes e atividades turísticas, com possível acesso não autorizado a dados pessoais e informações de reservas. Fornecedor não identificado; número de clientes afetados desconhecido."
+   "summary": "A agência avisou clientes por email, a 24 dez, de um incidente de segurança num fornecedor de transferes e atividades turísticas, com possível acesso não autorizado a dados pessoais e informações de reservas. Fornecedor não identificado; número de clientes afetados desconhecido.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-24",
+   "sources": [
+    {
+     "name": "Ciberseguranca.pt",
+     "url": "https://www.ciberseguranca.pt/topatlantico-avisa-clientes-dados-reservas-fornecedor/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "TVI",
+     "url": null,
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "A TopAtlântico avisa os clientes por email de um incidente num fornecedor de transferes e atividades turísticas, com possível acesso a dados pessoais e informações de reservas."
+    }
+   ]
   },
   {
    "attackType": "Ataque a fornecedor",
@@ -3138,7 +5091,31 @@
    "sourceName": "Diário de Leiria",
    "sourceUrl": "https://www.portugal-news.today/pt/article/471477",
    "status": "confirmado",
-   "summary": "Incidente de segurança no fornecedor da plataforma de gestão comercial: atividade maliciosa e acessos não autorizados a sistemas internos do fornecedor. Dados de clientes (nome, identificação, morada, contactos/faturação) poderão ter sido acedidos; sem confirmação de exfiltração. Incidente comunicado à CNPD."
+   "summary": "Incidente de segurança no fornecedor da plataforma de gestão comercial: atividade maliciosa e acessos não autorizados a sistemas internos do fornecedor. Dados de clientes (nome, identificação, morada, contactos/faturação) poderão ter sido acedidos; sem confirmação de exfiltração. Incidente comunicado à CNPD.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-23",
+   "sources": [
+    {
+     "name": "Diário de Leiria",
+     "url": "https://www.portugal-news.today/pt/article/471477",
+     "type": "imprensa local",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Confirmado o incidente no fornecedor da plataforma de gestão comercial dos SMAS de Leiria; dados de clientes poderão ter sido acedidos, sem confirmação de exfiltração; CNPD comunicada."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -3156,7 +5133,37 @@
    "sourceName": "Correio da Manhã / NOW",
    "sourceUrl": "https://www.nowcanal.pt/portugal/detalhe/ciberataque-a-agrupamento-de-escolas-das-olaias-expoe-dados-de-menores-e-familias",
    "status": "por_confirmar",
-   "summary": "O Correio da Manhã noticiou a 16 dez um ciberataque com exposição de dados pessoais de alunos (incluindo informação reservada) e encarregados de educação. A direção do agrupamento disse estar a averiguar; sem confirmação pública do ataque."
+   "summary": "O Correio da Manhã noticiou a 16 dez um ciberataque com exposição de dados pessoais de alunos (incluindo informação reservada) e encarregados de educação. A direção do agrupamento disse estar a averiguar; sem confirmação pública do ataque.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-16",
+   "sources": [
+    {
+     "name": "Correio da Manhã",
+     "url": "https://www.nowcanal.pt/portugal/detalhe/ciberataque-a-agrupamento-de-escolas-das-olaias-expoe-dados-de-menores-e-familias",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "NOW",
+     "url": null,
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "text": "Fuga de dados — Agrupamento de Escolas das Olaias (16 dez (noticiado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ocorrência informática",
@@ -3174,7 +5181,29 @@
    "sourceName": "Câmara Municipal do Porto Santo",
    "sourceUrl": "https://cm-portosanto.pt/comunicado/",
    "status": "confirmado",
-   "summary": "A câmara informou, em comunicado de 26 mai, ter sido detetada uma ocorrência informática que afetou parte da infraestrutura tecnológica municipal, condicionando temporariamente serviços e plataformas digitais. Foram acionados mecanismos de contenção, com colaboração de entidades competentes em cibersegurança e proteção de dados; o comunicado não refere exfiltração de dados."
+   "summary": "A câmara informou, em comunicado de 26 mai, ter sido detetada uma ocorrência informática que afetou parte da infraestrutura tecnológica municipal, condicionando temporariamente serviços e plataformas digitais. Foram acionados mecanismos de contenção, com colaboração de entidades competentes em cibersegurança e proteção de dados; o comunicado não refere exfiltração de dados.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-05-26",
+   "sources": [
+    {
+     "name": "Câmara Municipal do Porto Santo",
+     "url": "https://cm-portosanto.pt/comunicado/",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05-26",
+     "text": "Ocorrência informática — Câmara Municipal do Porto Santo (26 mai (comunicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -3192,7 +5221,33 @@
    "sourceName": "Ransomware.live",
    "sourceUrl": "https://www.ransomware.live/id/U29qYSBkZSBQb3J0dWdhbEB0aGVnZW50bGVtZW4=",
    "status": "por_confirmar",
-   "summary": "O grupo The Gentlemen alega ter exfiltrado e publicado 491 GB do grupo Soja de Portugal (Sorgal, Avicasal e Savinor), incluindo dados SAP, contratos, logística e dados pessoais e financeiros. Alegação do grupo, sem confirmação pública da empresa."
+   "summary": "O grupo The Gentlemen alega ter exfiltrado e publicado 491 GB do grupo Soja de Portugal (Sorgal, Avicasal e Savinor), incluindo dados SAP, contratos, logística e dados pessoais e financeiros. Alegação do grupo, sem confirmação pública da empresa.",
+   "actor": "The Gentlemen",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-06-04",
+   "sources": [
+    {
+     "name": "Ransomware.live",
+     "url": "https://www.ransomware.live/id/U29qYSBkZSBQb3J0dWdhbEB0aGVnZW50bGVtZW4=",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-06-04",
+     "text": "Ransomware (reivindicado) — Soja de Portugal (4 jun (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Conta de rede social tomada",
@@ -3210,7 +5265,39 @@
    "sourceName": "TugaTech / Notícias de Águeda",
    "sourceUrl": "https://tugatech.com.pt/t85949-pagina-de-facebook-da-junta-de-agueda-alvo-de-ataque-informatico",
    "status": "confirmado",
-   "summary": "A página oficial de Facebook da junta foi tomada e passou a publicar conteúdos alheios à atividade da autarquia. A junta emitiu aviso urgente para não interagir com publicações, ligações ou mensagens da página e anunciou diligências para recuperar o acesso; em setembro anunciou nova página oficial."
+   "summary": "A página oficial de Facebook da junta foi tomada e passou a publicar conteúdos alheios à atividade da autarquia. A junta emitiu aviso urgente para não interagir com publicações, ligações ou mensagens da página e anunciou diligências para recuperar o acesso; em setembro anunciou nova página oficial.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-06-22",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t85949-pagina-de-facebook-da-junta-de-agueda-alvo-de-ataque-informatico",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "Notícias de Águeda",
+     "url": null,
+     "type": "imprensa local",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-06-22",
+     "text": "Página oficial de Facebook da Junta de Freguesia de Águeda tomada; junta emite aviso urgente para não interagir com a página."
+    },
+    {
+     "date": "2026-09-01",
+     "text": "Em setembro, a junta anuncia nova página oficial."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -3228,7 +5315,31 @@
    "sourceName": "TugaTech",
    "sourceUrl": "https://tugatech.com.pt/t86432-conduril-alvo-de-alegado-ataque-informatico-com-roubo-de-dados-sensiveis",
    "status": "por_confirmar",
-   "summary": "O grupo Settra alega ter cerca de 170 GB de documentos internos da Conduril – Engenharia, incluindo contratos, documentos operacionais e identificação pessoal de colaboradores (TugaTech, 29 jun). A empresa não prestou esclarecimentos oficiais à data da notícia; sem confirmação pública."
+   "summary": "O grupo Settra alega ter cerca de 170 GB de documentos internos da Conduril – Engenharia, incluindo contratos, documentos operacionais e identificação pessoal de colaboradores (TugaTech, 29 jun). A empresa não prestou esclarecimentos oficiais à data da notícia; sem confirmação pública.",
+   "actor": "Settra",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-06-28",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t86432-conduril-alvo-de-alegado-ataque-informatico-com-roubo-de-dados-sensiveis",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-06-28",
+     "text": "Ransomware (reivindicado) — Conduril (28 jun (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Alegada fuga de dados",
@@ -3246,7 +5357,32 @@
    "sourceName": "GrayscaleInsight",
    "sourceUrl": "https://www.grayscaleinsight.com/cti/event/alleged-data-breach-of-cuf/",
    "status": "por_confirmar",
-   "summary": "Um ator alega vender cerca de 263 mil registos de pacientes da CUF, com nomes, NIF, e-mails, telefones, moradas e datas de nascimento, com prova em captura de ecrã. Alegação de venda em fórum, sem confirmação pública da CUF."
+   "summary": "Um ator alega vender cerca de 263 mil registos de pacientes da CUF, com nomes, NIF, e-mails, telefones, moradas e datas de nascimento, com prova em captura de ecrã. Alegação de venda em fórum, sem confirmação pública da CUF.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-07-30",
+   "sources": [
+    {
+     "name": "GrayscaleInsight",
+     "url": "https://www.grayscaleinsight.com/cti/event/alleged-data-breach-of-cuf/",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-30",
+     "text": "Alegada fuga de dados — CUF (30 jul (alegado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -3264,7 +5400,33 @@
    "sourceName": "Ransomware.live",
    "sourceUrl": "https://www.ransomware.live/id/Q2hpcDdAdGhlZ2VudGxlbWVu",
    "status": "por_confirmar",
-   "summary": "O grupo The Gentlemen alega ter descarregado dados da Chip7: dados pessoais e confidenciais de clientes, documentos financeiros e contabilísticos, correspondência, bases de dados, e-mails e credenciais. Sem volume indicado nem confirmação pública da empresa."
+   "summary": "O grupo The Gentlemen alega ter descarregado dados da Chip7: dados pessoais e confidenciais de clientes, documentos financeiros e contabilísticos, correspondência, bases de dados, e-mails e credenciais. Sem volume indicado nem confirmação pública da empresa.",
+   "actor": "The Gentlemen",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros",
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-09-07",
+   "sources": [
+    {
+     "name": "Ransomware.live",
+     "url": "https://www.ransomware.live/id/Q2hpcDdAdGhlZ2VudGxlbWVu",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-09-07",
+     "text": "Ransomware (reivindicado) — Chip7 (7 set (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Ransomware (reivindicado)",
@@ -3282,7 +5444,31 @@
    "sourceName": "Siberpol",
    "sourceUrl": "https://siberpol.com/unsafe-ransomware-group-lists-voltgames-io-on-its-leak-site",
    "status": "por_confirmar",
-   "summary": "O grupo Unsafe alega ter obtido 82,5 MB de ficheiros da Volt Games, sobretudo código-fonte e dados operacionais, e publicou capturas de ecrã como prova. Sem confirmação pública da empresa."
+   "summary": "O grupo Unsafe alega ter obtido 82,5 MB de ficheiros da Volt Games, sobretudo código-fonte e dados operacionais, e publicou capturas de ecrã como prova. Sem confirmação pública da empresa.",
+   "actor": "Unsafe",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-09-19",
+   "sources": [
+    {
+     "name": "Siberpol",
+     "url": "https://siberpol.com/unsafe-ransomware-group-lists-voltgames-io-on-its-leak-site",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-09-19",
+     "text": "Ransomware (reivindicado) — Volt Games (19 set (reivindicado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Email comprometido",
@@ -3300,7 +5486,31 @@
    "sourceName": "Junta de Freguesia de São Marcos da Serra",
    "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02hCdgPnsbeSxzSDKJnyWkDbRUAJAzjKQXEdym8UjYwJRmsGKUsJv37LSjCRXJbJWil&id=100064830395287",
    "status": "confirmado",
-   "summary": "A junta alertou oficialmente, a 5 nov, ter sido alvo de ataque informático e pediu para não abrirem emails em seu nome; nesse dia circularam emails fraudulentos de fatura eletrónica em nome da freguesia (Terra Ruiva, 6 nov)."
+   "summary": "A junta alertou oficialmente, a 5 nov, ter sido alvo de ataque informático e pediu para não abrirem emails em seu nome; nesse dia circularam emails fraudulentos de fatura eletrónica em nome da freguesia (Terra Ruiva, 6 nov).",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-05",
+   "sources": [
+    {
+     "name": "Junta de Freguesia de São Marcos da Serra",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02hCdgPnsbeSxzSDKJnyWkDbRUAJAzjKQXEdym8UjYwJRmsGKUsJv37LSjCRXJbJWil&id=100064830395287",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-05",
+     "text": "Email comprometido — Junta de Freguesia de São Marcos da Serra (5 nov (alerta) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Conta de rede social tomada",
@@ -3318,7 +5528,31 @@
    "sourceName": "Rádio Regional",
    "sourceUrl": "https://radioregional.pt/radio-regional-alvo-de-ataque-informatico-apos-investigacoes-jornalisticas/",
    "status": "confirmado",
-   "summary": "Piratas informáticos assumiram o controlo da conta profissional Meta da empresa proprietária, eliminaram a página de Facebook da estação e comprometeram a conta de Instagram do diretor. Uma tentativa contra o site foi travada; a estação preparava queixa contra suspeitos identificados."
+   "summary": "Piratas informáticos assumiram o controlo da conta profissional Meta da empresa proprietária, eliminaram a página de Facebook da estação e comprometeram a conta de Instagram do diretor. Uma tentativa contra o site foi travada; a estação preparava queixa contra suspeitos identificados.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-11-30",
+   "sources": [
+    {
+     "name": "Rádio Regional",
+     "url": "https://radioregional.pt/radio-regional-alvo-de-ataque-informatico-apos-investigacoes-jornalisticas/",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-30",
+     "text": "Conta de rede social tomada — Rádio Regional (30 nov (noticiado) 2026)."
+    }
+   ]
   },
   {
    "attackType": "Fuga de dados",
@@ -3336,7 +5570,36 @@
    "sourceName": "CINEL",
    "sourceUrl": "https://w3.cinel.pt/incidente-de-seguranca/",
    "status": "confirmado",
-   "summary": "Terceiros exploraram uma vulnerabilidade no portal de formação do CINEL e extraíram dados de formandos, podendo incluir nome, morada, contactos, BI/CC, NIF, NISS e IBAN. A CNPD foi notificada a 22 dez, com reporte ao CERT.PT/CNCS e comunicação à Polícia Judiciária."
+   "summary": "Terceiros exploraram uma vulnerabilidade no portal de formação do CINEL e extraíram dados de formandos, podendo incluir nome, morada, contactos, BI/CC, NIF, NISS e IBAN. A CNPD foi notificada a 22 dez, com reporte ao CERT.PT/CNCS e comunicação à Polícia Judiciária.",
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-22",
+   "sources": [
+    {
+     "name": "CINEL",
+     "url": "https://w3.cinel.pt/incidente-de-seguranca/",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "Comunicado do CINEL: terceiros exploraram uma vulnerabilidade no portal de formação e extraíram dados de formandos (podendo incluir CC, NIF, NISS e IBAN)."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "CNPD notificada; reporte ao CERT.PT/CNCS e comunicação à Polícia Judiciária."
+    }
+   ]
   }
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",

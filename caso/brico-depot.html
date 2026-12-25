@@ -56,6 +56,16 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
 .related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
 .back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
+.sources{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sources li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02);overflow-wrap:break-word}
+.sources a{font-weight:700;text-decoration:none}.sources a:hover{text-decoration:underline}
+.sources .smeta{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+.pos-ok{color:var(--ok)}.pos-no{color:var(--warn)}
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.timeline li{position:relative;padding:0 0 16px 12px;overflow-wrap:break-word}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{content:'';position:absolute;left:-21px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 @media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
@@ -83,18 +93,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     
     <p style="margin:16px 0 0"><a class="source" href="https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao" target="_blank" rel="noopener noreferrer">Notícia: TugaTech ↗</a></p>
   </section>
-  <section class="panel">
-    <h2>Detalhes</h2>
-    <dl class="facts">
-      <div><dt>Entidade</dt><dd>Brico Depôt</dd></div>
-      <div><dt>Estado</dt><dd>Confirmado</dd></div>
-      <div><dt>Data</dt><dd>21 de dezembro de 2026 (21 dez (notificado))</dd></div>
-      <div><dt>Setor</dt><dd>Comércio e retalho</dd></div>
-      <div><dt>Distrito / região</dt><dd>Nacional</dd></div>
-      <div><dt>Tipo de ataque</dt><dd>Fuga via fornecedor</dd></div>
-      <div><dt>Fonte</dt><dd>TugaTech</dd></div>
-    </dl>
-  </section>
+  <section class="panel"><h2>Detalhes</h2><dl class="facts"><div><dt>Veredicto</dt><dd>Confirmado</dd></div><div><dt>Ator</dt><dd>não reivindicado</dd></div><div><dt>Dados expostos</dt><dd>exposição confirmada — dados pessoais</dd></div><div><dt>Defacement</dt><dd>não</dd></div><div><dt>Data do ataque</dt><dd>21 de dezembro de 2026 (21 dez (notificado))</dd></div><div><dt>Atualizado em</dt><dd>21 de dezembro de 2026</dd></div><div><dt>Setor</dt><dd>Comércio e retalho</dd></div><div><dt>Distrito / região</dt><dd>Nacional</dd></div><div><dt>Tipo de ataque</dt><dd>Fuga via fornecedor</dd></div></dl></section>
+  <section class="panel"><h2>Como se desenrolou</h2><ol class="timeline"><li><span class="tdate">21 de dezembro de 2026</span>Fuga via fornecedor — Brico Depôt (21 dez (notificado) 2026).</li></ol></section>
+  <section class="panel"><h2>Fontes</h2><ul class="sources"><li><a href="https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao" target="_blank" rel="noopener noreferrer">TugaTech ↗</a><span class="smeta">imprensa especializada · <span class="pos-ok">corrobora</span></span></li></ul><p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, <b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>
   <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Portal BASE</p><p class="bnote">Entidade privada: sem dados públicos de contratação no Portal BASE.</p></section>
   <section class="panel"><h2>Outros casos em Comércio e retalho</h2><ul class="related"><li><a href="ikea-portugal-via-yotpo.html">IKEA Portugal (via Yotpo)</a><span>23 dez (clientes em PT notificados) 2026 · Confirmado · Fuga via fornecedor</span></li><li><a href="vorwerk-portugal-bimby-kobold.html">Vorwerk Portugal (Bimby/Kobold)</a><span>16 dez (revelado) 2026 · Confirmado · Fuga de dados</span></li><li><a href="the-best-3c-o-melhor-croissant-da-rua.html">The Best 3C (O Melhor Croissant da Rua)</a><span>4 dez (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li><li><a href="worten.html">Worten</a><span>11 nov (revelado) 2026 · Confirmado · Fuga de dados</span></li><li><a href="intermarche-7-lojas.html">Intermarché (7 lojas)</a><span>2 nov 2026 · Confirmado · Ataque a fornecedor</span></li><li><a href="chip7.html">Chip7</a><span>7 set (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li></ul></section>
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>

@@ -56,6 +56,16 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
 .related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
 .back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
+.sources{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sources li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02);overflow-wrap:break-word}
+.sources a{font-weight:700;text-decoration:none}.sources a:hover{text-decoration:underline}
+.sources .smeta{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+.pos-ok{color:var(--ok)}.pos-no{color:var(--warn)}
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.timeline li{position:relative;padding:0 0 16px 12px;overflow-wrap:break-word}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{content:'';position:absolute;left:-21px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 @media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
@@ -83,18 +93,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     
     <p style="margin:16px 0 0"><a class="source" href="https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico" target="_blank" rel="noopener noreferrer">Notícia: Notícias ao Minuto ↗</a></p>
   </section>
-  <section class="panel">
-    <h2>Detalhes</h2>
-    <dl class="facts">
-      <div><dt>Entidade</dt><dd>Messes do Exército (servidor)</dd></div>
-      <div><dt>Estado</dt><dd>Confirmado</dd></div>
-      <div><dt>Data</dt><dd>15 de novembro de 2026 (15 nov)</dd></div>
-      <div><dt>Setor</dt><dd>Administração pública</dd></div>
-      <div><dt>Distrito / região</dt><dd>Nacional</dd></div>
-      <div><dt>Tipo de ataque</dt><dd>Defacement</dd></div>
-      <div><dt>Fonte</dt><dd>Notícias ao Minuto</dd></div>
-    </dl>
-  </section>
+  <section class="panel"><h2>Detalhes</h2><dl class="facts"><div><dt>Veredicto</dt><dd>Confirmado</dd></div><div><dt>Ator</dt><dd>não reivindicado</dd></div><div><dt>Dados expostos</dt><dd>desconhecido</dd></div><div><dt>Defacement</dt><dd>sim</dd></div><div><dt>Data do ataque</dt><dd>15 de novembro de 2026 (15 nov)</dd></div><div><dt>Atualizado em</dt><dd>15 de novembro de 2026</dd></div><div><dt>Setor</dt><dd>Administração pública</dd></div><div><dt>Distrito / região</dt><dd>Nacional</dd></div><div><dt>Tipo de ataque</dt><dd>Defacement</dd></div></dl></section>
+  <section class="panel"><h2>Como se desenrolou</h2><ol class="timeline"><li><span class="tdate">15 de novembro de 2026</span>Defacement — Messes do Exército (servidor) (15 nov 2026).</li></ol></section>
+  <section class="panel"><h2>Fontes</h2><ul class="sources"><li><a href="https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico" target="_blank" rel="noopener noreferrer">Notícias ao Minuto ↗</a><span class="smeta">imprensa nacional · <span class="pos-ok">corrobora</span></span></li></ul><p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, <b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>
   <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Contratos cyber no Portal BASE · 2023–2026</p><div class="btotal">142 692 €</div><p class="bnote">4 contratos · Estado-Maior do Exército · NIPC 600021610 · <b>preço contratual</b> (em regra sem IVA), não despesa paga nem anualizada — contratos plurianuais contam inteiros no ano de celebração. Caso das Messes do Exército; adjudicante usado: Estado-Maior do Exército.</p><details><summary>Timeline de compras (4)</summary><ul><li><b>2026-11-12</b> · <span class="bprice">5 872 €</span><br>4026028851/DA/B0085/2026 - Aquisição de Licença de manutenção de firewall Fortiweb<br><span>Reload - Consultoria Informática Unipessoal, Lda</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=15986935" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2026-11-10</b> · <span class="bprice">6 360 €</span><br>4026027212/DA/A0249/2026-Renovação do Licenciamento do Antivírus Trellix<br><span>IDW - Consultoria em Serviços de Informação, Lda</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=15946606" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2026-08-17</b> · <span class="bprice">40 992 €</span><br>4026017438/DA/A0198/2026-Renovação do licenciamento do antivírus<br><span>Warpcom Services, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=15510151" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2024-10-04</b> · <span class="bprice">89 468 €</span><br>4024008466/DA/B0006/2024 - Aquisição de licenciamento de uma solução de simulação de ciberataques (Breach and Attack Simulations - BAS) para o período de dois anos com respetivos serviços de instalação e de suporte<br><span>1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=10969345" target="_blank" rel="noopener noreferrer">BASE ↗</a></li></ul></details></section>
   <section class="panel"><h2>Outros casos em Administração pública</h2><ul class="related"><li><a href="protecao-civil-dos-acores-srpcba.html">Proteção Civil dos Açores (SRPCBA)</a><span>20 dez 2026 · Confirmado · Defacement</span></li><li><a href="autenticacao-gov-arte.html">Autenticação.gov (ARTE)</a><span>17 dez (reportado) 2026 · Confirmado · Autenticação não autorizada</span></li><li><a href="ministerio-da-justica-plataforma-digital-da-justica.html">Ministério da Justiça (Plataforma Digital da Justiça)</a><span>7–8 dez 2026 · Confirmado · Defacement</span></li><li><a href="biblioteca-nacional-de-portugal.html">Biblioteca Nacional de Portugal</a><span>7 dez 2026 · Confirmado · Defacement</span></li><li><a href="ministerio-publico.html">Ministério Público</a><span>21 nov 2026 · Por confirmar · Defacement</span></li><li><a href="asae.html">ASAE</a><span>15 nov 2026 · Confirmado · Defacement</span></li></ul></section>
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>
