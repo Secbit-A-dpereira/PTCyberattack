@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMT — ciberataque em 2026 | PTCyberattack</title>
+<meta name="description" content="IMT (Transportes e logística, 14 de novembro de 2026): Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração.">
+<meta name="author" content="Daniel Pereira">
+<link rel="canonical" href="https://secbit-a-dpereira.github.io/PTCyberattack/caso/imt.html">
+<link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="../feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PTCyberattack">
+<meta property="og:title" content="IMT — ciberataque em 2026 (confirmado)">
+<meta property="og:description" content="IMT (Transportes e logística, 14 de novembro de 2026): Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração.">
+<meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/caso/imt.html">
+<meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PTCyberattack — ciberataques a entidades portuguesas em 2026">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IMT — ciberataque em 2026 (confirmado)">
+<meta name="twitter:description" content="IMT (Transportes e logística, 14 de novembro de 2026): Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração.">
+<meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
+<style>
+:root{--bg:#070d18;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--border:#223655;--radius:18px}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55;overflow-x:clip}
+a{color:var(--accent)}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:-.02em;font-size:22px;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks a:hover{color:var(--text)}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--accent);font-weight:800}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:12px 0 14px;overflow-wrap:break-word}
+.meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 18px}
+.tag{border:1px solid var(--border);border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.03)}
+.tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
+.panel{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin:16px 0}
+.panel h2{margin:0 0 12px;font-size:20px;letter-spacing:-.01em}
+.summary{font-size:17px;color:var(--text);margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:0}
+.facts div{min-width:0}.facts dt{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.facts dd{margin:0;font-size:16px;overflow-wrap:break-word}
+.source{font-weight:700;text-decoration:none;overflow-wrap:break-word}.source:hover{text-decoration:underline}
+.note{color:var(--muted);font-size:14px;margin:10px 0 0}
+.base .bhead{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:800;margin:0 0 6px}
+.base .btotal{font-size:30px;font-weight:900;letter-spacing:-.02em;margin:4px 0}
+.base .bnote{color:var(--muted);font-size:14px;margin:4px 0}
+.base details{margin-top:10px}.base summary{cursor:pointer;color:var(--accent);font-weight:700}
+.base ul{list-style:none;margin:12px 0 0;padding:0 0 0 14px;border-left:2px solid var(--border)}
+.base li{position:relative;padding:0 0 12px 10px;font-size:14px;color:var(--muted);overflow-wrap:break-word}
+.base li::before{content:'';position:absolute;left:-20px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--accent2)}
+.base li b{color:var(--text)}.base li .bprice{color:var(--ok);font-weight:800}
+.related{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.related li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02)}
+.related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
+.related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+.back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
+footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav>
+    <a class="logo" href="../">PT<span>Cyberattack</span></a>
+    <div class="navlinks"><a href="../#casos">Casos</a><a href="../#setores">Setores</a><a href="../#mapa">Mapa</a><a href="../#metodologia">Metodologia</a><a href="../feed.xml">RSS</a></div>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="eyebrow">Caso · Transportes e logística · 2026</p>
+  <h1>IMT</h1>
+  <div class="meta">
+    <span class="tag status-ok">● Confirmado</span>
+    <span class="tag">14–19 nov 2026</span>
+    <span class="tag">Transportes e logística</span>
+    <span class="tag">Nacional</span>
+    <span class="tag">Intrusão</span>
+  </div>
+  <section class="panel">
+    <p class="summary">Portal de serviços instável desde 14 nov; a 19 nov o IMT confirmou «vários ciberataques» e suspendeu serviços, sem indícios de exfiltração.</p>
+    
+    <p style="margin:16px 0 0"><a class="source" href="https://www.imt-ip.pt" target="_blank" rel="noopener noreferrer">Notícia: IMT ↗</a></p>
+  </section>
+  <section class="panel">
+    <h2>Detalhes</h2>
+    <dl class="facts">
+      <div><dt>Entidade</dt><dd>IMT</dd></div>
+      <div><dt>Estado</dt><dd>Confirmado</dd></div>
+      <div><dt>Data</dt><dd>14 de novembro de 2026 (14–19 nov)</dd></div>
+      <div><dt>Setor</dt><dd>Transportes e logística</dd></div>
+      <div><dt>Distrito / região</dt><dd>Nacional</dd></div>
+      <div><dt>Tipo de ataque</dt><dd>Intrusão</dd></div>
+      <div><dt>Fonte</dt><dd>IMT</dd></div>
+    </dl>
+  </section>
+  <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Contratos cyber no Portal BASE · 2023–2026</p><div class="btotal">1 516 106 €</div><p class="bnote">14 contratos · Instituto da Mobilidade e dos Transportes, IP · NIPC 508195446 · <b>preço contratual</b> (em regra sem IVA), não despesa paga nem anualizada — contratos plurianuais contam inteiros no ano de celebração.</p><details><summary>Timeline de compras (14)</summary><ul><li><b>2026-12-16</b> · <span class="bprice">189 410 €</span><br>Aquisição de licenciamento do software de segurança SIEM/SOAR e serviços de SOC<br><span>REDSHIFT CONSULTING</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=16128753" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2026-09-21</b> · <span class="bprice">74 582 €</span><br>Aquisição de uma solução de Network Detection and Response (NDR)<br><span>Reload - Consultoria Informática Unipessoal, Lda</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=15716588" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2026-07-09</b> · <span class="bprice">43 000 €</span><br>Aquisição de licenciamento WAF (web application firewall)<br><span>IP Telecom, Serviços de Telecomunicações S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=15307799" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2026-04-16</b> · <span class="bprice">308 785 €</span><br>Aquisição de renovação do licenciamento do software de segurança existente<br><span>CLARANET PORTUGAL, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=14716374" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2025-11-04</b> · <span class="bprice">90 000 €</span><br>Aquisição de F5 e Firewall Fortigate<br><span>CLARANET II SOLUTIONS, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=11929999" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2025-11-03</b> · <span class="bprice">95 000 €</span><br>Aquisição de F5 e Firewall Fortigate<br><span>Shield Domain, SA</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=11945077" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2025-08-27</b> · <span class="bprice">203 660 €</span><br>Aquisição de licenciamento do software de segurança Fortisiem e serviços de SOC<br><span>CLARANET PORTUGAL, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=11665865" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2025-08-06</b> · <span class="bprice">6 838 €</span><br>Aquisição de licenciamento de software de antivírus Sentinel<br><span>Oramix Sistemas de Informação S.A</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=11634280" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2025-06-11</b> · <span class="bprice">87 644 €</span><br>Aquisição de licenciamento em cloud de Citrix (VDI), CTera e WAF<br><span>IP Telecom, Serviços de Telecomunicações S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=11525664" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2024-12-18</b> · <span class="bprice">148 900 €</span><br>Aquisição de renovação do licenciamento do software de segurança existente<br><span>Claranet Portugal, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=11108590" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2024-10-22</b> · <span class="bprice">14 063 €</span><br>Aquisição do licenciamento e manutenção das Firewalls (Fortigate-501E)<br><span>Claranet II Solutions, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=10990343" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2024-09-02</b> · <span class="bprice">94 500 €</span><br>Aquisição de licenciamento Cloud Citrix, Ctera e WAF<br><span>IP Telecom, SA</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=10898417" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2023-12-27</b> · <span class="bprice">142 436 €</span><br>Aquisição de licenciamento do software de segurança EDR<br><span>CLARANET PORTUGAL, S.A.</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=10410288" target="_blank" rel="noopener noreferrer">BASE ↗</a></li><li><b>2023-08-17</b> · <span class="bprice">17 289 €</span><br>Aquisição do licenciamento e manutenção das Firewalls (Fortigate-501E)<br><span>Shield Domain, SA</span> · <a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=10211115" target="_blank" rel="noopener noreferrer">BASE ↗</a></li></ul></details></section>
+  <section class="panel"><h2>Outros casos em Transportes e logística</h2><ul class="related"><li><a href="topatlantico.html">TopAtlântico</a><span>24 dez (clientes avisados) 2026 · Confirmado · Ataque a fornecedor</span></li><li><a href="botelho-rodrigues.html">Botelho &amp; Rodrigues</a><span>17 nov (reivindicado) 2026 · Por confirmar · Ransomware (reivindicado)</span></li><li><a href="metro-mondego.html">Metro Mondego</a><span>6 jul 2026 · Confirmado · Ransomware</span></li><li><a href="ctt.html">CTT</a><span>27 abr 2026 · Por confirmar · Fuga de dados</span></li></ul></section>
+  <a class="back" href="../#casos">← Voltar ao registo de casos</a>
+</main>
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--text)">PTCyberattack</b> · Autor: Daniel Pereira</div>
+    <div>Registo público de ciberataques a entidades portuguesas em 2026 · <a href="../">Todos os casos</a> · <a href="../feed.xml">RSS</a> · <a href="../data.json">data.json</a></div>
+  </div>
+</footer>
+</body>
+</html>
