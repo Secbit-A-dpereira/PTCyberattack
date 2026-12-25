@@ -322,13 +322,15 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-let incidents=[], activeMonth='', activeDistrict='';
-let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
+let incidents=[], searchIndex=[], activeMonth='', activeDistrict='';
+let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null, searchTimer=null;
+const cancelSearch=()=>{if(searchTimer){clearTimeout(searchTimer);searchTimer=null}};
 
 function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(c).sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=`${v} (${c[v]})`;$(id).appendChild(o)})}
 function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
 
-const eur=v=>v.toLocaleString('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const eurFmt=new Intl.NumberFormat('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const eur=v=>eurFmt.format(v);
 function baseBlock(i){
   const b=i.baseGov; if(!b) return '';
   if(b.status!=='publico') return `<div class="base"><div class="bhead">Portal BASE</div><p class="bnote">${esc(b.note||'Sem dados públicos de contratação.')}</p></div>`;
@@ -347,12 +349,23 @@ function card(i){
   </article>`;
 }
 
-function render(focusKey){
+function setMonthOpen(k,open){
+  const tab=$('tab-'+k),panel=$('panel-'+k);
+  if(!tab||!panel) return;
+  const group=tab.closest('.month-group');
+  if(group) group.classList.toggle('open',open);
+  tab.setAttribute('aria-expanded',String(open));
+  const state=tab.querySelector('.mstate');
+  if(state&&state.firstChild&&state.firstChild.nodeType===3) state.firstChild.nodeValue=open?'Fechar ':'Abrir ';
+  panel.hidden=!open;
+}
+
+function render(){
+  cancelSearch();
   const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
-  const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
+  const rows=incidents.filter((i,idx)=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
       &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)&&(!activeDistrict||(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict)
-      &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
-    .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
+      &&(!q||searchIndex[idx].includes(q)));
   const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
   [['q',q],['sector',sec],['status',st],['type',ty]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
@@ -385,11 +398,11 @@ function render(focusKey){
       </div>
     </div>`;
   }).join('')+'</div>';
-  if(focusKey){const b=document.querySelector(`.month-tab[data-month="${focusKey}"]`);if(b)b.focus()}
 }
 
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-  incidents=d.incidents||[];
+  incidents=(d.incidents||[]).sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
+  searchIndex=incidents.map(i=>JSON.stringify(i).toLowerCase());
   const confirmed=incidents.filter(i=>i.status==='confirmado').length;
   $('total').textContent=incidents.length;
   $('cncsTotal').textContent=incidents.length+' casos';
@@ -405,7 +418,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   $('topSector').textContent=top.length?`líder: ${top[0][0]} (${top[0][1]})`:'';
   $('updated').textContent='Atualizado: '+new Date(d.updatedAt).toLocaleString('pt-PT')+'.';
 
-  const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
+  const latest=incidents[0];
   if(latest){const el=$('latest');el.hidden=false;
     el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}`;}
 
@@ -450,16 +463,19 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.region)));
 
   fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
-  ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',()=>render()));
+  $('q').addEventListener('input',()=>{cancelSearch();searchTimer=setTimeout(()=>{searchTimer=null;render()},150)});
+  ['sector','status','type'].forEach(id=>$(id).addEventListener('input',()=>render()));
   $('list').addEventListener('click',e=>{
     const b=e.target.closest('.month-tab');if(!b)return;
     if(!openMonths)openMonths=new Set(currentOpen);
-    openMonths.has(b.dataset.month)?openMonths.delete(b.dataset.month):openMonths.add(b.dataset.month);
-    render(b.dataset.month);
+    const k=b.dataset.month,open=!openMonths.has(k);
+    open?openMonths.add(k):openMonths.delete(k);
+    currentOpen=currentKeys.filter(m=>openMonths.has(m));
+    setMonthOpen(k,open);
   });
-  $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
-  $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
-  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
+  $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);currentOpen=[...currentKeys];currentKeys.forEach(k=>setMonthOpen(k,true))});
+  $('closeAll').addEventListener('click',()=>{openMonths=new Set();currentOpen=[];currentKeys.forEach(k=>setMonthOpen(k,false))});
+  $('clear').addEventListener('click',()=>{cancelSearch();$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
   render();
 }).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
