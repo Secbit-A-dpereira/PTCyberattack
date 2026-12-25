@@ -242,6 +242,9 @@ def main():
     rich = sum(1 for c in data["incidents"] if len(c["timeline"]) >= 2)
     print(f"{len(data['incidents'])} casos enriquecidos; "
           f"timeline com ≥2 passos: {rich}; mínima: {len(data['incidents']) - rich}")
+    # bloco "resumo" no topo do data.json + resumo.json + llms.txt (legível por IA)
+    import subprocess, sys
+    subprocess.run([sys.executable, str(BASE_DIR / "gerar-resumo.py")], check=True)
 
 
 if __name__ == "__main__":

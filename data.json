@@ -1,4 +1,114 @@
 {
+ "resumo": {
+  "total": 91,
+  "confirmados": 65,
+  "porConfirmar": 26,
+  "atualizadoEm": "2026-12-25T10:01:08Z",
+  "casosPorMes": {
+   "2026-02": 1,
+   "2026-03": 1,
+   "2026-04": 3,
+   "2026-05": 5,
+   "2026-06": 5,
+   "2026-07": 6,
+   "2026-08": 1,
+   "2026-09": 4,
+   "2026-10": 3,
+   "2026-11": 26,
+   "2026-12": 36
+  },
+  "casosPorSetor": {
+   "Autarquias": 19,
+   "Administração pública": 13,
+   "Comércio e retalho": 8,
+   "Tecnologia e telecom": 8,
+   "Banca e finanças": 8,
+   "Educação": 7,
+   "Água e energia": 7,
+   "Indústria e construção": 6,
+   "Transportes e logística": 5,
+   "Saúde": 4,
+   "Política e sociedade": 4,
+   "Jogos": 2
+  },
+  "casosPorTipoAtaque": {
+   "Defacement": 15,
+   "Intrusão": 14,
+   "Ransomware (reivindicado)": 11,
+   "Fuga de dados": 9,
+   "Ransomware": 8,
+   "Ataque a fornecedor": 5,
+   "Alegada fuga de dados": 5,
+   "Fuga via fornecedor": 3,
+   "Acesso indevido a dados": 2,
+   "Email comprometido": 2,
+   "Conta de rede social tomada": 2,
+   "Cadeia de fornecimento": 1,
+   "DDoS": 1,
+   "Comprometimento de dispositivo": 1,
+   "Ransomware (tentativa travada)": 1,
+   "Acesso não autorizado": 1,
+   "Intrusão e mineração de criptomoedas": 1,
+   "Tentativa de ciberataque": 1,
+   "Autenticação não autorizada": 1,
+   "Desvio de fundos (suspeita de intrusão)": 1,
+   "Intrusão e roubo de dados": 1,
+   "Ciberataque a servidor de sócios": 1,
+   "Acesso indevido a dados de clientes": 1,
+   "Incidente num fornecedor tecnológico": 1,
+   "Acesso indevido via plataforma externa": 1,
+   "Ocorrência informática": 1
+  },
+  "geografia": {
+   "nacional": 55,
+   "distritos": {
+    "Lisboa": 7,
+    "Porto": 5,
+    "Aveiro": 4,
+    "Évora": 4,
+    "Açores": 2,
+    "Beja": 2,
+    "Braga": 2,
+    "Coimbra": 2,
+    "Faro": 2,
+    "Leiria": 2,
+    "Madeira": 2,
+    "Guarda": 1,
+    "Setúbal": 1
+   },
+   "regioes": {
+    "Alentejo": 6,
+    "Algarve": 2,
+    "Açores": 2,
+    "Centro": 9,
+    "Madeira": 2,
+    "Nacional": 55,
+    "Norte": 7,
+    "Península de Setúbal": 1,
+    "Área Metropolitana de Lisboa": 7
+   },
+   "nota": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede."
+  },
+  "cncs": {
+   "incidentes": 5797,
+   "ate": "2026-12-14",
+   "nota": "Agregado oficial CNCS via Lusa; sem lista de entidades, não comparável um para um com este registo."
+  },
+  "baseGovTotais": {
+   "contratos": 205,
+   "precoContratual": 32890092.82,
+   "entidades": 38,
+   "nota": "Preço contratual (em regra sem IVA) de contratos cyber 2023–2026 de entidades públicas atacadas; não é despesa paga nem prova de eficácia."
+  },
+  "notaDeRigor": "Registo público de casos de ciberataques a entidades portuguesas em 2026 que se tornaram públicos nas notícias — não é uma estatística oficial. 'confirmado' = corroboração pela entidade, uma autoridade ou a imprensa; 'por_confirmar' = alegação/reivindicação sem confirmação pública, nunca apresentar como facto. O CNCS publica apenas agregados sem lista de entidades — os dois números não são comparáveis um para um. Valores BASE = preço contratual de contratos de cibersegurança de entidades públicas, não despesa paga.",
+  "fontesParaIA": {
+   "resumo": "https://secbit-a-dpereira.github.io/PTCyberattack/resumo.json",
+   "dadosCompletos": "https://secbit-a-dpereira.github.io/PTCyberattack/data.json",
+   "feedRss": "https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml",
+   "llmsTxt": "https://secbit-a-dpereira.github.io/PTCyberattack/llms.txt",
+   "site": "https://secbit-a-dpereira.github.io/PTCyberattack/"
+  }
+ },
  "baseGov": {
   "contracts": 205,
   "method": "Contratos cyber núcleo explícitos por palavras-chave no objeto/CPV, adjudicante = NIPC da entidade. Preço contratual (em regra s/IVA), data de celebração; plurianuais contam inteiros no ano de celebração. Não é despesa paga nem anualizada; cyber dentro de contratos IT genéricos e lotes sem objeto explícito escapa — subestima.",

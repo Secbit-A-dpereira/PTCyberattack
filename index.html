@@ -227,7 +227,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <div class="ai-summary">
       <button type="button" class="ai-btn" id="aiToggle" aria-expanded="false" aria-controls="aiBox">✨ Resumir com IA</button>
       <div class="ai-box" id="aiBox" hidden>
-        <p>Site extenso? Copia este prompt e cola-o no teu chat de IA para obteres um resumo dos dados.</p>
+        <p>Copia este prompt e cola-o no teu chat de IA para obteres um resumo dos dados.</p>
         <label for="aiPrompt" style="position:absolute;left:-9999px">Prompt para resumir o PTCyberattack com IA</label>
         <textarea id="aiPrompt" readonly></textarea>
         <div class="ai-actions">
@@ -462,9 +462,11 @@ function aiPromptText(){
   const counts=aiCounts?` À data de hoje o registo tem ${aiCounts.total} casos (${aiCounts.confirmed} confirmados e ${aiCounts.total-aiCounts.confirmed} por confirmar), mas confirma sempre estes números nos dados que leres.`:'';
   return `Resume a informação do PTCyberattack, um registo público de ciberataques a entidades portuguesas em 2026, da autoria de Daniel Pereira.
 
-Fontes a consultar:
+Fontes a consultar, por esta ordem:
+- Resumo em JSON (ficheiro pequeno, agregados e casos recentes — começa por aqui): ${base}resumo.json
+- Guia para IA (llms.txt): ${base}llms.txt
+- Dados completos em JSON (bloco "resumo" no topo, depois todos os casos): ${base}data.json
 - Site: ${base}
-- Dados abertos (JSON, fonte principal): ${base}data.json
 - Feed RSS: ${base}feed.xml
 
 Se não conseguires aceder a estes links, diz-mo claramente em vez de inventares números ou casos.${counts}
