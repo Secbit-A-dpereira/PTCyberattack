@@ -60,7 +60,7 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .cncs .nums{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0 6px}.cncs .nums div b{font-size:34px;display:block;line-height:1;color:var(--accent)}.cncs .nums div span{color:var(--muted);font-size:13.5px}
 .alert{border:1px solid rgba(251,191,36,.55);background:linear-gradient(135deg,rgba(251,191,36,.16),rgba(251,113,133,.10));border-radius:var(--radius);padding:22px;margin:6px 0 14px}
 .alert .eyebrow{color:var(--warn)}.alert h2{margin:4px 0 6px;font-size:26px;letter-spacing:-.02em}.alert p{color:var(--muted);margin:6px 0}.alert b{color:var(--text)}.alert .badge{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
-.latest h2{margin:4px 0 6px;font-size:26px}.latest p{color:var(--muted);margin:6px 0}
+.latest h2{margin:4px 0 6px;font-size:26px}.latest h2 a{color:var(--text);text-decoration:underline;text-decoration-color:rgba(56,189,248,.45);text-underline-offset:4px}.latest h2 a:hover{color:var(--accent);text-decoration-color:var(--accent)}.latest h2 a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}.latest p{color:var(--muted);margin:6px 0}
 section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;margin:0 0 6px}.secsub{color:var(--muted);margin:0 0 20px;max-width:720px}
 .grid2{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
 .panel{background:rgba(16,28,48,.82);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
@@ -107,9 +107,8 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-bottom:10px}
 .tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.03)}
 .tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
-.card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card h4 a{color:var(--text);text-decoration:none}.card h4 a:hover{color:var(--accent);text-decoration:underline}.card p{color:var(--muted);margin:0 0 14px}
+.card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card h4 a{color:var(--text);text-decoration:underline;text-decoration-color:rgba(56,189,248,.45);text-underline-offset:4px}.card h4 a:hover{color:var(--accent);text-decoration-color:var(--accent)}.card h4 a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}.card p{color:var(--muted);margin:0 0 14px}
 .cardlinks{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
-.case-link{font-weight:800;text-decoration:none}.case-link:hover{text-decoration:underline}
 .source{font-weight:700;text-decoration:none}.source:hover{text-decoration:underline}
 .empty{border:1px dashed var(--border);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted)}
 .method{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
@@ -408,8 +407,7 @@ function card(i){
   return `<article class="card${ok?'':' unconfirmed'}">
     <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.district||'Nacional')}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
     <h4><a href="${caseUrl(i)}">${esc(i.entity)}</a></h4><p>${esc(i.summary)}</p>
-    <div class="cardlinks"><a class="case-link" href="${caseUrl(i)}">Ver caso →</a>
-    ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}</div>
+    <div class="cardlinks">${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}</div>
     ${baseBlock(i)}
   </article>`;
 }
@@ -531,7 +529,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
 
   const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
   if(latest){const el=$('latest');el.hidden=false;
-    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
+    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2><a href="${caseUrl(latest)}">${esc(latest.entity)}</a></h2><p>${esc(latest.summary)}</p>${latest.sourceUrl?`<div class="cardlinks"><a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a></div>`:''}`;}
 
   const maxS=Math.max(...Object.values(sectors));
   $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');
