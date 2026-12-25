@@ -113,6 +113,31 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .source{font-weight:700;text-decoration:none}.source:hover{text-decoration:underline}
 .empty{border:1px dashed var(--border);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted)}
 .method{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.signals-subhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:24px 0 14px}
+.signals-subhead h3{margin:0;font-size:20px;letter-spacing:-.01em}
+.signals-btn{padding:8px 16px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;font:inherit;font-size:13.5px;font-weight:700;white-space:nowrap}
+.signals-btn:hover{border-color:var(--accent)}
+.signals-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.signals-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.signal-card{display:flex;flex-direction:column;justify-content:space-between;gap:14px;transition:border-color .15s}
+.signal-card:hover{border-color:rgba(56,189,248,.45)}
+.signal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.signal-head h4{margin:0;font-size:18px;letter-spacing:-.01em}
+.signal-head h4 a{color:var(--text);text-decoration:none}
+.signal-head h4 a:hover{color:var(--accent);text-decoration:underline}
+.signal-meta{color:var(--muted);font-size:13px;margin-top:3px}
+.signal-card .tag{flex-shrink:0;font-size:12px;font-weight:700;white-space:nowrap}
+.signal-summary{color:var(--muted);margin:10px 0 0;font-size:14.5px}
+.signals-divider{border:0;border-top:1px solid var(--border);margin:28px 0 22px}
+.external-head{margin-bottom:14px}
+.external-head h3{margin:0 0 4px;font-size:20px;letter-spacing:-.01em}
+.external-head p{margin:0;color:var(--muted);font-size:14.5px}
+.external-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.external-card{display:flex;flex-direction:column;gap:10px}
+.external-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.external-card-head h4{margin:0;font-size:16px;letter-spacing:-.01em}
+.external-card .tag{flex-shrink:0;font-size:12px;color:var(--muted);white-space:nowrap}
+.external-card p{color:var(--muted);margin:0;font-size:13.5px}
 .base{margin-top:14px;border-top:1px solid var(--border);padding-top:12px}
 .base .bhead{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:800}
 .base .btotal{font-size:22px;font-weight:900;letter-spacing:-.02em;margin:4px 0}
@@ -159,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .rssbox{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}
 .rssbox a{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;text-decoration:none;border-radius:999px;padding:9px 16px}
 @media(max-width:900px){.mapwrap{grid-template-columns:1fr}}
-@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.method{grid-template-columns:1fr}.controls-grid{grid-template-columns:1fr 1fr}.controls{position:static}}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.method,.signals-grid,.external-grid{grid-template-columns:1fr}.controls-grid{grid-template-columns:1fr 1fr}.controls{position:static}}
 @media(max-width:640px){
   body{overflow-x:clip}
   .wrap{padding:0 14px}
@@ -339,18 +364,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div class="panel"><h3>TugaLeaks</h3><p>Projeto português criado em dezembro de 2010, inspirado no WikiLeaks, registado como órgão de comunicação social desde 2013 e ainda ativo em 2026. Historicamente divulgou falhas de segurança em sites do Estado e de empresas e documentos públicos não divulgados. O historial é misto — o fundador foi detido em 2015 no âmbito de uma investigação a ataques informáticos e há registo de histórias falsas entretanto corrigidas — por isso tratamos o TugaLeaks como <b>sinal precoce a corroborar</b>, nunca como fonte única. Na verificação de 24 dez 2026 não encontrámos casos de cibersegurança de 2026 publicados pelo TugaLeaks que pudessem entrar neste registo; a rotina diária passa a acompanhá-lo. <a href="https://www.linkedin.com/company/tugaleaks" target="_blank" rel="noopener">TugaLeaks no LinkedIn ↗</a></p></div>
       <div class="panel"><h3>Como lemos um sinal</h3><p><b>Reivindicação</b> (grupo anuncia vítima): entra como “por confirmar”. <b>Arquivo de defacement</b> (ex.: Zone-H): prova a alteração da página, não fuga de dados. <b>Venda de dados</b>: pode ser reciclagem de fugas antigas ou fraude — o alegado anúncio de 11 milhões de registos de portugueses (dez 2026) continua sem confirmação, com o CNCS a dizer não ter indícios de exfiltração dessa escala. <b>Confirmação</b>: só com entidade, autoridade ou imprensa.</p></div>
     </div>
-    <p class="secsub" style="margin-top:18px">Sinais recentes já refletidos nos casos acima, todos assinalados “por confirmar” até haver corroboração:</p>
-    <div class="method">
-      <div class="panel"><h3>Grupo Azevedos · 22 dez</h3><p>Reivindicação de ransomware The Gentlemen via SOCRadar. Por confirmar.</p></div>
-      <div class="panel"><h3>OCR · Grupo JRC · Botelho &amp; Rodrigues</h3><p>Reivindicações Rhysida/Qilin/Booba Project via ransomware.live e SOCRadar (nov–dez). Por confirmar.</p></div>
-      <div class="panel"><h3>Évora · Montemor-o-Novo · Reguengos de Monsaraz · Vila Viçosa · Biblioteca Nacional</h3><p>Defacements Gothic Panda arquivados no Zone-H (Évora/Montemor-o-Novo, 29 nov) e listados pela OFFCEPT (Reguengos de Monsaraz/Vila Viçosa, 29 nov). Alteração de página sinalizada; sem fuga de dados provada nem confirmação das câmaras — por confirmar.</p></div>
-      <div class="panel"><h3>CTT</h3><p>Registo no Have I Been Pwned. Por confirmar publicamente pela entidade.</p></div>
-      <div class="panel"><h3>Novo Banco · moey! · NOWO · Placard</h3><p>Alegadas vendas de dados reportadas pelo TugaTech. Por confirmar.</p></div>
-      <div class="panel"><h3>Fidelidade · 23 dez</h3><p>Reivindicação N0n inicialmente anónima como «Company #396» (16 dez) e nomeada a 23 dez como Fidelidade, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo, abriu investigação e diz não ter encontrado indícios de acesso não autorizado — caso continua por confirmar.</p></div>
-      <div class="panel"><h3>GNR · DGRM · IGAMAOT · 11 dez</h3><p>Publicação em fórum da dark web com ficheiros alegadamente destas entidades públicas (e da Universidade da Madeira, caso confirmado à parte), sem confirmação das entidades nem validação independente — por confirmar. <a href="https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web" target="_blank" rel="noopener">TugaTech ↗</a></p></div>
-      <div class="panel"><h3>Heymondo · 23 dez</h3><p>Corretora espanhola de seguros de viagem com clientes em Portugal confirmou acesso não autorizado detetado a 19 dez, com descarga de relatórios com nome, email e n.º de documento/passaporte (TugaTech, 23 dez). Entidade estrangeira sem operação portuguesa autónoma — sinal acompanhado, não contado como caso de entidade portuguesa.</p></div>
-      <div class="panel"><h3>Cegid · 20 dez</h3><p>A fabricante francesa de software de gestão desligou por precaução as plataformas bancárias Cegid Relations Bancaires (CRB) e Cegid Serveur Bancaire (CSB) após um ataque detetado a 20 dez, com tentativas de teste em contas de empresas clientes da Qonto (TugaTech, com base no The Record). A Cegid tem presença forte em Portugal (Primavera, PHC), mas sem indicação pública de impacto nos sistemas usados no mercado português — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa. <a href="https://tugatech.com.pt/t96306-ciberataque-a-cegid-desliga-plataformas-bancarias-apos-testes-em-contas-de-empresas" target="_blank" rel="noopener">TugaTech ↗</a></p></div>
-      <div class="panel"><h3>11 milhões de registos</h3><p>Anúncio em fórum de cibercrime (7 dez), conta nova a imitar o CNCS. CNCS/PJ a avaliar, sem indícios de exfiltração dessa escala — não entrou como caso.</p></div>
+    <div class="signals-subhead">
+      <h3 id="sinaisUnconfirmedTitle">Sinais por confirmar</h3>
+      <button type="button" class="signals-btn" id="sinaisViewAll" hidden>Ver todos nos casos</button>
+    </div>
+    <div id="sinaisLive" aria-live="polite"><div class="empty">A carregar sinais…</div></div>
+    <div id="sinaisExternalWrap" hidden>
+      <hr class="signals-divider">
+      <div class="external-head">
+        <h3>Sinais externos acompanhados (fora da contagem)</h3>
+        <p id="sinaisExternalSub">Entidades estrangeiras ou alegações sem impacto confirmado em entidades portuguesas — não entram na contagem de casos.</p>
+      </div>
+      <div id="sinaisExternal" class="external-grid"></div>
     </div>
   </section>
 
@@ -510,9 +535,79 @@ function aiRefresh(){const t=document.getElementById('aiPrompt');if(t)t.value=ai
   });
 })();
 
+const SIGNALS_LIMIT=4;
+function shortText(s,max=220){
+  const t=String(s??'').replace(/\s+/g,' ').trim();
+  if(t.length<=max) return t;
+  const cut=t.slice(0,max-1);
+  const sp=cut.lastIndexOf(' ');
+  return (sp>max*0.6?cut.slice(0,sp):cut).replace(/[.,;:–—-]+$/,'')+'…';
+}
+function renderSignals(allIncidents,externalSignals){
+  const live=$('sinaisLive'),title=$('sinaisUnconfirmedTitle'),btn=$('sinaisViewAll');
+  const extWrap=$('sinaisExternalWrap'),extEl=$('sinaisExternal'),extSub=$('sinaisExternalSub');
+  const unconfirmed=allIncidents
+    .filter(i=>i.status==='por_confirmar')
+    .sort((a,b)=>(b.occurredOn||'').localeCompare(a.occurredOn||'')||b.id-a.id);
+  if(title) title.textContent=`Sinais por confirmar (${unconfirmed.length} ${unconfirmed.length===1?'ativo':'ativos'})`;
+  if(btn) btn.hidden=unconfirmed.length<=SIGNALS_LIMIT;
+  if(live){
+    if(!unconfirmed.length){
+      live.innerHTML='<div class="empty">Não existem atualmente sinais por confirmar no registo.</div>';
+    }else{
+      live.innerHTML='<div class="signals-grid">'+unconfirmed.slice(0,SIGNALS_LIMIT).map(i=>{
+        const url=esc(caseUrl(i));
+        const meta=[i.dateLabel?`${i.dateLabel} 2026`:'',i.attackType||''].filter(Boolean).join(' · ');
+        const src=i.sourceUrl
+          ? `<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fonte: ${esc(i.sourceName||'Ver fonte')} ↗</a>`
+          : (i.sourceName?`<span class="source">${esc(i.sourceName)}</span>`:'');
+        return `<article class="panel signal-card">
+          <div>
+            <div class="signal-head">
+              <div>
+                <h4><a href="${url}">${esc(i.entity)}</a></h4>
+                ${meta?`<div class="signal-meta">${esc(meta)}</div>`:''}
+              </div>
+              <span class="tag status-warn">Por confirmar</span>
+            </div>
+            <p class="signal-summary">${esc(shortText(i.summary,220))}</p>
+          </div>
+          <div class="cardlinks"><a class="case-link" href="${url}">Ver caso →</a>${src}</div>
+        </article>`;
+      }).join('')+'</div>';
+    }
+  }
+  const ext=Array.isArray(externalSignals)?externalSignals:[];
+  if(extWrap&&extEl){
+    if(!ext.length){
+      extWrap.hidden=true;
+      extEl.innerHTML='';
+    }else{
+      extWrap.hidden=false;
+      if(extSub) extSub.textContent=`Entidades estrangeiras ou alegações sem impacto confirmado em entidades portuguesas — não entram nos ${allIncidents.length} ${allIncidents.length===1?'caso':'casos'}.`;
+      extEl.innerHTML=ext.map(item=>{
+        const heading=item.dateLabel?`${item.title} · ${item.dateLabel}`:item.title;
+        const scope=item.scopeLabel||'Fora da contagem';
+        const src=item.sourceUrl
+          ? `<div class="cardlinks"><a class="source" href="${esc(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(item.sourceName||'Fonte')} ↗</a></div>`
+          : (item.sourceName?`<div class="cardlinks"><span class="source">${esc(item.sourceName)}</span></div>`:'');
+        return `<article class="panel external-card">
+          <div class="external-card-head">
+            <h4>${esc(heading)}</h4>
+            <span class="tag">${esc(scope)}</span>
+          </div>
+          <p>${esc(item.summary)}</p>
+          ${src}
+        </article>`;
+      }).join('');
+    }
+  }
+}
+
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   incidents=d.incidents||[];
   buildCaseSlugs();
+  renderSignals(incidents,d.externalSignals);
   const confirmed=incidents.filter(i=>i.status==='confirmado').length;
   $('total').textContent=incidents.length;
   $('cncsTotal').textContent=incidents.length+' casos';
@@ -616,8 +711,9 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
   $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
+  $('sinaisViewAll').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('type').value='';activeMonth='';activeDistrict='';$('status').value='por_confirmar';render();document.getElementById('casos').scrollIntoView({behavior:'smooth'})});
   render();
-}).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
+}).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('sinaisLive').innerHTML='<div class="empty">Não foi possível carregar os sinais a partir de <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('sinaisViewAll').hidden=true;$('sinaisExternalWrap').hidden=true;$('updated').textContent='Dados indisponíveis.'});
 </script>
 </body>
 </html>
