@@ -10,16 +10,16 @@
 <link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="PTCyberattack — 78 ciberataques em Portugal em 2026">
-<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 78 casos, por setor, com notícias associadas. Por Daniel Pereira.">
+<meta property="og:title" content="PTCyberattack — 81 ciberataques em Portugal em 2026">
+<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 81 casos, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — 78 casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — 81 casos registados em Portugal em 2026">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PTCyberattack — 78 ciberataques em Portugal em 2026">
+<meta name="twitter:title" content="PTCyberattack — 81 ciberataques em Portugal em 2026">
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
@@ -96,7 +96,9 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-bottom:10px}
 .tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.03)}
 .tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
-.card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card p{color:var(--muted);margin:0 0 14px}
+.card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card h4 a{color:var(--text);text-decoration:none}.card h4 a:hover{color:var(--accent);text-decoration:underline}.card p{color:var(--muted);margin:0 0 14px}
+.cardlinks{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.case-link{font-weight:800;text-decoration:none}.case-link:hover{text-decoration:underline}
 .source{font-weight:700;text-decoration:none}.source:hover{text-decoration:underline}
 .empty{border:1px dashed var(--border);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted)}
 .method{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
@@ -291,7 +293,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div class="panel"><h3>Évora · Montemor-o-Novo · Reguengos de Monsaraz · Vila Viçosa · Biblioteca Nacional</h3><p>Defacements Gothic Panda arquivados no Zone-H (Évora/Montemor-o-Novo, 29 nov) e listados pela OFFCEPT (Reguengos de Monsaraz/Vila Viçosa, 29 nov). Alteração de página sinalizada; sem fuga de dados provada nem confirmação das câmaras — por confirmar.</p></div>
       <div class="panel"><h3>CTT</h3><p>Registo no Have I Been Pwned. Por confirmar publicamente pela entidade.</p></div>
       <div class="panel"><h3>Novo Banco · moey! · NOWO · Placard</h3><p>Alegadas vendas de dados reportadas pelo TugaTech. Por confirmar.</p></div>
-      <div class="panel"><h3>Fidelidade · 23 dez</h3><p>Reivindicação N0n inicialmente anónima como «Company #396» (16 dez) e nomeada a 23 dez como Fidelidade. Entrou como caso por confirmar; sem confirmação pública da entidade.</p></div>
+      <div class="panel"><h3>Fidelidade · 23 dez</h3><p>Reivindicação N0n inicialmente anónima como «Company #396» (16 dez) e nomeada a 23 dez como Fidelidade, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo, abriu investigação e diz não ter encontrado indícios de acesso não autorizado — caso continua por confirmar.</p></div>
       <div class="panel"><h3>Heymondo · 23 dez</h3><p>Corretora espanhola de seguros de viagem com clientes em Portugal confirmou acesso não autorizado detetado a 19 dez, com descarga de relatórios com nome, email e n.º de documento/passaporte (TugaTech, 23 dez). Entidade estrangeira sem operação portuguesa autónoma — sinal acompanhado, não contado como caso de entidade portuguesa.</p></div>
       <div class="panel"><h3>11 milhões de registos</h3><p>Anúncio em fórum de cibercrime (7 dez), conta nova a imitar o CNCS. CNCS/PJ a avaliar, sem indícios de exfiltração dessa escala — não entrou como caso.</p></div>
     </div>
@@ -339,12 +341,20 @@ function baseBlock(i){
   const items=b.contracts.map(c=>`<li><b>${esc(c.date)}</b> · <span class="bprice">${eur(c.price)}</span><br>${esc(c.object)}<br><span>${esc(c.supplier)}</span> · <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">BASE ↗</a></li>`).join('');
   return head+`<div class="btotal">${eur(b.total)}</div><p class="bnote">${b.count} ${b.count===1?'contrato':'contratos'} · ${esc(b.baseEntity)} · NIPC ${esc(b.nipc)} · preço contratual, não despesa paga.${b.note?' '+esc(b.note):''}</p><details><summary>Timeline de compras (${b.count})</summary><ul>${items}</ul></details></div>`;
 }
+// Slug da página do caso — mesma regra de gerar-paginas-caso.py (slugify);
+// em colisão o gerador acrescenta -<id>, aqui idem via mapa global de slugs.
+const slugify=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')||'caso';
+let caseSlugs={};
+function buildCaseSlugs(){caseSlugs={};const used=new Set();
+  [...incidents].sort((a,b)=>a.id-b.id).forEach(i=>{let s=slugify(i.entity);if(used.has(s))s=`${s}-${i.id}`;used.add(s);caseSlugs[i.id]=s})}
+const caseUrl=i=>`caso/${caseSlugs[i.id]||slugify(i.entity)}.html`;
 function card(i){
   const ok=i.status==='confirmado';
   return `<article class="card${ok?'':' unconfirmed'}">
     <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.district||'Nacional')}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
-    <h4>${esc(i.entity)}</h4><p>${esc(i.summary)}</p>
-    ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}
+    <h4><a href="${caseUrl(i)}">${esc(i.entity)}</a></h4><p>${esc(i.summary)}</p>
+    <div class="cardlinks"><a class="case-link" href="${caseUrl(i)}">Ver caso →</a>
+    ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}</div>
     ${baseBlock(i)}
   </article>`;
 }
@@ -403,6 +413,7 @@ function render(){
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   incidents=(d.incidents||[]).sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
   searchIndex=incidents.map(i=>JSON.stringify(i).toLowerCase());
+  buildCaseSlugs();
   const confirmed=incidents.filter(i=>i.status==='confirmado').length;
   $('total').textContent=incidents.length;
   $('cncsTotal').textContent=incidents.length+' casos';
@@ -420,7 +431,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
 
   const latest=incidents[0];
   if(latest){const el=$('latest');el.hidden=false;
-    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}`;}
+    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
 
   const maxS=Math.max(...Object.values(sectors));
   $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');
