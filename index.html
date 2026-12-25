@@ -38,6 +38,17 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .author{margin-top:20px;display:flex;align-items:center;gap:12px;color:var(--muted);flex-wrap:wrap}
 .avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#06121f;background:linear-gradient(135deg,var(--accent),var(--accent2))}
 .author b{color:var(--text)}
+.ai-summary{margin-top:16px;max-width:760px}
+.ai-btn{cursor:pointer;font:inherit;font-weight:800;font-size:15px;color:#06121f;background:linear-gradient(135deg,var(--accent),var(--accent2));border:0;border-radius:999px;padding:11px 20px}
+.ai-btn:hover{filter:brightness(1.08)}
+.ai-btn:focus-visible,.ai-copy:focus-visible,.ai-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ai-box{margin-top:14px;border:1px solid var(--border);background:rgba(16,28,48,.9);border-radius:var(--radius);padding:18px}
+.ai-box p{color:var(--muted);margin:0 0 12px}
+.ai-box textarea{width:100%;min-height:220px;resize:vertical;padding:14px;border-radius:12px;border:1px solid var(--border);background:var(--bg2);color:var(--text);font:inherit;font-size:14px;line-height:1.55}
+.ai-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.ai-copy{cursor:pointer;font:inherit;font-weight:800;color:#06121f;background:var(--ok);border:0;border-radius:999px;padding:10px 18px}
+.ai-close{cursor:pointer;font:inherit;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:999px;padding:10px 16px}
+.ai-msg{color:var(--ok);font-weight:700;font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
 .stat{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
 .stat b{font-size:clamp(38px,5vw,56px);line-height:1;display:block;letter-spacing:-.03em}
@@ -213,6 +224,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <h1>Quantos ciberataques sofreram entidades portuguesas em <span class="grad">2026?</span></h1>
     <p class="lede">Quantidade, setor e notícias associadas — e, nas entidades públicas, quanto contrataram em cibersegurança no Portal BASE. Cada caso com fonte ligada e distinção clara entre o que está confirmado e o que é apenas alegação ou reivindicação sem confirmação pública.</p>
     <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span id="updated">A carregar dados…</span></div></div>
+    <div class="ai-summary">
+      <button type="button" class="ai-btn" id="aiToggle" aria-expanded="false" aria-controls="aiBox">✨ Resumir com IA</button>
+      <div class="ai-box" id="aiBox" hidden>
+        <p>Site extenso? Copia este prompt e cola-o no teu chat de IA para obteres um resumo dos dados.</p>
+        <label for="aiPrompt" style="position:absolute;left:-9999px">Prompt para resumir o PTCyberattack com IA</label>
+        <textarea id="aiPrompt" readonly></textarea>
+        <div class="ai-actions">
+          <button type="button" class="ai-copy" id="aiCopy">Copiar prompt</button>
+          <button type="button" class="ai-close" id="aiClose">Fechar</button>
+          <span class="ai-msg" id="aiMsg" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -431,6 +455,58 @@ function render(focusKey){
   if(focusKey){const b=document.querySelector(`.month-tab[data-month="${focusKey}"]`);if(b)b.focus()}
 }
 
+// --- Resumir com IA: prompt dinâmico com a contagem atual ---
+let aiCounts=null;
+function aiPromptText(){
+  const base='https://secbit-a-dpereira.github.io/PTCyberattack/';
+  const counts=aiCounts?` À data de hoje o registo tem ${aiCounts.total} casos (${aiCounts.confirmed} confirmados e ${aiCounts.total-aiCounts.confirmed} por confirmar), mas confirma sempre estes números nos dados que leres.`:'';
+  return `Resume a informação do PTCyberattack, um registo público de ciberataques a entidades portuguesas em 2026, da autoria de Daniel Pereira.
+
+Fontes a consultar:
+- Site: ${base}
+- Dados abertos (JSON, fonte principal): ${base}data.json
+- Feed RSS: ${base}feed.xml
+
+Se não conseguires aceder a estes links, diz-mo claramente em vez de inventares números ou casos.${counts}
+
+No resumo, inclui:
+1. Total de casos e a divisão entre confirmados e por confirmar.
+2. Evolução por mês, com destaque para dezembro.
+3. Setores mais atingidos e, se relevante, distritos/regiões (entidades de âmbito nacional não devem ser forçadas a um distrito).
+4. Casos recentes e mais relevantes, com a fonte/notícia associada a cada um.
+5. Tipos de ataque predominantes (ransomware, fuga de dados, defacement, ataque a fornecedor…) e atores quando reivindicados.
+
+Regras de rigor:
+- Distingue sempre, de forma rigorosa, casos confirmados de alegações/reivindicações por confirmar; nunca apresentes uma alegação como facto.
+- É um registo de casos que se tornaram públicos nas notícias, não uma estatística oficial.
+- Contexto oficial: o CNCS registou 5.797 incidentes até 14 de dezembro de 2026, mas publica apenas agregados, sem lista de entidades — os dois números não são comparáveis um para um.
+- Os valores do Portal BASE são preço contratual de contratos de cibersegurança celebrados por entidades públicas, não despesa paga nem prova de eficácia.
+- Cita os links das fontes dos casos que mencionares e indica a data a que os dados se referem.`;
+}
+function aiRefresh(){const t=document.getElementById('aiPrompt');if(t)t.value=aiPromptText()}
+(function(){
+  const toggle=document.getElementById('aiToggle'),box=document.getElementById('aiBox'),
+        copy=document.getElementById('aiCopy'),close=document.getElementById('aiClose'),
+        msg=document.getElementById('aiMsg'),ta=document.getElementById('aiPrompt');
+  if(!toggle||!box)return;
+  aiRefresh();
+  function setOpen(open){box.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open){aiRefresh();ta.focus();ta.setSelectionRange(0,0)}else{msg.textContent='';toggle.focus()}}
+  toggle.addEventListener('click',()=>setOpen(box.hidden));
+  close.addEventListener('click',()=>setOpen(false));
+  box.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+  copy.addEventListener('click',async()=>{
+    aiRefresh();
+    try{
+      if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(ta.value)}
+      else{ta.focus();ta.select();if(!document.execCommand('copy'))throw new Error('copy failed')}
+      msg.textContent='Prompt copiado — é só colar no teu chat de IA (ChatGPT, Claude, Gemini…) e enviar.';
+    }catch(e){
+      ta.focus();ta.select();
+      msg.textContent='Não foi possível copiar automaticamente — o texto está selecionado, copia-o manualmente (Ctrl/Cmd + C) e cola no teu chat de IA.';
+    }
+  });
+})();
+
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   incidents=d.incidents||[];
   buildCaseSlugs();
@@ -448,6 +524,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   const top=Object.entries(sectors).sort((a,b)=>b[1]-a[1]);
   $('topSector').textContent=top.length?`líder: ${top[0][0]} (${top[0][1]})`:'';
   $('updated').textContent='Atualizado: '+new Date(d.updatedAt).toLocaleString('pt-PT')+'.';
+  aiCounts={total:incidents.length,confirmed};aiRefresh();
 
   const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
   if(latest){const el=$('latest');el.hidden=false;
