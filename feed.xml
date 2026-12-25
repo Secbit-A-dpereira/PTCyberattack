@@ -5,9 +5,18 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:25:44 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 09:15:21 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
+<item>
+<title>TopAtlântico — 24 dez (clientes avisados) 2026 (confirmado)</title>
+<link>https://www.ciberseguranca.pt/topatlantico-avisa-clientes-dados-reservas-fornecedor/</link>
+<guid isPermaLink="false">ptcyberattack-2026-79</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<category>Transportes e logística</category>
+<category>Nacional</category>
+<description>Confirmado · Transportes e logística · Nacional (Nacional) · Ataque a fornecedor. A agência avisou clientes por email, a 24 dez, de um incidente de segurança num fornecedor de transferes e atividades turísticas, com possível acesso não autorizado a dados pessoais e informações de reservas. Fornecedor não identificado; número de clientes afetados desconhecido.</description>
+</item>
 <item>
 <title>Banco Credibom — revelado a 24 dez 2026 (confirmado)</title>
 <link>https://www.credibom.pt/institucional/informacoes-gerais</link>
@@ -16,6 +25,15 @@
 <category>Banca e finanças</category>
 <category>Nacional</category>
 <description>Confirmado · Banca e finanças · Nacional (Nacional) · Acesso indevido via plataforma externa. Incidente numa plataforma externa com acesso não autorizado a informação de utilizadores do simulador de crédito: nome, contactos, NIF e rendimento mensal poderão ter sido acedidos (Pplware, 24 dez). O banco diz ter resolvido o incidente e notificado as autoridades competentes.</description>
+</item>
+<item>
+<title>SMAS de Leiria — 23 dez (confirmado) 2026 (confirmado)</title>
+<link>https://www.portugal-news.today/pt/article/471477</link>
+<guid isPermaLink="false">ptcyberattack-2026-80</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Leiria</category>
+<description>Confirmado · Água e energia · Leiria (Centro) · Ataque a fornecedor. Incidente de segurança no fornecedor da plataforma de gestão comercial: atividade maliciosa e acessos não autorizados a sistemas internos do fornecedor. Dados de clientes (nome, identificação, morada, contactos/faturação) poderão ter sido acedidos; sem confirmação de exfiltração. Incidente comunicado à CNPD.</description>
 </item>
 <item>
 <title>Endesa Portugal — 23 dez (confirmado) 2026 (confirmado)</title>
@@ -42,7 +60,7 @@
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <category>Banca e finanças</category>
 <category>Nacional</category>
-<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade (fidelidade.pt) no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos. Não há confirmação pública da entidade.</description>
+<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar.</description>
 </item>
 <item>
 <title>Grupo Azevedos — 22 dez (reivindicado) 2026 (por confirmar)</title>
@@ -108,6 +126,15 @@
 <description>Confirmado · Administração pública · Nacional (Nacional) · Autenticação não autorizada. Um utilizador reportou uma autenticação que não fez; a ARTE, com o CNCS, corrigiu a falha de segurança na madrugada de 19 de dezembro e encerrou por precaução todas as sessões ativas. A agência diz não ter encontrado indícios de acesso indevido a dados pessoais dos cidadãos.</description>
 </item>
 <item>
+<title>Agrupamento de Escolas das Olaias — 16 dez (noticiado) 2026 (por confirmar)</title>
+<link>https://www.nowcanal.pt/portugal/detalhe/ciberataque-a-agrupamento-de-escolas-das-olaias-expoe-dados-de-menores-e-familias</link>
+<guid isPermaLink="false">ptcyberattack-2026-81</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Educação</category>
+<category>Lisboa</category>
+<description>Por confirmar · Educação · Lisboa (Área Metropolitana de Lisboa) · Fuga de dados. O Correio da Manhã noticiou a 16 dez um ciberataque com exposição de dados pessoais de alunos (incluindo informação reservada) e encarregados de educação. A direção do agrupamento disse estar a averiguar; sem confirmação pública do ataque.</description>
+</item>
+<item>
 <title>Caixa Económica da Misericórdia de Angra do Heroísmo — 16 dez (revelado) 2026 (confirmado)</title>
 <link>https://www.matt.security/incidents/caixa-economica-de-angra-2026</link>
 <guid isPermaLink="false">ptcyberattack-2026-58</guid>
@@ -154,7 +181,7 @@
 </item>
 <item>
 <title>Dominios.pt — 14 dez (identificado) 2026 (confirmado)</title>
-<link>https://secbit-a-dpereira.github.io/PTCyberattack/#casos</link>
+<link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <guid isPermaLink="false">ptcyberattack-2026-47</guid>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <category>Tecnologia e telecom</category>

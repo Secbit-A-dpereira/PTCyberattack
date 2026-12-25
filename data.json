@@ -15,10 +15,10 @@
       "Coimbra": 2,
       "Faro": 1,
       "Guarda": 1,
-      "Leiria": 1,
-      "Lisboa": 5,
+      "Leiria": 2,
+      "Lisboa": 6,
       "Madeira": 1,
-      "Nacional": 49,
+      "Nacional": 50,
       "Porto": 4,
       "Setúbal": 1,
       "Évora": 4
@@ -28,12 +28,12 @@
       "Alentejo": 6,
       "Algarve": 1,
       "Açores": 2,
-      "Centro": 7,
+      "Centro": 8,
       "Madeira": 1,
-      "Nacional": 49,
+      "Nacional": 50,
       "Norte": 6,
       "Península de Setúbal": 1,
-      "Área Metropolitana de Lisboa": 5
+      "Área Metropolitana de Lisboa": 6
     }
   },
   "incidents": [
@@ -842,37 +842,6 @@
       "summary": "DDoS em massa, com três vagas a 14 set. Sem intrusão nem acesso a dados de clientes."
     },
     {
-      "attackType": "Ransomware",
-      "baseGov": {
-        "baseEntity": "CIMRL - Comunidade Intermunicipal da Região de Leiria",
-        "contracts": [
-          {
-            "date": "2026-09-28",
-            "object": "Análise Forense Digital (bolsa de 100 horas)",
-            "price": 15000,
-            "supplier": "CIPHER - CONSULTORIA EM SEGURANÇA DE INFORMAÇÃO, PORTUGAL, UNIPESSOAL, LDA",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15695181"
-          }
-        ],
-        "count": 1,
-        "nipc": "508035546",
-        "period": "2023–2026",
-        "status": "publico",
-        "total": 15000
-      },
-      "dateLabel": "15 set",
-      "district": "Leiria",
-      "entity": "CIM da Região de Leiria",
-      "id": 69,
-      "occurredOn": "2026-09-15",
-      "region": "Centro",
-      "sector": "Autarquias",
-      "sourceName": "Cibersegurança.PT",
-      "sourceUrl": "https://www.ciberseguranca.pt/ciberincidentes-2026/",
-      "status": "confirmado",
-      "summary": "Ransomware infetou o servidor de email partilhado da Comunidade Intermunicipal da Região de Leiria na madrugada de 15 de setembro. O servidor foi isolado e os dados recuperados a partir de cópias de segurança, sem perda ou roubo de dados reportados; Porto de Mós ficou sem email por precaução."
-    },
-    {
       "attackType": "Fuga via fornecedor",
       "baseGov": {
         "note": "SIRP sem adjudicante identificado no Portal BASE (serviços de informações).",
@@ -1123,24 +1092,6 @@
       "summary": "Ataque noturno que afetou todos os sistemas informáticos do município; email e telefones fixos em baixo."
     },
     {
-      "attackType": "Ransomware (reivindicado)",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "7 nov (reivindicado)",
-      "district": "Nacional",
-      "entity": "J. J. Louro Pereira",
-      "id": 67,
-      "occurredOn": "2026-11-07",
-      "region": "Nacional",
-      "sector": "Indústria e construção",
-      "sourceName": "DeXpose",
-      "sourceUrl": "https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/",
-      "status": "por_confirmar",
-      "summary": "O grupo Qilin listou a J. J. Louro Pereira (jjlouro.pt) no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade."
-    },
-    {
       "attackType": "Fuga de dados",
       "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
@@ -1237,29 +1188,6 @@
       "sourceUrl": "https://www.publico.pt/2026/11/12/sociedade/noticia/ataque-informatico-smas-sintra-divulga-dados-clientes-2194681",
       "status": "confirmado",
       "summary": "Cópia de dados de clientes a partir de formulários online: nome, morada, telefone, NIF, CC e IBAN."
-    },
-    {
-      "attackType": "Desvio de fundos (suspeita de intrusão)",
-      "baseGov": {
-        "baseEntity": "Freguesia de Aljustrel",
-        "contracts": [],
-        "count": 0,
-        "nipc": "519051394",
-        "period": "2023–2026",
-        "status": "publico",
-        "total": 0
-      },
-      "dateLabel": "13 nov (detetado)",
-      "district": "Beja",
-      "entity": "Junta de Freguesia de Aljustrel",
-      "id": 61,
-      "occurredOn": "2026-11-13",
-      "region": "Alentejo",
-      "sector": "Autarquias",
-      "sourceName": "Cibersegurança.PT",
-      "sourceUrl": "https://www.ciberseguranca.pt/mais-de-20-mil-euros-sairam-da-conta-de-uma-junta-e-ainda-ninguem-sabe-como/",
-      "status": "por_confirmar",
-      "summary": "Uma transferência de mais de 20 mil euros saiu da conta da junta para uma conta não identificada, num movimento detetado a 13 de novembro e confirmado pelo presidente da autarquia. A Polícia Judiciária investiga e a hipótese de ataque informático ainda não está confirmada."
     },
     {
       "attackType": "Intrusão",
@@ -1458,42 +1386,6 @@
       "sourceUrl": "https://www.noticiasaominuto.com/tech/3084458/hacked-by-jose-socrates-pagina-da-asae-foi-alvo-de-ataque-informatico",
       "status": "confirmado",
       "summary": "Imagem do mesmo tipo da ASAE num servidor das messes do Exército."
-    },
-    {
-      "attackType": "Alegada fuga de dados",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "17 nov (revelado)",
-      "district": "Nacional",
-      "entity": "Novo Banco",
-      "id": 52,
-      "occurredOn": "2026-11-17",
-      "region": "Nacional",
-      "sector": "Banca e finanças",
-      "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda",
-      "status": "por_confirmar",
-      "summary": "Um vendedor em fórum clandestino alegou ter à venda cerca de 55 mil registos de potenciais clientes, com nome, telefone, email, NIF e morada. O Novo Banco não confirmou qualquer incidente e a autenticidade dos dados continua por verificar."
-    },
-    {
-      "attackType": "Ransomware (reivindicado)",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "17 nov (reivindicado)",
-      "district": "Nacional",
-      "entity": "Botelho & Rodrigues",
-      "id": 63,
-      "occurredOn": "2026-11-17",
-      "region": "Nacional",
-      "sector": "Transportes e logística",
-      "sourceName": "SOCRadar",
-      "sourceUrl": "https://socradar.io/data-breach/botelho-rodrigues-booba-project/",
-      "status": "por_confirmar",
-      "summary": "O grupo Booba Project listou a empresa portuguesa no seu site de fugas e alegou ter roubado 34 GB de dados, ameaçando divulgá-los. Não há confirmação pública da entidade."
     },
     {
       "attackType": "Ransomware (tentativa travada)",
@@ -1996,83 +1888,6 @@
     {
       "attackType": "Defacement",
       "baseGov": {
-        "baseEntity": "Município de Reguengos de Monsaraz",
-        "contracts": [
-          {
-            "date": "2026-06-02",
-            "object": "42/AD/GCP/2026 - Aquisição de Serviços de Cibersegurança",
-            "price": 10800,
-            "supplier": "SCOPELIZE LDA",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15066209"
-          },
-          {
-            "date": "2025-05-27",
-            "object": "04/AD/GCP/2025 - Aquisição de serviços de Cibersegurança",
-            "price": 9852,
-            "supplier": "Decsis - Sistemas de Informação SA",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11469064"
-          }
-        ],
-        "count": 2,
-        "nipc": "507040589",
-        "period": "2023–2026",
-        "status": "publico",
-        "total": 20652
-      },
-      "dateLabel": "29 nov",
-      "district": "Évora",
-      "entity": "Câmara Municipal de Reguengos de Monsaraz",
-      "id": 70,
-      "occurredOn": "2026-11-29",
-      "region": "Alentejo",
-      "sector": "Autarquias",
-      "sourceName": "OFFCEPT",
-      "sourceUrl": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
-      "status": "por_confirmar",
-      "summary": "O site da Câmara Municipal de Reguengos de Monsaraz foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia."
-    },
-    {
-      "attackType": "Defacement",
-      "baseGov": {
-        "baseEntity": "Município de Vila Viçosa",
-        "contracts": [
-          {
-            "date": "2026-11-18",
-            "object": "Aquisição de Serviços de DPO e implementação e acompanhamento de RGPD e RJSC",
-            "price": 18000,
-            "supplier": "Manuel Luís Angélico Giroto Ferreira",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986061"
-          },
-          {
-            "date": "2025-09-29",
-            "object": "Serviços de DPO e implementação e acompanhamento de RGPD e RJSC",
-            "price": 8988,
-            "supplier": "Digisentinel - Data Protection Solutions Unipessoal, Lda.",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11755602"
-          }
-        ],
-        "count": 2,
-        "nipc": "506613461",
-        "note": "Contratos mistos DPO/RGPD + RJSC (Regime Jurídico da Segurança do Ciberespaço); preço contratual integral, sem repartição por componente.",
-        "period": "2023–2026",
-        "status": "publico",
-        "total": 26988
-      },
-      "dateLabel": "29 nov",
-      "district": "Évora",
-      "entity": "Câmara Municipal de Vila Viçosa",
-      "id": 71,
-      "occurredOn": "2026-11-29",
-      "region": "Alentejo",
-      "sector": "Autarquias",
-      "sourceName": "OFFCEPT",
-      "sourceUrl": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
-      "status": "por_confirmar",
-      "summary": "O site da Câmara Municipal de Vila Viçosa foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia."
-    },
-    {
-      "attackType": "Defacement",
-      "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
         "status": "privado"
       },
@@ -2105,24 +1920,6 @@
       "sourceUrl": "https://tugatech.com.pt/t95434-site-da-cdu-sofre-ataque-informatico-pagina-exibe-apenas-assinatura-de-gothic-panda",
       "status": "confirmado",
       "summary": "Pelo menos 31 subdomínios da plataforma GESAutarquia desfigurados, incluindo o de suporte."
-    },
-    {
-      "attackType": "Ransomware (reivindicado)",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "4 dez (reivindicado)",
-      "district": "Nacional",
-      "entity": "The Best 3C (O Melhor Croissant da Rua)",
-      "id": 64,
-      "occurredOn": "2026-12-04",
-      "region": "Nacional",
-      "sector": "Comércio e retalho",
-      "sourceName": "Ransomware.live",
-      "sourceUrl": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
-      "status": "por_confirmar",
-      "summary": "O grupo The Gentlemen reivindicou um ataque à empresa portuguesa por trás da cadeia O Melhor Croissant da Rua e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade."
     },
     {
       "attackType": "Defacement",
@@ -2316,106 +2113,6 @@
       "summary": "Ataque reivindicado pelo Islanders New Generation Cartel; a 10 dez a EPAL admitiu acesso a dados de trabalhadores e clientes. Abastecimento e qualidade da água sem impacto."
     },
     {
-      "attackType": "Alegada fuga de dados",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "8 dez (revelado)",
-      "district": "Nacional",
-      "entity": "moey!",
-      "id": 53,
-      "occurredOn": "2026-12-08",
-      "region": "Nacional",
-      "sector": "Banca e finanças",
-      "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
-      "status": "por_confirmar",
-      "summary": "Um vendedor na dark web alegou ter cerca de 617 mil registos de clientes da moey!, num pacote com contactos, moradas e NIF. A moey! disse não ter identificado indícios de acesso indevido aos seus sistemas nem aos do Grupo Crédito Agrícola."
-    },
-    {
-      "attackType": "Alegada fuga de dados",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "8 dez (revelado)",
-      "district": "Nacional",
-      "entity": "NOWO",
-      "id": 54,
-      "occurredOn": "2026-12-08",
-      "region": "Nacional",
-      "sector": "Tecnologia e telecom",
-      "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
-      "status": "por_confirmar",
-      "summary": "Um vendedor na dark web alegou ter cerca de 533 mil registos de clientes da NOWO, num pacote com contactos, moradas e NIF. Não há confirmação de que a empresa tenha sido atacada nem verificação independente da alegação."
-    },
-    {
-      "attackType": "Alegada fuga de dados",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "8 dez (revelado)",
-      "district": "Nacional",
-      "entity": "Placard",
-      "id": 55,
-      "occurredOn": "2026-12-08",
-      "region": "Nacional",
-      "sector": "Jogos",
-      "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
-      "status": "por_confirmar",
-      "summary": "Um vendedor na dark web alegou ter cerca de 449 mil registos ligados ao Placard, incluindo contactos, NIF e registos de verificação de identidade de apostas. Não há confirmação de que a entidade tenha sido atacada nem verificação independente da alegação."
-    },
-    {
-      "attackType": "Intrusão",
-      "baseGov": {
-        "baseEntity": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
-        "contracts": [
-          {
-            "date": "2024-07-08",
-            "object": "Aquisição de Serviços de Comunicações Fixas de Voz, Dados e Firewall",
-            "price": 42535.44,
-            "supplier": "Vodafone Portugal, Comunicações Pessoais, S.A.",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10829227"
-          },
-          {
-            "date": "2023-11-03",
-            "object": "Aquisição de Serviços de Avaliação e Implementação do Decreto Lei n.º 65/2021, de 30 julho - Cibersegurança",
-            "price": 19900,
-            "supplier": "Timestamp - Sistemas de Informação, S.A.",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10339895"
-          },
-          {
-            "date": "2023-05-19",
-            "object": "Contratação de Serviço de Subscrição de Licenciamento do Software Antivírus Trend Micro",
-            "price": 5067,
-            "supplier": "A2ITwb Tecnologia, S.A",
-            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10000211"
-          }
-        ],
-        "count": 3,
-        "nipc": "505993082",
-        "note": "Inclui contrato misto de comunicações fixas de voz/dados e firewall pelo preço contratual integral, sem repartição por componente.",
-        "period": "2023–2026",
-        "status": "publico",
-        "total": 67502.44
-      },
-      "dateLabel": "9–10 dez",
-      "district": "Braga",
-      "entity": "Vimágua (Guimarães)",
-      "id": 72,
-      "occurredOn": "2026-12-09",
-      "region": "Norte",
-      "sector": "Água e energia",
-      "sourceName": "Vimágua (comunicado)",
-      "sourceUrl": "https://www.vimagua.pt/n/i/1045",
-      "status": "confirmado",
-      "summary": "A Vimágua EIM SA confirmou atividade maliciosa em servidores com dados pessoais de clientes (nome e contactos) entre 9 e 10 dez; acesso ou extração de dados não confirmado nem excluído. SIG isolado da Internet, investigação forense e notificação à CNPD."
-    },
-    {
       "attackType": "Intrusão",
       "baseGov": {
         "baseEntity": "Santa Casa da Misericórdia de Lisboa",
@@ -2490,42 +2187,6 @@
       "summary": "Ciberataque aos sistemas de jogo; a Santa Casa admitiu a exposição de dados de uma «pequena fração» dos apostadores."
     },
     {
-      "attackType": "Intrusão e mineração de criptomoedas",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "10–11 dez",
-      "district": "Nacional",
-      "entity": "Libax",
-      "id": 56,
-      "occurredOn": "2026-12-10",
-      "region": "Nacional",
-      "sector": "Tecnologia e telecom",
-      "sourceName": "DUPIN Noticias",
-      "sourceUrl": "https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas",
-      "status": "confirmado",
-      "summary": "Atacantes comprometeram um servidor Windows sem atualizar da Libax, cuja plataforma é usada por cerca de 600 mediadores de seguros, e usaram-no para minerar criptomoedas. A empresa substituiu o servidor, renovou credenciais e diz não ter encontrado indícios de acesso à base de dados."
-    },
-    {
-      "attackType": "Ciberataque a servidor de sócios",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "10 dez",
-      "district": "Setúbal",
-      "entity": "Vitória FC (Setúbal)",
-      "id": 75,
-      "occurredOn": "2026-12-10",
-      "region": "Península de Setúbal",
-      "sector": "Política e sociedade",
-      "sourceName": "ThreatMap24",
-      "sourceUrl": "https://threatmap24.com/incidents/2026-12-10-vitoria-fc-football-club-in-setubal",
-      "status": "confirmado",
-      "summary": "Um ciberataque obrigou o Vitória FC a isolar o servidor de gestão de sócios. O pagamento online de quotas foi reposto, mas o atendimento presencial manteve-se encerrado."
-    },
-    {
       "attackType": "Intrusão",
       "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
@@ -2544,24 +2205,6 @@
       "summary": "Incidente de segurança afetou os canais digitais, suspensos por precaução; clientes sem homebanking/app durante dias. O banco garante que não houve prejuízo para os clientes."
     },
     {
-      "attackType": "Ransomware (reivindicado)",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "12 dez (reivindicado)",
-      "district": "Nacional",
-      "entity": "OCR",
-      "id": 65,
-      "occurredOn": "2026-12-12",
-      "region": "Nacional",
-      "sector": "Tecnologia e telecom",
-      "sourceName": "Ransomware.live",
-      "sourceUrl": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE",
-      "status": "por_confirmar",
-      "summary": "O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade."
-    },
-    {
       "attackType": "Acesso não autorizado",
       "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
@@ -2578,24 +2221,6 @@
       "sourceUrl": null,
       "status": "confirmado",
       "summary": "Acesso não autorizado a dados de acesso da área de cliente; passwords e configuração 2FA invalidadas e clientes avisados a 15 dez."
-    },
-    {
-      "attackType": "Ransomware (reivindicado)",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "14 dez (reivindicado)",
-      "district": "Nacional",
-      "entity": "Grupo JRC",
-      "id": 66,
-      "occurredOn": "2026-12-14",
-      "region": "Nacional",
-      "sector": "Indústria e construção",
-      "sourceName": "SOCRadar",
-      "sourceUrl": "https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9",
-      "status": "por_confirmar",
-      "summary": "O grupo Qilin listou o Grupo JRC (grupojrc.pt), grupo industrial português, no seu site de fugas, alegando um ataque de ransomware com roubo de dados. Não há confirmação pública da entidade."
     },
     {
       "attackType": "Fuga de dados",
@@ -2636,22 +2261,148 @@
       "summary": "Extração e divulgação externa de dados pessoais da comunidade académica; plataformas limitadas, subsites desatualizados desligados e pedido de mudança de password institucional."
     },
     {
-      "attackType": "Intrusão e roubo de dados",
+      "attackType": "Defacement",
+      "baseGov": {
+        "note": "SRPCBA sem adjudicante identificado no Portal BASE.",
+        "status": "sem_adjudicante"
+      },
+      "dateLabel": "20 dez",
+      "district": "Açores",
+      "entity": "Proteção Civil dos Açores (SRPCBA)",
+      "id": 49,
+      "occurredOn": "2026-12-20",
+      "region": "Açores",
+      "sector": "Administração pública",
+      "sourceName": "CrimeSite (Lusa/Público)",
+      "sourceUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443",
+      "status": "confirmado",
+      "summary": "Site desfigurado às 08:00 locais com «HACKED by GOTHIC PANDA ENTERPRISES», reposto cerca das 08:45. Sem indícios de dados pessoais sensíveis comprometidos; capacidade de socorro intacta."
+    },
+    {
+      "attackType": "Intrusão",
+      "baseGov": {
+        "note": "CGD sem contratos como adjudicante no Portal BASE (banco público fora do regime geral de contratação).",
+        "status": "sem_adjudicante"
+      },
+      "dateLabel": "20 dez (confirmado a 21 dez)",
+      "district": "Nacional",
+      "entity": "Caixa Geral de Depósitos",
+      "id": 50,
+      "occurredOn": "2026-12-20",
+      "region": "Nacional",
+      "sector": "Banca e finanças",
+      "sourceName": "ITJobs (Lusa)",
+      "sourceUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato",
+      "status": "confirmado",
+      "summary": "Ciberataque detetado pelos sistemas internos no domingo; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar. Sem indícios, até agora, de dados ou contas de clientes comprometidos."
+    },
+    {
+      "attackType": "Intrusão",
       "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
         "status": "privado"
       },
-      "dateLabel": "15 dez (revelado)",
+      "dateLabel": "21 dez (anunciado)",
+      "district": "Lisboa",
+      "entity": "Caixa Agrícola de Mafra",
+      "id": 51,
+      "occurredOn": "2026-12-21",
+      "region": "Área Metropolitana de Lisboa",
+      "sector": "Banca e finanças",
+      "sourceName": "Público (via Nelson Brilhante)",
+      "sourceUrl": "https://nelsonbrilhante.com/record/NB-L212",
+      "status": "confirmado",
+      "summary": "Suspendeu o homebanking «por razões de segurança e prevenção» depois de detetar ataques dirigidos à sua infraestrutura; agências físicas abertas."
+    },
+    {
+      "attackType": "Alegada fuga de dados",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "17 nov (revelado)",
       "district": "Nacional",
-      "entity": "OutSystems",
-      "id": 62,
-      "occurredOn": "2026-12-15",
+      "entity": "Novo Banco",
+      "id": 52,
+      "occurredOn": "2026-11-17",
+      "region": "Nacional",
+      "sector": "Banca e finanças",
+      "sourceName": "TugaTech",
+      "sourceUrl": "https://tugatech.com.pt/t94746-novo-banco-na-mira-da-dark-web-55-mil-registos-de-clientes-estarao-a-venda",
+      "status": "por_confirmar",
+      "summary": "Um vendedor em fórum clandestino alegou ter à venda cerca de 55 mil registos de potenciais clientes, com nome, telefone, email, NIF e morada. O Novo Banco não confirmou qualquer incidente e a autenticidade dos dados continua por verificar."
+    },
+    {
+      "attackType": "Alegada fuga de dados",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "8 dez (revelado)",
+      "district": "Nacional",
+      "entity": "moey!",
+      "id": 53,
+      "occurredOn": "2026-12-08",
+      "region": "Nacional",
+      "sector": "Banca e finanças",
+      "sourceName": "TugaTech",
+      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+      "status": "por_confirmar",
+      "summary": "Um vendedor na dark web alegou ter cerca de 617 mil registos de clientes da moey!, num pacote com contactos, moradas e NIF. A moey! disse não ter identificado indícios de acesso indevido aos seus sistemas nem aos do Grupo Crédito Agrícola."
+    },
+    {
+      "attackType": "Alegada fuga de dados",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "8 dez (revelado)",
+      "district": "Nacional",
+      "entity": "NOWO",
+      "id": 54,
+      "occurredOn": "2026-12-08",
       "region": "Nacional",
       "sector": "Tecnologia e telecom",
-      "sourceName": "ITJobs",
-      "sourceUrl": "https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro",
+      "sourceName": "TugaTech",
+      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+      "status": "por_confirmar",
+      "summary": "Um vendedor na dark web alegou ter cerca de 533 mil registos de clientes da NOWO, num pacote com contactos, moradas e NIF. Não há confirmação de que a empresa tenha sido atacada nem verificação independente da alegação."
+    },
+    {
+      "attackType": "Alegada fuga de dados",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "8 dez (revelado)",
+      "district": "Nacional",
+      "entity": "Placard",
+      "id": 55,
+      "occurredOn": "2026-12-08",
+      "region": "Nacional",
+      "sector": "Jogos",
+      "sourceName": "TugaTech",
+      "sourceUrl": "https://tugatech.com.pt/t95737-clientes-da-moey-nowo-e-placard-visados-em-alegada-venda-massiva-na-dark-web",
+      "status": "por_confirmar",
+      "summary": "Um vendedor na dark web alegou ter cerca de 449 mil registos ligados ao Placard, incluindo contactos, NIF e registos de verificação de identidade de apostas. Não há confirmação de que a entidade tenha sido atacada nem verificação independente da alegação."
+    },
+    {
+      "attackType": "Intrusão e mineração de criptomoedas",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "10–11 dez",
+      "district": "Nacional",
+      "entity": "Libax",
+      "id": 56,
+      "occurredOn": "2026-12-10",
+      "region": "Nacional",
+      "sector": "Tecnologia e telecom",
+      "sourceName": "DUPIN Noticias",
+      "sourceUrl": "https://noticias.dupin.com.ar/2026/12/ciberataque-a-libax-en-portugal-usaron-un-servidor-para-minar-criptomonedas",
       "status": "confirmado",
-      "summary": "Um ataque informático à OutSystems comprometeu cópias de segurança com dados de cerca de 28 mil pessoas e informações sobre projetos científicos do Conselho de Investigação da Noruega, antigo cliente da tecnológica. Segundo o organismo norueguês, os ficheiros deveriam ter sido eliminados em setembro."
+      "summary": "Atacantes comprometeram um servidor Windows sem atualizar da Libax, cuja plataforma é usada por cerca de 600 mediadores de seguros, e usaram-no para minerar criptomoedas. A empresa substituiu o servidor, renovou credenciais e diz não ter encontrado indícios de acesso à base de dados."
     },
     {
       "attackType": "Fuga de dados",
@@ -2688,6 +2439,24 @@
       "sourceUrl": "https://www.matt.security/incidents/caixa-economica-de-angra-2026",
       "status": "confirmado",
       "summary": "A caixa económica açoriana neutralizou uma tentativa de ciberataque e garante que os dados dos clientes estão seguros. Alguns serviços ficaram indisponíveis por precaução, sem que fossem identificados publicamente."
+    },
+    {
+      "attackType": "Fuga via fornecedor",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "21 dez (notificado)",
+      "district": "Nacional",
+      "entity": "Brico Depôt",
+      "id": 59,
+      "occurredOn": "2026-12-21",
+      "region": "Nacional",
+      "sector": "Comércio e retalho",
+      "sourceName": "TugaTech",
+      "sourceUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao",
+      "status": "confirmado",
+      "summary": "Acesso indevido numa empresa externa que gere as avaliações de clientes expôs email, referência/data da encomenda e produtos comprados, com possível acesso à morada de entrega e ao número do Cartão de Cidadão. Clientes notificados por email; site e apps sem impacto."
     },
     {
       "attackType": "Autenticação não autorizada",
@@ -2925,94 +2694,135 @@
       "summary": "Um utilizador reportou uma autenticação que não fez; a ARTE, com o CNCS, corrigiu a falha de segurança na madrugada de 19 de dezembro e encerrou por precaução todas as sessões ativas. A agência diz não ter encontrado indícios de acesso indevido a dados pessoais dos cidadãos."
     },
     {
-      "attackType": "Acesso indevido a dados de clientes",
+      "attackType": "Desvio de fundos (suspeita de intrusão)",
+      "baseGov": {
+        "baseEntity": "Freguesia de Aljustrel",
+        "contracts": [],
+        "count": 0,
+        "nipc": "519051394",
+        "period": "2023–2026",
+        "status": "publico",
+        "total": 0
+      },
+      "dateLabel": "13 nov (detetado)",
+      "district": "Beja",
+      "entity": "Junta de Freguesia de Aljustrel",
+      "id": 61,
+      "occurredOn": "2026-11-13",
+      "region": "Alentejo",
+      "sector": "Autarquias",
+      "sourceName": "Cibersegurança.PT",
+      "sourceUrl": "https://www.ciberseguranca.pt/mais-de-20-mil-euros-sairam-da-conta-de-uma-junta-e-ainda-ninguem-sabe-como/",
+      "status": "por_confirmar",
+      "summary": "Uma transferência de mais de 20 mil euros saiu da conta da junta para uma conta não identificada, num movimento detetado a 13 de novembro e confirmado pelo presidente da autarquia. A Polícia Judiciária investiga e a hipótese de ataque informático ainda não está confirmada."
+    },
+    {
+      "attackType": "Intrusão e roubo de dados",
       "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
         "status": "privado"
       },
-      "dateLabel": "19 dez",
-      "district": "Lisboa",
-      "entity": "GoFit (Lisboa)",
-      "id": 76,
-      "occurredOn": "2026-12-19",
-      "region": "Área Metropolitana de Lisboa",
-      "sector": "Política e sociedade",
-      "sourceName": "CA Notícias",
-      "sourceUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
-      "status": "confirmado",
-      "summary": "A cadeia de ginásios GoFit sofreu um ciberataque que expôs dados de identificação, contactos, moradas, emails, datas de nascimento e cópias de cartões de cidadão de clientes. A empresa diz ter bloqueado novos acessos e comunicado o caso à CNPD, sem divulgar o número de afetados."
-    },
-    {
-      "attackType": "Defacement",
-      "baseGov": {
-        "note": "SRPCBA sem adjudicante identificado no Portal BASE.",
-        "status": "sem_adjudicante"
-      },
-      "dateLabel": "20 dez",
-      "district": "Açores",
-      "entity": "Proteção Civil dos Açores (SRPCBA)",
-      "id": 49,
-      "occurredOn": "2026-12-20",
-      "region": "Açores",
-      "sector": "Administração pública",
-      "sourceName": "CrimeSite (Lusa/Público)",
-      "sourceUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443",
-      "status": "confirmado",
-      "summary": "Site desfigurado às 08:00 locais com «HACKED by GOTHIC PANDA ENTERPRISES», reposto cerca das 08:45. Sem indícios de dados pessoais sensíveis comprometidos; capacidade de socorro intacta."
-    },
-    {
-      "attackType": "Intrusão",
-      "baseGov": {
-        "note": "CGD sem contratos como adjudicante no Portal BASE (banco público fora do regime geral de contratação).",
-        "status": "sem_adjudicante"
-      },
-      "dateLabel": "20 dez (confirmado a 21 dez)",
+      "dateLabel": "15 dez (revelado)",
       "district": "Nacional",
-      "entity": "Caixa Geral de Depósitos",
-      "id": 50,
-      "occurredOn": "2026-12-20",
+      "entity": "OutSystems",
+      "id": 62,
+      "occurredOn": "2026-12-15",
       "region": "Nacional",
-      "sector": "Banca e finanças",
-      "sourceName": "ITJobs (Lusa)",
-      "sourceUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato",
+      "sector": "Tecnologia e telecom",
+      "sourceName": "ITJobs",
+      "sourceUrl": "https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro",
       "status": "confirmado",
-      "summary": "Ciberataque detetado pelos sistemas internos no domingo; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar. Sem indícios, até agora, de dados ou contas de clientes comprometidos."
+      "summary": "Um ataque informático à OutSystems comprometeu cópias de segurança com dados de cerca de 28 mil pessoas e informações sobre projetos científicos do Conselho de Investigação da Noruega, antigo cliente da tecnológica. Segundo o organismo norueguês, os ficheiros deveriam ter sido eliminados em setembro."
     },
     {
-      "attackType": "Intrusão",
+      "attackType": "Ransomware (reivindicado)",
       "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
         "status": "privado"
       },
-      "dateLabel": "21 dez (anunciado)",
-      "district": "Lisboa",
-      "entity": "Caixa Agrícola de Mafra",
-      "id": 51,
-      "occurredOn": "2026-12-21",
-      "region": "Área Metropolitana de Lisboa",
-      "sector": "Banca e finanças",
-      "sourceName": "Público (via Nelson Brilhante)",
-      "sourceUrl": "https://nelsonbrilhante.com/record/NB-L212",
-      "status": "confirmado",
-      "summary": "Suspendeu o homebanking «por razões de segurança e prevenção» depois de detetar ataques dirigidos à sua infraestrutura; agências físicas abertas."
-    },
-    {
-      "attackType": "Fuga via fornecedor",
-      "baseGov": {
-        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
-        "status": "privado"
-      },
-      "dateLabel": "21 dez (notificado)",
+      "dateLabel": "17 nov (reivindicado)",
       "district": "Nacional",
-      "entity": "Brico Depôt",
-      "id": 59,
-      "occurredOn": "2026-12-21",
+      "entity": "Botelho & Rodrigues",
+      "id": 63,
+      "occurredOn": "2026-11-17",
+      "region": "Nacional",
+      "sector": "Transportes e logística",
+      "sourceName": "SOCRadar",
+      "sourceUrl": "https://socradar.io/data-breach/botelho-rodrigues-booba-project/",
+      "status": "por_confirmar",
+      "summary": "O grupo Booba Project listou a empresa portuguesa no seu site de fugas e alegou ter roubado 34 GB de dados, ameaçando divulgá-los. Não há confirmação pública da entidade."
+    },
+    {
+      "attackType": "Ransomware (reivindicado)",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "4 dez (reivindicado)",
+      "district": "Nacional",
+      "entity": "The Best 3C (O Melhor Croissant da Rua)",
+      "id": 64,
+      "occurredOn": "2026-12-04",
       "region": "Nacional",
       "sector": "Comércio e retalho",
-      "sourceName": "TugaTech",
-      "sourceUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao",
-      "status": "confirmado",
-      "summary": "Acesso indevido numa empresa externa que gere as avaliações de clientes expôs email, referência/data da encomenda e produtos comprados, com possível acesso à morada de entrega e ao número do Cartão de Cidadão. Clientes notificados por email; site e apps sem impacto."
+      "sourceName": "Ransomware.live",
+      "sourceUrl": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
+      "status": "por_confirmar",
+      "summary": "O grupo The Gentlemen reivindicou um ataque à empresa portuguesa por trás da cadeia O Melhor Croissant da Rua e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade."
+    },
+    {
+      "attackType": "Ransomware (reivindicado)",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "12 dez (reivindicado)",
+      "district": "Nacional",
+      "entity": "OCR",
+      "id": 65,
+      "occurredOn": "2026-12-12",
+      "region": "Nacional",
+      "sector": "Tecnologia e telecom",
+      "sourceName": "Ransomware.live",
+      "sourceUrl": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE",
+      "status": "por_confirmar",
+      "summary": "O grupo Rhysida listou a OCR (ocr.pt), empresa portuguesa de aplicações de gestão, no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade."
+    },
+    {
+      "attackType": "Ransomware (reivindicado)",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "14 dez (reivindicado)",
+      "district": "Nacional",
+      "entity": "Grupo JRC",
+      "id": 66,
+      "occurredOn": "2026-12-14",
+      "region": "Nacional",
+      "sector": "Indústria e construção",
+      "sourceName": "SOCRadar",
+      "sourceUrl": "https://ransomware.socradar.io/victims/grupo-jrc-qilin-5eda47d9",
+      "status": "por_confirmar",
+      "summary": "O grupo Qilin listou o Grupo JRC (grupojrc.pt), grupo industrial português, no seu site de fugas, alegando um ataque de ransomware com roubo de dados. Não há confirmação pública da entidade."
+    },
+    {
+      "attackType": "Ransomware (reivindicado)",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "7 nov (reivindicado)",
+      "district": "Nacional",
+      "entity": "J. J. Louro Pereira",
+      "id": 67,
+      "occurredOn": "2026-11-07",
+      "region": "Nacional",
+      "sector": "Indústria e construção",
+      "sourceName": "DeXpose",
+      "sourceUrl": "https://www.dexpose.io/qilin-ransomware-attack-on-j-j-louro-pereira/",
+      "status": "por_confirmar",
+      "summary": "O grupo Qilin listou a J. J. Louro Pereira (jjlouro.pt) no seu site de fugas e ameaçou publicar dados alegadamente roubados. Não há confirmação pública da entidade."
     },
     {
       "attackType": "Ransomware (reivindicado)",
@@ -3033,6 +2843,160 @@
       "summary": "O grupo The Gentlemen listou o Grupo Azevedos (grupoazevedos.com), grupo farmacêutico português, no seu site de fugas e ameaçou divulgar dados alegadamente roubados. Não há confirmação pública da entidade."
     },
     {
+      "attackType": "Ransomware",
+      "baseGov": {
+        "baseEntity": "CIMRL - Comunidade Intermunicipal da Região de Leiria",
+        "contracts": [
+          {
+            "date": "2026-09-28",
+            "object": "Análise Forense Digital (bolsa de 100 horas)",
+            "price": 15000,
+            "supplier": "CIPHER - CONSULTORIA EM SEGURANÇA DE INFORMAÇÃO, PORTUGAL, UNIPESSOAL, LDA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15695181"
+          }
+        ],
+        "count": 1,
+        "nipc": "508035546",
+        "period": "2023–2026",
+        "status": "publico",
+        "total": 15000
+      },
+      "dateLabel": "15 set",
+      "district": "Leiria",
+      "entity": "CIM da Região de Leiria",
+      "id": 69,
+      "occurredOn": "2026-09-15",
+      "region": "Centro",
+      "sector": "Autarquias",
+      "sourceName": "Cibersegurança.PT",
+      "sourceUrl": "https://www.ciberseguranca.pt/ciberincidentes-2026/",
+      "status": "confirmado",
+      "summary": "Ransomware infetou o servidor de email partilhado da Comunidade Intermunicipal da Região de Leiria na madrugada de 15 de setembro. O servidor foi isolado e os dados recuperados a partir de cópias de segurança, sem perda ou roubo de dados reportados; Porto de Mós ficou sem email por precaução."
+    },
+    {
+      "attackType": "Defacement",
+      "baseGov": {
+        "baseEntity": "Município de Reguengos de Monsaraz",
+        "contracts": [
+          {
+            "date": "2026-06-02",
+            "object": "42/AD/GCP/2026 - Aquisição de Serviços de Cibersegurança",
+            "price": 10800,
+            "supplier": "SCOPELIZE LDA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15066209"
+          },
+          {
+            "date": "2025-05-27",
+            "object": "04/AD/GCP/2025 - Aquisição de serviços de Cibersegurança",
+            "price": 9852,
+            "supplier": "Decsis - Sistemas de Informação SA",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11469064"
+          }
+        ],
+        "count": 2,
+        "nipc": "507040589",
+        "period": "2023–2026",
+        "status": "publico",
+        "total": 20652
+      },
+      "dateLabel": "29 nov",
+      "district": "Évora",
+      "entity": "Câmara Municipal de Reguengos de Monsaraz",
+      "id": 70,
+      "occurredOn": "2026-11-29",
+      "region": "Alentejo",
+      "sector": "Autarquias",
+      "sourceName": "OFFCEPT",
+      "sourceUrl": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
+      "status": "por_confirmar",
+      "summary": "O site da Câmara Municipal de Reguengos de Monsaraz foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia."
+    },
+    {
+      "attackType": "Defacement",
+      "baseGov": {
+        "baseEntity": "Município de Vila Viçosa",
+        "contracts": [
+          {
+            "date": "2026-11-18",
+            "object": "Aquisição de Serviços de DPO e implementação e acompanhamento de RGPD e RJSC",
+            "price": 18000,
+            "supplier": "Manuel Luís Angélico Giroto Ferreira",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986061"
+          },
+          {
+            "date": "2025-09-29",
+            "object": "Serviços de DPO e implementação e acompanhamento de RGPD e RJSC",
+            "price": 8988,
+            "supplier": "Digisentinel - Data Protection Solutions Unipessoal, Lda.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11755602"
+          }
+        ],
+        "count": 2,
+        "nipc": "506613461",
+        "note": "Contratos mistos DPO/RGPD + RJSC (Regime Jurídico da Segurança do Ciberespaço); preço contratual integral, sem repartição por componente.",
+        "period": "2023–2026",
+        "status": "publico",
+        "total": 26988
+      },
+      "dateLabel": "29 nov",
+      "district": "Évora",
+      "entity": "Câmara Municipal de Vila Viçosa",
+      "id": 71,
+      "occurredOn": "2026-11-29",
+      "region": "Alentejo",
+      "sector": "Autarquias",
+      "sourceName": "OFFCEPT",
+      "sourceUrl": "https://www.offcept.com/labs/gothic-panda-defacements-portugal",
+      "status": "por_confirmar",
+      "summary": "O site da Câmara Municipal de Vila Viçosa foi alegadamente desfigurado com a assinatura «Hacked by Gothic Panda Enterprises», segundo registo no Zone-H. Não houve confirmação pública da autarquia."
+    },
+    {
+      "attackType": "Intrusão",
+      "baseGov": {
+        "baseEntity": "Vimágua - Empresa de Água e Saneamento de Guimarães e Vizela, EIM, SA",
+        "contracts": [
+          {
+            "date": "2024-07-08",
+            "object": "Aquisição de Serviços de Comunicações Fixas de Voz, Dados e Firewall",
+            "price": 42535.44,
+            "supplier": "Vodafone Portugal, Comunicações Pessoais, S.A.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10829227"
+          },
+          {
+            "date": "2023-11-03",
+            "object": "Aquisição de Serviços de Avaliação e Implementação do Decreto Lei n.º 65/2021, de 30 julho - Cibersegurança",
+            "price": 19900,
+            "supplier": "Timestamp - Sistemas de Informação, S.A.",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10339895"
+          },
+          {
+            "date": "2023-05-19",
+            "object": "Contratação de Serviço de Subscrição de Licenciamento do Software Antivírus Trend Micro",
+            "price": 5067,
+            "supplier": "A2ITwb Tecnologia, S.A",
+            "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10000211"
+          }
+        ],
+        "count": 3,
+        "nipc": "505993082",
+        "note": "Inclui contrato misto de comunicações fixas de voz/dados e firewall pelo preço contratual integral, sem repartição por componente.",
+        "period": "2023–2026",
+        "status": "publico",
+        "total": 67502.44
+      },
+      "dateLabel": "9–10 dez",
+      "district": "Braga",
+      "entity": "Vimágua (Guimarães)",
+      "id": 72,
+      "occurredOn": "2026-12-09",
+      "region": "Norte",
+      "sector": "Água e energia",
+      "sourceName": "Vimágua (comunicado)",
+      "sourceUrl": "https://www.vimagua.pt/n/i/1045",
+      "status": "confirmado",
+      "summary": "A Vimágua EIM SA confirmou atividade maliciosa em servidores com dados pessoais de clientes (nome e contactos) entre 9 e 10 dez; acesso ou extração de dados não confirmado nem excluído. SIG isolado da Internet, investigação forense e notificação à CNPD."
+    },
+    {
       "attackType": "Ransomware (reivindicado)",
       "baseGov": {
         "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
@@ -3048,7 +3012,7 @@
       "sourceName": "SOCRadar / ransomware.live",
       "sourceUrl": "https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35",
       "status": "por_confirmar",
-      "summary": "O grupo n0n nomeou a Fidelidade (fidelidade.pt) no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos. Não há confirmação pública da entidade."
+      "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar."
     },
     {
       "attackType": "Fuga via fornecedor",
@@ -3067,6 +3031,42 @@
       "sourceUrl": "https://www.nowcanal.pt/ultimas/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal",
       "status": "confirmado",
       "summary": "Ciberataque ao fornecedor externo de avaliações (Yotpo): dados de clientes foram acedidos e transferidos sem autorização. A 23 dez a IKEA avisou por email clientes em Portugal que enviaram ou foram convidados a enviar avaliações em 2024 ou antes; podem estar afetados nome/alcunha, email e informação da encomenda avaliada. Fuga dada como contida e autoridades notificadas."
+    },
+    {
+      "attackType": "Ciberataque a servidor de sócios",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "10 dez",
+      "district": "Setúbal",
+      "entity": "Vitória FC (Setúbal)",
+      "id": 75,
+      "occurredOn": "2026-12-10",
+      "region": "Península de Setúbal",
+      "sector": "Política e sociedade",
+      "sourceName": "ThreatMap24",
+      "sourceUrl": "https://threatmap24.com/incidents/2026-12-10-vitoria-fc-football-club-in-setubal",
+      "status": "confirmado",
+      "summary": "Um ciberataque obrigou o Vitória FC a isolar o servidor de gestão de sócios. O pagamento online de quotas foi reposto, mas o atendimento presencial manteve-se encerrado."
+    },
+    {
+      "attackType": "Acesso indevido a dados de clientes",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "19 dez",
+      "district": "Lisboa",
+      "entity": "GoFit (Lisboa)",
+      "id": 76,
+      "occurredOn": "2026-12-19",
+      "region": "Área Metropolitana de Lisboa",
+      "sector": "Política e sociedade",
+      "sourceName": "CA Notícias",
+      "sourceUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
+      "status": "confirmado",
+      "summary": "A cadeia de ginásios GoFit sofreu um ciberataque que expôs dados de identificação, contactos, moradas, emails, datas de nascimento e cópias de cartões de cidadão de clientes. A empresa diz ter bloqueado novos acessos e comunicado o caso à CNPD, sem divulgar o número de afetados."
     },
     {
       "attackType": "Incidente num fornecedor tecnológico",
@@ -3103,10 +3103,64 @@
       "sourceUrl": "https://www.credibom.pt/institucional/informacoes-gerais",
       "status": "confirmado",
       "summary": "Incidente numa plataforma externa com acesso não autorizado a informação de utilizadores do simulador de crédito: nome, contactos, NIF e rendimento mensal poderão ter sido acedidos (Pplware, 24 dez). O banco diz ter resolvido o incidente e notificado as autoridades competentes."
+    },
+    {
+      "attackType": "Ataque a fornecedor",
+      "baseGov": {
+        "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+        "status": "privado"
+      },
+      "dateLabel": "24 dez (clientes avisados)",
+      "district": "Nacional",
+      "entity": "TopAtlântico",
+      "id": 79,
+      "occurredOn": "2026-12-24",
+      "region": "Nacional",
+      "sector": "Transportes e logística",
+      "sourceName": "Ciberseguranca.pt / TVI",
+      "sourceUrl": "https://www.ciberseguranca.pt/topatlantico-avisa-clientes-dados-reservas-fornecedor/",
+      "status": "confirmado",
+      "summary": "A agência avisou clientes por email, a 24 dez, de um incidente de segurança num fornecedor de transferes e atividades turísticas, com possível acesso não autorizado a dados pessoais e informações de reservas. Fornecedor não identificado; número de clientes afetados desconhecido."
+    },
+    {
+      "attackType": "Ataque a fornecedor",
+      "baseGov": {
+        "note": "Entidade pública (SMAS de Leiria, NIPC 680017550): análise BASE pendente.",
+        "status": "sem_adjudicante"
+      },
+      "dateLabel": "23 dez (confirmado)",
+      "district": "Leiria",
+      "entity": "SMAS de Leiria",
+      "id": 80,
+      "occurredOn": "2026-12-23",
+      "region": "Centro",
+      "sector": "Água e energia",
+      "sourceName": "Diário de Leiria",
+      "sourceUrl": "https://www.portugal-news.today/pt/article/471477",
+      "status": "confirmado",
+      "summary": "Incidente de segurança no fornecedor da plataforma de gestão comercial: atividade maliciosa e acessos não autorizados a sistemas internos do fornecedor. Dados de clientes (nome, identificação, morada, contactos/faturação) poderão ter sido acedidos; sem confirmação de exfiltração. Incidente comunicado à CNPD."
+    },
+    {
+      "attackType": "Fuga de dados",
+      "baseGov": {
+        "note": "Entidade pública (agrupamento de escolas): análise BASE pendente.",
+        "status": "sem_adjudicante"
+      },
+      "dateLabel": "16 dez (noticiado)",
+      "district": "Lisboa",
+      "entity": "Agrupamento de Escolas das Olaias",
+      "id": 81,
+      "occurredOn": "2026-12-16",
+      "region": "Área Metropolitana de Lisboa",
+      "sector": "Educação",
+      "sourceName": "Correio da Manhã / NOW",
+      "sourceUrl": "https://www.nowcanal.pt/portugal/detalhe/ciberataque-a-agrupamento-de-escolas-das-olaias-expoe-dados-de-menores-e-familias",
+      "status": "por_confirmar",
+      "summary": "O Correio da Manhã noticiou a 16 dez um ciberataque com exposição de dados pessoais de alunos (incluindo informação reservada) e encarregados de educação. A direção do agrupamento disse estar a averiguar; sem confirmação pública do ataque."
     }
   ],
-  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 78 incidentes",
+  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
   "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
-  "updatedAt": "2026-12-24T10:29:20Z",
+  "updatedAt": "2026-12-25T09:15:14Z",
   "year": 2026
 }
