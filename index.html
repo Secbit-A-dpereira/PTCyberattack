@@ -379,15 +379,17 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-let incidents=[], activeMonth='', activeDistrict='';
+let incidents=[], searchIndex=[], activeMonth='', activeDistrict='';
 let mapUntil=12, mapTimer=null; // mapa acumulado até ao mês mapUntil (12 = ano todo)
 const MAP_POINTS={"1": [433.4, 211.1, "Guarda"], "4": [260.9, 414.3, "Lisboa"], "6": [378.5, 231.0, "Oliveira do Hospital"], "9": [403.1, 501.6, "Serpa"], "10": [322.1, 120.8, "Santo Tirso"], "12": [328.3, 248.5, "Coimbra"], "13": [308.1, 141.5, "Porto"], "14": [372.4, 605.1, "Faro"], "15": [305.8, 199.4, "Aveiro"], "20": [308.5, 175.0, "Ovar"], "26": [326.7, 98.2, "Braga"], "27": [315.6, 167.5, "Santa Maria da Feira"], "29": [238.9, 405.4, "Sintra"], "33": [348.2, 118.2, "Felgueiras"], "34": [308.1, 141.5, "Porto"], "37": [245.7, 417.0, "Oeiras"], "38": [374.4, 431.8, "Évora"], "39": [346.3, 423.0, "Montemor-o-Novo"], "48": [40.6, 249.8, "Funchal"], "49": [60.0, 57.1, "Angra do Heroísmo"], "51": [243.5, 390.3, "Mafra"], "58": [84.7, 57.1, "Angra do Heroísmo"], "61": [351.3, 520.5, "Aljustrel"], "69": [291.8, 299.9, "Leiria"], "70": [408.6, 447.6, "Reguengos de Monsaraz"], "71": [419.7, 408.1, "Vila Viçosa"], "72": [339.1, 109.7, "Guimarães"], "75": [284.3, 436.5, "Setúbal"], "76": [260.9, 414.3, "Lisboa"], "80": [291.8, 299.9, "Leiria"], "81": [263.1, 412.0, "Lisboa"], "82": [77.2, 219.0, "Porto Santo"], "84": [325.1, 206.7, "Águeda"], "88": [260.9, 414.3, "Lisboa"], "89": [330.6, 579.0, "São Marcos da Serra"], "90": [308.1, 141.5, "Porto"]};
-let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
+let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null, searchTimer=null;
+const cancelSearch=()=>{if(searchTimer){clearTimeout(searchTimer);searchTimer=null}};
 
 function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(c).sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=`${v} (${c[v]})`;$(id).appendChild(o)})}
 function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
 
-const eur=v=>v.toLocaleString('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const eurFmt=new Intl.NumberFormat('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const eur=v=>eurFmt.format(v);
 function baseBlock(i){
   const b=i.baseGov; if(!b) return '';
   if(b.status!=='publico') return `<div class="base"><div class="bhead">Portal BASE</div><p class="bnote">${esc(b.note||'Sem dados públicos de contratação.')}</p></div>`;
@@ -414,12 +416,23 @@ function card(i){
   </article>`;
 }
 
-function render(focusKey){
+function setMonthOpen(k,open){
+  const tab=$('tab-'+k),panel=$('panel-'+k);
+  if(!tab||!panel) return;
+  const group=tab.closest('.month-group');
+  if(group) group.classList.toggle('open',open);
+  tab.setAttribute('aria-expanded',String(open));
+  const state=tab.querySelector('.mstate');
+  if(state&&state.firstChild&&state.firstChild.nodeType===3) state.firstChild.nodeValue=open?'Fechar ':'Abrir ';
+  panel.hidden=!open;
+}
+
+function render(){
+  cancelSearch();
   const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
-  const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
+  const rows=incidents.filter((i,idx)=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
       &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)&&(!activeDistrict||(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict)
-      &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
-    .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
+      &&(!q||searchIndex[idx].includes(q)));
   const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
   [['q',q],['sector',sec],['status',st],['type',ty]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
@@ -453,7 +466,6 @@ function render(focusKey){
       </div>
     </div>`;
   }).join('')+'</div>';
-  if(focusKey){const b=document.querySelector(`.month-tab[data-month="${focusKey}"]`);if(b)b.focus()}
 }
 
 // --- Resumir com IA: prompt dinâmico com a contagem atual ---
@@ -511,7 +523,8 @@ function aiRefresh(){const t=document.getElementById('aiPrompt');if(t)t.value=ai
 })();
 
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-  incidents=d.incidents||[];
+  incidents=(d.incidents||[]).sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
+  searchIndex=incidents.map(i=>JSON.stringify(i).toLowerCase());
   buildCaseSlugs();
   const confirmed=incidents.filter(i=>i.status==='confirmado').length;
   $('total').textContent=incidents.length;
@@ -529,7 +542,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   $('updated').textContent='Atualizado: '+new Date(d.updatedAt).toLocaleString('pt-PT')+'.';
   aiCounts={total:incidents.length,confirmed};aiRefresh();
 
-  const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
+  const latest=incidents[0];
   if(latest){const el=$('latest');el.hidden=false;
     el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
 
@@ -606,16 +619,19 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   paintMap();
 
   fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
-  ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',()=>render()));
+  $('q').addEventListener('input',()=>{cancelSearch();searchTimer=setTimeout(()=>{searchTimer=null;render()},150)});
+  ['sector','status','type'].forEach(id=>$(id).addEventListener('input',()=>render()));
   $('list').addEventListener('click',e=>{
     const b=e.target.closest('.month-tab');if(!b)return;
     if(!openMonths)openMonths=new Set(currentOpen);
-    openMonths.has(b.dataset.month)?openMonths.delete(b.dataset.month):openMonths.add(b.dataset.month);
-    render(b.dataset.month);
+    const k=b.dataset.month,open=!openMonths.has(k);
+    open?openMonths.add(k):openMonths.delete(k);
+    currentOpen=currentKeys.filter(m=>openMonths.has(m));
+    setMonthOpen(k,open);
   });
-  $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
-  $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
-  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
+  $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);currentOpen=[...currentKeys];currentKeys.forEach(k=>setMonthOpen(k,true))});
+  $('closeAll').addEventListener('click',()=>{openMonths=new Set();currentOpen=[];currentKeys.forEach(k=>setMonthOpen(k,false))});
+  $('clear').addEventListener('click',()=>{cancelSearch();$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
   render();
 }).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
