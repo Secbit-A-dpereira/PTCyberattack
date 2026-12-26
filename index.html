@@ -126,6 +126,7 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 footer{border-top:1px solid var(--border);margin-top:54px;padding:30px 0 44px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .mapwrap{display:grid;grid-template-columns:minmax(300px,560px) 1fr;gap:22px;align-items:start}
+.mapwrap>div{min-width:0}
 #realMap{width:100%;height:auto;display:block}
 #realMap .dist{fill:rgba(148,163,184,.16);stroke:rgba(148,163,184,.45);stroke-width:.8;cursor:pointer;transition:fill .25s}
 #realMap .dist:hover{filter:brightness(1.5)}
@@ -136,7 +137,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 #realMap .dist.c5{fill:rgba(251,113,133,.85)}
 #realMap .inset{fill:none;stroke:var(--border);stroke-width:1}
 #realMap .inset-label{fill:var(--muted);font-size:12px;font-weight:700}
-#mapPoints circle{fill:#fff;stroke:rgba(2,6,23,.65);stroke-width:1.2;pointer-events:none}
+#mapPoints circle{fill:#fff;stroke:rgba(2,6,23,.65);stroke-width:1.2;cursor:pointer}
+#mapPoints circle.cluster{stroke:var(--accent);stroke-width:2}
+#mapPoints circle:hover{fill:var(--accent)}
 .maplegend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted);margin-top:8px}
 .maplegend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px;border:1px solid var(--border)}
 .mapctl{display:flex;gap:12px;align-items:flex-end;margin-top:16px}
@@ -155,6 +158,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .disttable button{background:none;border:0;color:var(--text);font:inherit;cursor:pointer;padding:0}
 .disttable button:hover{color:var(--accent);text-decoration:underline}
 .disttable tr.active td{background:rgba(56,189,248,.10)}
+.disttable tr.active td:first-child{box-shadow:inset 3px 0 0 var(--accent)}
+.disttable tr.active button,.disttable tr.active td:last-child{color:var(--accent)}
 .regionlist{display:grid;gap:9px}
 .rssbox{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}
 .rssbox a{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;text-decoration:none;border-radius:999px;padding:9px 16px}
@@ -189,6 +194,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   .mapwrap{gap:18px}
   .maplegend{font-size:11.5px;gap:9px}
   #mapNote{margin-top:10px;font-size:13px}
+  .mapctl{align-items:center;gap:10px;min-width:0}
+  .hist{min-width:0;overflow-x:auto;gap:6px;height:auto;min-height:68px;padding:2px 2px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .hist::-webkit-scrollbar{display:none}
+  .hist button{flex:0 0 44px;min-width:44px;min-height:44px;height:64px;padding:4px;border-radius:8px;border:1px solid rgba(34,54,85,.7);background:rgba(255,255,255,.02)}
+  .hist button.sel{border-color:var(--accent);background:rgba(56,189,248,.12)}
   .rssbox{flex-direction:column;align-items:stretch;gap:8px;margin-top:14px}
   .rssbox a{text-align:center;padding:12px 16px}
   .rssbox .count{text-align:center;font-size:13px}
@@ -305,7 +315,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div>
         <h3>Por região</h3>
         <div class="regionlist" id="regionChart" aria-label="Casos por região"></div>
-        <h3 style="margin-top:20px">Por distrito (tabela)</h3>
+        <h3 id="distTableTitle" style="margin-top:20px">Por distrito (ano todo)</h3>
         <table class="disttable" id="distTable" aria-label="Casos por distrito"></table>
         <div class="rssbox"><a href="feed.xml">Subscrever RSS de casos novos</a><span class="count" style="margin:0">Casos novos no teu leitor de feeds.</span></div>
       </div>
@@ -555,32 +565,58 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   const DISTRICTS=['Aveiro','Beja','Braga','Bragança','Castelo Branco','Coimbra','Évora','Faro','Guarda','Leiria','Lisboa','Portalegre','Porto','Santarém','Setúbal','Viana do Castelo','Vila Real','Viseu','Açores','Madeira'];
   const pickDistrict=v=>{activeDistrict=activeDistrict===v?'':v;render();document.getElementById('casos').scrollIntoView({behavior:'smooth'})};
   const clsFor=n=>n===0?'':n===1?'c1':n===2?'c2':n<=4?'c3':n<=6?'c4':'c5';
+  $('distTable').innerHTML='<tr><th>Distrito/região</th><th>Casos</th></tr>'+
+    [...DISTRICTS,'Nacional'].map(name=>`<tr data-district="${esc(name)}"><td><button type="button" data-district="${esc(name)}">${name==='Nacional'?'Nacional / sem distrito':esc(name)}</button></td><td>0</td></tr>`).join('');
+  $('distTable').addEventListener('click',e=>{
+    const b=e.target.closest('button[data-district]');
+    if(b)pickDistrict(b.dataset.district);
+  });
   function paintMap(){
     const upto=incidents.filter(i=>+i.occurredOn.slice(5,7)<=mapUntil);
     const dc={};upto.forEach(i=>dc[i.district||'Nacional']=(dc[i.district||'Nacional']||0)+1);
     document.querySelectorAll('#realMap .dist').forEach(path=>{
       const n=dc[path.dataset.district]||0;
-      path.setAttribute('class','dist '+clsFor(n));
+      const cls=['dist',clsFor(n),activeDistrict&&path.dataset.district===activeDistrict?'active':''].filter(Boolean).join(' ');
+      path.setAttribute('class',cls);
       path.setAttribute('aria-label',`${path.dataset.district}: ${n} casos — clicar para filtrar`);
       path.querySelector('title').textContent=`${path.dataset.district}: ${n} casos`;
     });
-    $('mapPoints').innerHTML=upto.filter(i=>MAP_POINTS[i.id]).map(i=>{
+    const grouped=new Map();
+    upto.filter(i=>MAP_POINTS[i.id]).forEach(i=>{
       const [x,y,label]=MAP_POINTS[i.id];
-      return `<circle cx="${x}" cy="${y}" r="4"><title>${esc(i.entity)} — ${esc(label)}</title></circle>`;
+      const key=`${x},${y}`;
+      if(!grouped.has(key))grouped.set(key,{x,y,label,district:i.district||'Nacional',items:[]});
+      grouped.get(key).items.push(i);
+    });
+    $('mapPoints').innerHTML=[...grouped.values()].map(g=>{
+      const multi=g.items.length>1;
+      const title=multi?`${g.label} (${g.items.length} casos): ${g.items.map(i=>i.entity).join(', ')}`:`${g.items[0].entity} — ${g.label}`;
+      return `<circle cx="${g.x}" cy="${g.y}" r="${multi?5.5:4}"${multi?' class="cluster"':''} data-district="${esc(g.district)}"><title>${esc(title)}</title></circle>`;
     }).join('');
     const nac=dc['Nacional']||0;
     $('mapNote').textContent=`${upto.length} casos ${mapUntil>=12?'em 2026':'acumulados até '+MONTHS[mapUntil-1]}: ${upto.length-nac} localizados por distrito/região, ${nac} de âmbito nacional / sem distrito.`;
     $('mapPeriod').textContent=mapUntil>=12?'A mostrar o ano todo. Clica num mês ou em ▶ para ver a evolução.':`Acumulado até ${MONTHS[mapUntil-1]} de 2026. Clica em dezembro ou ▶/⏸ para continuar.`;
+    $('distTableTitle').textContent=mapUntil>=12?'Por distrito (ano todo)':`Por distrito (acumulado até ${MONTHS_SHORT[mapUntil-1]})`;
     document.querySelectorAll('#mapHist button').forEach(b=>b.classList.toggle('sel',+b.dataset.month===mapUntil));
-    // tabela de distritos (ano todo, vista alternativa acessível)
-    const all=countBy('district');
-    $('distTable').innerHTML='<tr><th>Distrito/região</th><th>Casos</th></tr>'+
-      [...DISTRICTS,'Nacional'].map(name=>`<tr data-district="${esc(name)}"><td><button type="button" data-district="${esc(name)}">${name==='Nacional'?'Nacional / sem distrito':esc(name)}</button></td><td>${all[name]||0}</td></tr>`).join('');
-    document.querySelectorAll('#distTable button').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.district)));
+    const hist=$('mapHist'),selBtn=hist.querySelector('button.sel');
+    if(selBtn&&hist.scrollWidth>hist.clientWidth){
+      const hr=hist.getBoundingClientRect(),br=selBtn.getBoundingClientRect();
+      if(br.left<hr.left)hist.scrollLeft-=hr.left-br.left+8;
+      else if(br.right>hr.right)hist.scrollLeft+=br.right-hr.right+8;
+    }
+    document.querySelectorAll('#distTable tr[data-district]').forEach(tr=>{
+      const name=tr.dataset.district;
+      tr.lastElementChild.textContent=dc[name]||0;
+      tr.classList.toggle('active',!!activeDistrict&&name===activeDistrict);
+    });
   }
   document.querySelectorAll('#realMap .dist').forEach(path=>{
     path.addEventListener('click',()=>pickDistrict(path.dataset.district));
     path.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickDistrict(path.dataset.district)}});
+  });
+  $('mapPoints').addEventListener('click',e=>{
+    const c=e.target.closest('circle[data-district]');
+    if(c)pickDistrict(c.dataset.district);
   });
   // histograma mensal + play (acumulado)
   const byMonthAll={};incidents.forEach(i=>{const m=+i.occurredOn.slice(5,7);byMonthAll[m]=(byMonthAll[m]||0)+1});
