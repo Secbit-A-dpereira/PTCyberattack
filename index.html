@@ -80,6 +80,15 @@ select.active-filter,input.active-filter{border-color:var(--accent);box-shadow:0
 input,select,button.clear{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit}
 button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{border-color:var(--accent)}
 .count{color:var(--muted);margin:12px 2px 0;font-size:14px}
+.controls-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:12px}
+.controls-meta .count{margin:0 2px}
+.filter-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.filter-chips[hidden]{display:none}
+.filter-chip{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:4px 8px 4px 12px;border-radius:999px;border:1px solid rgba(56,189,248,.5);background:rgba(56,189,248,.15);color:var(--text);font:inherit;font-size:12.5px;font-weight:600;line-height:1.3;cursor:pointer;text-align:left;transition:background .15s,border-color .15s}
+.filter-chip:hover{background:rgba(56,189,248,.24);border-color:var(--accent)}
+.filter-chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.filter-chip .chip-x{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;color:#bae6fd;font-size:15px;line-height:1;flex-shrink:0;transition:background .15s,color .15s}
+.filter-chip:hover .chip-x{background:rgba(56,189,248,.22);color:#fff}
 .month-tabs{display:grid;gap:14px}
 .month-group{border:1px solid var(--border);border-radius:var(--radius);background:rgba(16,28,48,.55);overflow:hidden}
 .month-group.open{border-color:rgba(56,189,248,.5)}
@@ -323,7 +332,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
         <div class="field"><label for="type">Tipo de ataque</label><select id="type"><option value="">Todos os tipos</option></select></div>
         <button class="clear" id="clear" type="button">Limpar filtros</button>
       </div>
-      <p class="count" id="count" role="status"></p>
+      <div class="controls-meta">
+        <p class="count" id="count" role="status"></p>
+        <div class="filter-chips" id="activeFilters" role="group" aria-label="Filtros ativos" hidden></div>
+      </div>
     </div>
     <div class="tabs-tools">
       <button type="button" id="openAll">Abrir todos os meses</button>
@@ -379,7 +391,34 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-let incidents=[], activeMonth='', activeDistrict='';
+let incidents=[], activeMonth='', activeDistrict='', activeLocationType='';
+const REGION_DISTRICTS={
+  'Norte':['Braga','Bragança','Porto','Viana do Castelo','Vila Real'],
+  'Centro':['Aveiro','Castelo Branco','Coimbra','Guarda','Leiria','Santarém','Viseu'],
+  'Área Metropolitana de Lisboa':['Lisboa'],
+  'Península de Setúbal':['Setúbal'],
+  'Alentejo':['Beja','Évora','Portalegre'],
+  'Algarve':['Faro'],
+  'Açores':['Açores'],
+  'Madeira':['Madeira'],
+  'Nacional':['Nacional']
+};
+function selectedDistricts(){
+  if(!activeDistrict)return new Set();
+  if(activeLocationType==='region'&&REGION_DISTRICTS[activeDistrict])return new Set(REGION_DISTRICTS[activeDistrict]);
+  if(!activeLocationType&&REGION_DISTRICTS[activeDistrict])return new Set(REGION_DISTRICTS[activeDistrict]);
+  return new Set([activeDistrict]);
+}
+function applyMapSelection(){
+  const activeDists=selectedDistricts();
+  document.querySelectorAll('#realMap .dist[data-district]').forEach(p=>{
+    const on=activeDists.has(p.dataset.district);
+    p.classList.toggle('active',on);
+    p.setAttribute('aria-pressed',String(on));
+  });
+  document.querySelectorAll('#distTable tr[data-district]').forEach(r=>r.classList.toggle('active',activeDists.has(r.dataset.district)));
+  document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.classList.toggle('active',!!activeDistrict&&b.dataset.region===activeDistrict));
+}
 let mapUntil=12, mapTimer=null; // mapa acumulado até ao mês mapUntil (12 = ano todo)
 const MAP_POINTS={"1": [433.4, 211.1, "Guarda"], "4": [260.9, 414.3, "Lisboa"], "6": [378.5, 231.0, "Oliveira do Hospital"], "9": [403.1, 501.6, "Serpa"], "10": [322.1, 120.8, "Santo Tirso"], "12": [328.3, 248.5, "Coimbra"], "13": [308.1, 141.5, "Porto"], "14": [372.4, 605.1, "Faro"], "15": [305.8, 199.4, "Aveiro"], "20": [308.5, 175.0, "Ovar"], "26": [326.7, 98.2, "Braga"], "27": [315.6, 167.5, "Santa Maria da Feira"], "29": [238.9, 405.4, "Sintra"], "33": [348.2, 118.2, "Felgueiras"], "34": [308.1, 141.5, "Porto"], "37": [245.7, 417.0, "Oeiras"], "38": [374.4, 431.8, "Évora"], "39": [346.3, 423.0, "Montemor-o-Novo"], "48": [40.6, 249.8, "Funchal"], "49": [60.0, 57.1, "Angra do Heroísmo"], "51": [243.5, 390.3, "Mafra"], "58": [84.7, 57.1, "Angra do Heroísmo"], "61": [351.3, 520.5, "Aljustrel"], "69": [291.8, 299.9, "Leiria"], "70": [408.6, 447.6, "Reguengos de Monsaraz"], "71": [419.7, 408.1, "Vila Viçosa"], "72": [339.1, 109.7, "Guimarães"], "75": [284.3, 436.5, "Setúbal"], "76": [260.9, 414.3, "Lisboa"], "80": [291.8, 299.9, "Leiria"], "81": [263.1, 412.0, "Lisboa"], "82": [77.2, 219.0, "Porto Santo"], "84": [325.1, 206.7, "Águeda"], "88": [260.9, 414.3, "Lisboa"], "89": [330.6, 579.0, "São Marcos da Serra"], "90": [308.1, 141.5, "Porto"]};
 let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
@@ -415,19 +454,36 @@ function card(i){
 }
 
 function render(focusKey){
-  const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
+  const qRaw=$('q').value.trim(),q=qRaw.toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
   const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
-      &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)&&(!activeDistrict||(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict)
+      &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)
+      &&(!activeDistrict||(activeLocationType==='region'?(i.region||'Nacional')===activeDistrict:activeLocationType==='district'?(i.district||'Nacional')===activeDistrict:(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict))
       &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
     .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
-  const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
-  $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
+  const chips=[];
+  if(qRaw)chips.push({key:'q',label:`Pesquisa: “${qRaw}”`});
+  if(sec)chips.push({key:'sector',label:`Setor: ${sec}`});
+  if(st)chips.push({key:'status',label:`Estado: ${st==='confirmado'?'Confirmados':'Por confirmar'}`});
+  if(ty)chips.push({key:'type',label:`Tipo de ataque: ${ty}`});
+  if(activeMonth)chips.push({key:'month',label:`Mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`});
+  if(activeDistrict){
+    const locPrefix=activeLocationType==='region'?'Região':'Distrito';
+    const locVal=activeLocationType==='district'&&activeDistrict==='Nacional'?'Nacional / sem distrito':activeDistrict;
+    chips.push({key:'location',label:`${locPrefix}: ${locVal}`});
+  }
+  $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(chips.length?'':' · sem filtros');
+  const chipBar=$('activeFilters');
+  if(chips.length){
+    chipBar.hidden=false;
+    chipBar.innerHTML=chips.map(c=>`<button type="button" class="filter-chip" data-filter="${c.key}" aria-label="Remover filtro: ${esc(c.label)}"><span>${esc(c.label)}</span><span class="chip-x" aria-hidden="true">×</span></button>`).join('');
+  }else{
+    chipBar.hidden=true;
+    chipBar.innerHTML='';
+  }
   [['q',q],['sector',sec],['status',st],['type',ty]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
   document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
-  document.querySelectorAll('#realMap .dist[data-district]').forEach(b=>b.classList.toggle('active',b.dataset.district===activeDistrict&&!!activeDistrict));
-  document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.region===activeDistrict&&!!activeDistrict));
-  document.querySelectorAll('#distTable tr[data-district]').forEach(r=>r.classList.toggle('active',r.dataset.district===activeDistrict&&!!activeDistrict));
+  applyMapSelection();
   // Mudança de filtros repõe o estado das abas: sem filtros abre só o último mês;
   // com pesquisa/filtros abre todos os meses com resultados, para nada ficar escondido.
   const sig=JSON.stringify([q,sec,st,ty,activeMonth,activeDistrict]);
@@ -512,6 +568,11 @@ function aiRefresh(){const t=document.getElementById('aiPrompt');if(t)t.value=ai
 
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   incidents=d.incidents||[];
+  incidents.forEach(i=>{
+    const reg=i.region||'Nacional',dist=i.district||'Nacional';
+    if(!REGION_DISTRICTS[reg])REGION_DISTRICTS[reg]=[];
+    if(!REGION_DISTRICTS[reg].includes(dist))REGION_DISTRICTS[reg].push(dist);
+  });
   buildCaseSlugs();
   const confirmed=incidents.filter(i=>i.status==='confirmado').length;
   $('total').textContent=incidents.length;
@@ -553,7 +614,12 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
 
   const regions=countBy('region');
   const DISTRICTS=['Aveiro','Beja','Braga','Bragança','Castelo Branco','Coimbra','Évora','Faro','Guarda','Leiria','Lisboa','Portalegre','Porto','Santarém','Setúbal','Viana do Castelo','Vila Real','Viseu','Açores','Madeira'];
-  const pickDistrict=v=>{activeDistrict=activeDistrict===v?'':v;render();document.getElementById('casos').scrollIntoView({behavior:'smooth'})};
+  const pickLocation=(v,type)=>{
+    if(activeDistrict===v){activeDistrict='';activeLocationType=''}
+    else{activeDistrict=v;activeLocationType=type}
+    render();
+    document.getElementById('casos').scrollIntoView({behavior:'smooth'});
+  };
   const clsFor=n=>n===0?'':n===1?'c1':n===2?'c2':n<=4?'c3':n<=6?'c4':'c5';
   function paintMap(){
     const upto=incidents.filter(i=>+i.occurredOn.slice(5,7)<=mapUntil);
@@ -576,11 +642,12 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     const all=countBy('district');
     $('distTable').innerHTML='<tr><th>Distrito/região</th><th>Casos</th></tr>'+
       [...DISTRICTS,'Nacional'].map(name=>`<tr data-district="${esc(name)}"><td><button type="button" data-district="${esc(name)}">${name==='Nacional'?'Nacional / sem distrito':esc(name)}</button></td><td>${all[name]||0}</td></tr>`).join('');
-    document.querySelectorAll('#distTable button').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.district)));
+    document.querySelectorAll('#distTable button').forEach(b=>b.addEventListener('click',()=>pickLocation(b.dataset.district,'district')));
+    applyMapSelection();
   }
   document.querySelectorAll('#realMap .dist').forEach(path=>{
-    path.addEventListener('click',()=>pickDistrict(path.dataset.district));
-    path.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickDistrict(path.dataset.district)}});
+    path.addEventListener('click',()=>pickLocation(path.dataset.district,'district'));
+    path.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickLocation(path.dataset.district,'district')}});
   });
   // histograma mensal + play (acumulado)
   const byMonthAll={};incidents.forEach(i=>{const m=+i.occurredOn.slice(5,7);byMonthAll[m]=(byMonthAll[m]||0)+1});
@@ -602,7 +669,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   $('regionChart').innerHTML=regionRows.map(([r,n])=>{
     return `<button type="button" class="bar-row" data-region="${esc(r)}" title="Filtrar por ${esc(r)}"><span>${esc(r)}</span><span class="bar"><i style="width:${n/maxR*100}%"></i></span><b>${n}</b></button>`;
   }).join('');
-  document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.region)));
+  document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.addEventListener('click',()=>pickLocation(b.dataset.region,'region')));
   paintMap();
 
   fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
@@ -615,7 +682,23 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   });
   $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
-  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
+  $('activeFilters').addEventListener('click',e=>{
+    const btn=e.target.closest('.filter-chip');if(!btn)return;
+    const allChips=[...$('activeFilters').querySelectorAll('.filter-chip')];
+    const idx=allChips.indexOf(btn);
+    const key=btn.dataset.filter;
+    if(key==='q')$('q').value='';
+    else if(key==='sector')$('sector').value='';
+    else if(key==='status')$('status').value='';
+    else if(key==='type')$('type').value='';
+    else if(key==='month')activeMonth='';
+    else if(key==='location'){activeDistrict='';activeLocationType=''}
+    render();
+    const remaining=[...$('activeFilters').querySelectorAll('.filter-chip')];
+    const next=remaining[idx]||remaining[idx-1]||$('clear');
+    if(next)next.focus();
+  });
+  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';activeLocationType='';render()});
   render();
 }).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
