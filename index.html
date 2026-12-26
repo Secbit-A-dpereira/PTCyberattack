@@ -405,11 +405,13 @@ function buildCaseSlugs(){caseSlugs={};const used=new Set();
 const caseUrl=i=>`caso/${caseSlugs[i.id]||slugify(i.entity)}.html`;
 function card(i){
   const ok=i.status==='confirmado';
+  const dateShort=i.dateShort||`${i.dateLabel} 2026`;
+  const srcPrefix=i.sourcePrefix||'Fonte:';
   return `<article class="card${ok?'':' unconfirmed'}">
-    <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.district||'Nacional')}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
+    <div class="meta"><span class="tag">${esc(dateShort)}</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.district||'Nacional')}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
     <h4><a href="${caseUrl(i)}">${esc(i.entity)}</a></h4><p>${esc(i.summary)}</p>
     <div class="cardlinks"><a class="case-link" href="${caseUrl(i)}">Ver caso →</a>
-    ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}</div>
+    ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(srcPrefix)} ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(srcPrefix)} ${esc(i.sourceName)}</span>`}</div>
     ${baseBlock(i)}
   </article>`;
 }
@@ -531,7 +533,9 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
 
   const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
   if(latest){const el=$('latest');el.hidden=false;
-    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
+    const latestDate=latest.dateShort||`${latest.dateLabel} 2026`;
+    const latestPrefix=latest.sourcePrefix||'Fonte:';
+    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latestDate)}</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(latestPrefix)} ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
 
   const maxS=Math.max(...Object.values(sectors));
   $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');

@@ -39,13 +39,16 @@ ACTORS = [
 
 # tipo de fonte por nome (substring, minúsculas)
 SOURCE_TYPES = [
-    ("monitor de ransomware", ["socradar", "ransomware.live", "dexpose", "offcept",
-                               "zone-h", "threatmap", "siberpol", "grayscaleinsight"]),
-    ("fórum/venda de dados", ["leak.pt", "have i been pwned"]),
+    ("arquivo de defacement", ["zone-h", "offcept"]),
+    ("monitor de ransomware", ["socradar", "ransomware.live", "dexpose",
+                               "threatmap", "siberpol", "grayscaleinsight"]),
+    ("serviço de verificação de fugas", ["have i been pwned"]),
+    ("fórum/venda de dados", ["fórum", "forum", "breachforums", "dark web"]),
     ("comunicado da entidade", ["comunicado", "post-mortem", "aviso oficial"]),
     ("imprensa especializada", ["tugatech", "pplware", "cibersegurança.pt",
                                 "ciberseguranca.pt", "ctrlshift", "itjobs", "techbit",
-                                "dupin", "crime", "ca notícias", "matt", "compara"]),
+                                "dupin", "crime", "ca notícias", "matt", "compara",
+                                "leak.pt"]),
     ("imprensa local", ["diário de leiria", "diário as beiras", "voz da planície",
                         "braga tv", "felgueiras magazine", "terra ruiva",
                         "notícias de águeda"]),
@@ -56,6 +59,18 @@ SOURCE_TYPES = [
                            "executive digest", "lusa"]),
 ]
 
+SOURCE_PREFIX = {
+    "imprensa nacional": "Notícia:",
+    "imprensa especializada": "Notícia:",
+    "imprensa local": "Notícia:",
+    "comunicado da entidade": "Comunicado:",
+    "autoridade": "Autoridade:",
+    "monitor de ransomware": "Monitor:",
+    "arquivo de defacement": "Arquivo:",
+    "serviço de verificação de fugas": "Registo:",
+    "fórum/venda de dados": "Registo:",
+}
+
 # fontes adicionais curadas (sem URL quando só há declarações registadas no resumo)
 EXTRA_SOURCES = {
     73: [{"name": "Fidelidade (declarações registadas a 24 dez)", "url": None,
@@ -63,7 +78,7 @@ EXTRA_SOURCES = {
     53: [{"name": "moey! (declarações registadas)", "url": None,
           "type": "comunicado da entidade", "position": "contradiz"}],
     3: [{"name": "Have I Been Pwned", "url": None,
-         "type": "fórum/venda de dados", "position": "corrobora"}],
+         "type": "serviço de verificação de fugas", "position": "corrobora"}],
 }
 
 # timelines ricas curadas — só datas/factos já nos resumos
@@ -193,22 +208,86 @@ def source_type(name, entity):
     return "imprensa nacional"
 
 
+def source_position(status, src_type):
+    if status == "por_confirmar":
+        return "neutro"
+    return "corrobora"
+
+
+def source_prefix_of(c):
+    sources = c.get("sources") or []
+    if not sources:
+        return "Fonte:"
+    return SOURCE_PREFIX.get(sources[0].get("type"), "Fonte:")
+
+
+def parse_date_label(c):
+    label = c["dateLabel"].strip()
+    year = c["occurredOn"][:4]
+    m = re.match(r"^(.+?)\s*\(([^()]+)\)\s*$", label)
+    if m:
+        base, note = m.group(1).strip(), m.group(2).strip()
+        short = f"{base} {year} · {note}" if year not in base else f"{base} · {note}"
+        return note, short
+    short = f"{label} {year}" if year not in label else label
+    return None, short
+
+
 def sources_of(c):
     out = []
     # sourceName pode juntar duas fontes com " / "
     names = [n.strip() for n in re.split(r"\s+/\s+", c["sourceName"]) if n.strip()]
     for i, name in enumerate(names):
+        typ = source_type(name, c["entity"])
         out.append({"name": name,
                     "url": c.get("sourceUrl") if i == 0 else None,
-                    "type": source_type(name, c["entity"]),
-                    "position": "corrobora"})
-    out.extend(EXTRA_SOURCES.get(c["id"], []))
+                    "type": typ,
+                    "position": source_position(c["status"], typ)})
+    for extra in EXTRA_SOURCES.get(c["id"], []):
+        out.append(dict(extra))
     return out
 
 
+def reconcile_sources(c):
+    derived = sources_of(c)
+    existing = c.get("sources") or []
+    if not existing:
+        return derived
+    existing_by_name = {s["name"].strip().lower(): s for s in existing if s.get("name")}
+    seen = set()
+    merged = []
+    for s in derived:
+        key = s["name"].strip().lower()
+        seen.add(key)
+        prev = existing_by_name.get(key)
+        if prev:
+            if not s.get("url") and prev.get("url"):
+                s["url"] = prev["url"]
+            if prev.get("position") == "contradiz":
+                s["position"] = "contradiz"
+        merged.append(s)
+    for prev in existing:
+        name = (prev.get("name") or "").strip()
+        key = name.lower()
+        if not key or key in seen:
+            continue
+        typ = source_type(name, c["entity"])
+        pos = prev.get("position")
+        if pos != "contradiz":
+            pos = source_position(c["status"], typ)
+        merged.append({
+            "name": name,
+            "url": prev.get("url"),
+            "type": typ,
+            "position": pos,
+        })
+    return merged
+
+
 def minimal_timeline(c):
+    date_short = c.get("dateShort") or parse_date_label(c)[1]
     steps = [{"date": c["occurredOn"],
-              "text": f"{c['attackType']} — {c['entity']} ({c['dateLabel']} 2026)."}]
+              "text": f"{c['attackType']} — {c['entity']} ({date_short})."}]
     disc = c.get("disclosedOn")
     if disc:
         steps.append({"date": disc, "text": "Caso divulgado/confirmado publicamente."})
@@ -223,12 +302,22 @@ def enrich(c):
     if "disclosedOn" not in c:
         c["disclosedOn"] = disclosed_of(c)
     c.setdefault("updatedOn", UPDATED.get(c["id"], c.get("disclosedOn") or c["occurredOn"]))
-    c.setdefault("sources", sources_of(c))
+    date_note, date_short = parse_date_label(c)
+    c["dateNote"] = date_note
+    c["dateShort"] = date_short
+    c["sources"] = reconcile_sources(c)
+    c["sourcePrefix"] = source_prefix_of(c)
     if "timeline" not in c:
         if c["id"] in TIMELINES:
             c["timeline"] = [{"date": d, "text": t} for d, t in TIMELINES[c["id"]]]
         else:
             c["timeline"] = minimal_timeline(c)
+    else:
+        old_text = f"{c['attackType']} — {c['entity']} ({c['dateLabel']} {c['occurredOn'][:4]})."
+        new_text = f"{c['attackType']} — {c['entity']} ({date_short})."
+        for step in c["timeline"]:
+            if step.get("text") == old_text:
+                step["text"] = new_text
     return c
 
 
