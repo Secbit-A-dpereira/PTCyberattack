@@ -10,6 +10,7 @@ A mesma regra de slug está replicada no JavaScript do index.html
 Uso: python3 gerar-paginas-caso.py
 """
 import html
+from html.parser import HTMLParser
 import json
 import re
 import unicodedata
@@ -19,6 +20,78 @@ BASE_DIR = Path(__file__).resolve().parent
 SITE = "https://secbit-a-dpereira.github.io/PTCyberattack"
 MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho",
           "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
+NAV_ITEMS = (
+    ("#numeros", "Números"),
+    ("#setores", "Setores"),
+    ("#mapa", "Mapa"),
+    ("#casos", "Casos"),
+    ("#sinais", "Sinais da comunidade"),
+    ("#metodologia", "Metodologia"),
+    ("feed.xml", "RSS"),
+    ("data.json", "Dados (JSON)"),
+)
+
+
+class _NavLinksParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self._in_navlinks = False
+        self._div_depth = 0
+        self._current_href = None
+        self._text_parts = []
+        self.links = []
+
+    def handle_starttag(self, tag: str, attrs) -> None:
+        attr_map = dict(attrs)
+        if not self._in_navlinks and tag == "div":
+            classes = (attr_map.get("class") or "").split()
+            if "navlinks" in classes:
+                self._in_navlinks = True
+                self._div_depth = 1
+                return
+        if self._in_navlinks:
+            if tag == "div":
+                self._div_depth += 1
+            elif tag == "a":
+                self._current_href = attr_map.get("href", "")
+                self._text_parts = []
+
+    def handle_data(self, data: str) -> None:
+        if self._in_navlinks and self._current_href is not None:
+            self._text_parts.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if not self._in_navlinks:
+            return
+        if tag == "a" and self._current_href is not None:
+            label = " ".join("".join(self._text_parts).split())
+            self.links.append((self._current_href, label))
+            self._current_href = None
+            self._text_parts = []
+        elif tag == "div":
+            self._div_depth -= 1
+            if self._div_depth == 0:
+                self._in_navlinks = False
+
+
+def render_navlinks(prefix: str = "") -> str:
+    links = "".join(
+        f'<a href="{esc(prefix + href)}">{esc(label)}</a>'
+        for href, label in NAV_ITEMS
+    )
+    return f'<div class="navlinks">{links}</div>'
+
+
+def verify_index_nav_sync(index_path: Path = BASE_DIR / "index.html") -> None:
+    parser = _NavLinksParser()
+    parser.feed(index_path.read_text(encoding="utf-8"))
+    actual = tuple(parser.links)
+    if actual != NAV_ITEMS:
+        raise SystemExit(
+            "Navegação fora de sincronia entre index.html e gerar-paginas-caso.py (NAV_ITEMS).\n"
+            f"  Esperado: {list(NAV_ITEMS)}\n"
+            f"  Encontrado em {index_path.name}: {list(actual)}"
+        )
 
 
 def slugify(name: str) -> str:
@@ -62,9 +135,9 @@ CSS = """
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55;overflow-x:clip}
 a{color:var(--accent)}a:hover{text-decoration:underline}
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0;flex-wrap:wrap}
 .logo{font-weight:900;letter-spacing:-.02em;font-size:22px;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks a:hover{color:var(--text)}
+.navlinks{display:flex;gap:8px 11px;flex-wrap:wrap}.navlinks a{color:var(--muted);text-decoration:none;font-size:13.5px;white-space:nowrap}.navlinks a:hover{color:var(--text)}
 .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--accent);font-weight:800}
 h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:12px 0 14px;overflow-wrap:break-word}
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 18px}
@@ -103,7 +176,7 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-@media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
+@media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 8px}.navlinks{flex-wrap:wrap;gap:6px 16px;width:100%}.navlinks a{font-size:13.5px;line-height:1.3;padding:4px 0;white-space:nowrap}}
 """.strip()
 
 
@@ -252,7 +325,7 @@ def case_page(c, cases) -> str:
 <header class="wrap">
   <nav>
     <a class="logo" href="../">PT<span>Cyberattack</span></a>
-    <div class="navlinks"><a href="../#casos">Casos</a><a href="../#setores">Setores</a><a href="../#mapa">Mapa</a><a href="../#metodologia">Metodologia</a><a href="../feed.xml">RSS</a></div>
+    {render_navlinks("../")}
   </nav>
 </header>
 <main class="wrap">
@@ -289,6 +362,7 @@ def case_page(c, cases) -> str:
 
 
 def main() -> None:
+    verify_index_nav_sync()
     data = json.loads((BASE_DIR / "data.json").read_text(encoding="utf-8"))
     cases = assign_slugs(data["incidents"])
     out = BASE_DIR / "caso"
