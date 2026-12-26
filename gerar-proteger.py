@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Gera proteger.html — guia "Como proteger" por setor do PTCyberattack.
+"""Gera proteger.html — guia genérico "Como proteger" do PTCyberattack.
 
-Lê data.json (mesma pasta), calcula todos os números a partir dos casos
-registados e escreve a página companheira do registo. As checklists por
-setor são texto curado neste script; os números, exemplos e ligações para
-caso/<slug>.html são gerados dos dados, para a rotina diária poder
-regenerar a página quando a contagem mudar.
+Conteúdo prático e genérico por tipo de organização e por ameaça, nascido
+da observação dos ataques em Portugal, mas sem casos, entidades, exemplos
+nem contagens: não lê data.json nem depende do registo. A página é própria
+(proteger.html) e os links a partir da página principal abrem na mesma aba.
 
 Uso: python3 gerar-proteger.py
 """
@@ -53,7 +52,7 @@ def long_date(iso: str) -> str:
 # checklist prática). Os números são injetados na geração.
 SECTORS = {
     "Autarquias": {
-        "leitura": "Câmaras e juntas de freguesia são o alvo mais frequente do registo. "
+        "leitura": "Câmaras e juntas de freguesia são um alvo frequente. "
                    "O padrão dominante não é sofisticado: sites públicos alterados "
                    "(defacement), muitas vezes através de plataformas partilhadas por "
                    "dezenas de juntas, e contas de email tomadas para esquemas de fraude. "
@@ -69,9 +68,7 @@ SECTORS = {
         ],
     },
     "Administração pública": {
-        "leitura": "Ministérios, institutos e forças de segurança concentram o segundo maior "
-                   "número de casos. Predominam sites públicos alterados em massa e alegadas "
-                   "fugas de dados de cidadãos. O impacto é duplo: o serviço pára e a "
+        "leitura": "Ministérios, institutos e forças de segurança gerem serviços e dados de cidadãos. Os riscos típicos são sites públicos alterados e fugas de dados. O impacto é duplo: o serviço pára e a "
                    "confiança no Estado fica em causa.",
         "checklist": [
             "Inventário vivo de todos os sites e subdomínios públicos — o que não está inventariado não é atualizado nem vigiado.",
@@ -142,9 +139,7 @@ SECTORS = {
         ],
     },
     "Água e energia": {
-        "leitura": "Entidades de água e energia são infraestrutura essencial: todos os casos "
-                   "deste setor no registo estão confirmados, vários por intrusão e alguns "
-                   "através de fornecedores. O risco não é só dados — é a continuidade de um serviço básico.",
+        "leitura": "Entidades de água e energia são infraestrutura essencial, expostas a intrusões diretas e através de fornecedores. O risco não é só dados — é a continuidade de um serviço básico.",
         "checklist": [
             "Separação rigorosa entre rede corporativa (email, gestão) e sistemas de operação/controlo.",
             "Acesso remoto de fornecedores e técnicos sempre com MFA, registo e prazo de validade.",
@@ -156,9 +151,7 @@ SECTORS = {
         ],
     },
     "Indústria e construção": {
-        "leitura": "Na indústria, o registo é quase só ransomware: grupos que roubam dados, "
-                   "cifram sistemas e ameaçam publicar. Muitas empresas só aparecem quando o "
-                   "grupo reivindica — o silêncio não significa ausência de ataque.",
+        "leitura": "Na indústria, o ransomware é a ameaça dominante: grupos que roubam dados, cifram sistemas e ameaçam publicar. Muitas empresas só se conhecem quando o grupo reivindica — o silêncio não significa ausência de ataque.",
         "checklist": [
             "Backups offline/imutáveis, testados com reposição real — é a diferença entre parar dias ou semanas.",
             "MFA em VPN, email e acessos remotos de manutenção; desligar acessos remotos que já não são usados.",
@@ -170,9 +163,7 @@ SECTORS = {
         ],
     },
     "Transportes e logística": {
-        "leitura": "Transportes e logística juntam dados de passageiros e clientes, sistemas "
-                   "operacionais e muitos fornecedores. Os casos vão de ransomware a fugas "
-                   "através de parceiros de reservas e entregas.",
+        "leitura": "Transportes e logística juntam dados de passageiros e clientes, sistemas operacionais e muitos fornecedores. Os riscos vão do ransomware a fugas através de parceiros de reservas e entregas.",
         "checklist": [
             "MFA e acessos revistos em sistemas de reservas, bilhética e gestão de frotas.",
             "Fornecedores com dados de clientes mapeados e contratualmente obrigados a notificar incidentes.",
@@ -183,9 +174,7 @@ SECTORS = {
         ],
     },
     "Saúde": {
-        "leitura": "Na saúde, os dados são dos mais sensíveis que existem e os sistemas não "
-                   "podem parar. O registo junta acessos indevidos a dados de utentes e "
-                   "ransomware em instituições de saúde e farmácias.",
+        "leitura": "Na saúde, os dados são dos mais sensíveis que existem e os sistemas não podem parar. Os riscos típicos são acessos indevidos a dados de utentes e ransomware em instituições de saúde e farmácias.",
         "checklist": [
             "Acesso a dados clínicos pelo mínimo necessário, com registo de consultas e revisão de acessos anómalos.",
             "MFA para profissionais e acessos remotos; contas partilhadas eliminadas.",
@@ -250,92 +239,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 
 def main() -> None:
-    data = json.loads((BASE_DIR / "data.json").read_text(encoding="utf-8"))
-    cases = assign_slugs(data["incidents"])
-    total = len(cases)
-    confirmed = sum(c["status"] == "confirmado" for c in cases)
-    unconfirmed = total - confirmed
-    by_month = Counter(c["occurredOn"][:7] for c in cases)
-    latest_month = max(by_month)
-    latest_label = f"{MONTHS[int(latest_month[5:7]) - 1]} de {latest_month[:4]}"
-    by_sector = Counter(c["sector"] for c in cases)
-    top_sectors = by_sector.most_common(2)
-
-    ransomware = sum("ransomware" in c["attackType"].lower() for c in cases)
-    defacement = sum(bool(c.get("defacement")) for c in cases)
-    supplier = sum(any(k in c["attackType"].lower() for k in
-                       ("fornecedor", "cadeia de fornecimento", "plataforma externa"))
-                   for c in cases)
-    credentials = sum(c["attackType"] in (
-        "Email comprometido", "Conta de rede social tomada",
-        "Autenticação não autorizada", "Acesso não autorizado") for c in cases)
-    exposure_confirmed = sum(c["dataExposure"]["status"] == "confirmado" for c in cases)
-    exposure_alleged = sum(c["dataExposure"]["status"] == "alegado" for c in cases)
-
-    sector_cases = defaultdict(list)
-    for c in cases:
-        sector_cases[c["sector"]].append(c)
-
-    ordered = [s for s, _ in by_sector.most_common() if s in SECTORS]
-
-    toc = "".join(
-        f'<a href="#{slugify(s)}">{esc(s)} ({by_sector[s]})</a>' for s in ordered)
-
+    ordered = list(SECTORS)
+    toc = "".join(f'<a href="#{slugify(x)}">{esc(x)}</a>' for x in ordered)
     sector_html = []
     for sector in ordered:
-        scases = sorted(sector_cases[sector], key=lambda c: c["occurredOn"], reverse=True)
-        n = len(scases)
-        n_conf = sum(c["status"] == "confirmado" for c in scases)
-        types = Counter(c["attackType"] for c in scases).most_common(3)
-        type_tags = "".join(
-            f'<span class="tag">{esc(t)}: <b>{k}</b></span>' for t, k in types)
-        examples = []
-        for c in scases[:3]:
-            status = ('<span class="status-ok">confirmado</span>'
-                      if c["status"] == "confirmado"
-                      else '<span class="status-warn">por confirmar</span>')
-            examples.append(
-                f'<li><a href="caso/{c["_slug"]}.html">{esc(c["entity"])}</a> — '
-                f'{esc(c["attackType"].lower())}, {long_date(c["occurredOn"])}, {status}</li>')
-        checklist = "".join(f"<li>{esc(item)}</li>" for item in SECTORS[sector]["checklist"])
+        checklist = "".join(f"<li>{esc(i)}</li>" for i in SECTORS[sector]["checklist"])
         sector_html.append(f"""
     <article class="panel" id="{slugify(sector)}">
       <h3>{esc(sector)}</h3>
-      <div class="meta"><span class="tag"><b>{n}</b> casos no registo</span><span class="tag"><b>{n_conf}</b> confirmados</span>{type_tags}</div>
       <p>{esc(SECTORS[sector]["leitura"])}</p>
       <ul class="check">{checklist}</ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul>{''.join(examples)}</ul></div>
     </article>""")
-
-    cncs = data.get("resumo", {}).get("cncs", {})
-    cncs_n = f"{cncs.get('incidentes', 0):,}".replace(",", " ")
-    cncs_ate = long_date(cncs["ate"]) if cncs.get("ate") else ""
-    updated = data.get("updatedAt", "")[:10]
-    updated_label = long_date(updated) if updated else ""
-
     page = f"""<!DOCTYPE html>
 <html lang="pt">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Como proteger — guia por setor · PTCyberattack</title>
-<meta name="description" content="O que os {total} ciberataques a entidades portuguesas em 2026 ensinam, setor a setor, e a checklist prática de proteção para cada um. Por Daniel Pereira.">
+<title>Como proteger — guia prático por tipo de organização · PTCyberattack</title>
+<meta name="description" content="Guia prático e genérico de proteção contra ciberataques: ameaças mais comuns, checklists por tipo de organização e o que fazer se fores atacado. Por Daniel Pereira.">
 <meta name="author" content="Daniel Pereira">
 <link rel="canonical" href="{SITE}/proteger.html">
 <link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="Como proteger — o que {total} ciberataques em Portugal ensinam, setor a setor">
-<meta property="og:description" content="Checklists práticas de proteção para autarquias, administração pública, retalho, banca, educação, saúde e mais, derivadas dos casos reais de 2026. Por Daniel Pereira.">
+<meta property="og:title" content="Como proteger — guia prático contra ciberataques">
+<meta property="og:description" content="Checklists práticas de proteção para autarquias, administração pública, retalho, banca, educação, saúde e mais. Por Daniel Pereira.">
 <meta property="og:url" content="{SITE}/proteger.html">
 <meta property="og:image" content="{SITE}/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — {total} casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — guia Como proteger">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Como proteger — guia por setor · PTCyberattack">
-<meta name="twitter:description" content="O que os ciberataques de 2026 em Portugal ensinam e como cada setor se protege. Por Daniel Pereira.">
+<meta name="twitter:title" content="Como proteger — guia prático · PTCyberattack">
+<meta name="twitter:description" content="Como cada tipo de organização se protege dos ciberataques mais comuns. Por Daniel Pereira.">
 <meta name="twitter:image" content="{SITE}/og-image.png">
 <style>{CSS}</style>
 </head>
@@ -343,38 +280,33 @@ def main() -> None:
 <header class="wrap">
   <nav>
     <a class="logo" href="./">PT<span>Cyberattack</span></a>
-    <div class="navlinks"><a href="./">Registo de casos</a><a href="#padrao">O padrão que se repete</a><a href="#setores">Setores</a><a href="#checklist">Checklist universal</a><a href="feed.xml">RSS</a><a href="data.json">Dados (JSON)</a></div>
+    <div class="navlinks"><a href="./">Registo de casos</a><a href="#ameacas">Ameaças comuns</a><a href="#setores">Por tipo de organização</a><a href="#checklist">Checklist universal</a><a href="feed.xml">RSS</a></div>
   </nav>
   <div class="hero">
-    <div class="eyebrow">Guia prático · Portugal · 2026</div>
+    <div class="eyebrow">Guia prático · Portugal</div>
     <h1>Como <span class="grad">proteger</span> a tua entidade</h1>
-    <p class="lede">O registo PTCyberattack conta {total} ciberataques a entidades portuguesas tornados públicos em 2026 — {confirmed} confirmados e {unconfirmed} por confirmar, com {by_month[latest_month]} só em {latest_label}. Os setores mais atingidos são {esc(top_sectors[0][0].lower())} ({top_sectors[0][1]} casos) e {esc(top_sectors[1][0].lower())} ({top_sectors[1][1]}). Este guia transforma esses casos em proteção prática, setor a setor, em linguagem simples.</p>
-    <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span>Dados do registo atualizados a {updated_label} · <a href="./">ver o registo completo</a></span></div></div>
-    <div class="stats">
-      <div class="stat accent"><b>{total}</b><span>casos públicos em 2026</span><small>{confirmed} confirmados · {unconfirmed} por confirmar</small></div>
-      <div class="stat warn"><b>{by_month[latest_month]}</b><span>só em {latest_label}</span><small>o mês mais pesado do registo</small></div>
-      <div class="stat"><b>{ransomware}</b><span>casos de ransomware</span><small>roubo de dados + cifra + ameaça de publicar</small></div>
-      <div class="stat ok"><b>{supplier}</b><span>via fornecedor</span><small>o ataque entrou por um parceiro</small></div>
-    </div>
+    <p class="lede">Este guia nasce da observação dos ciberataques em Portugal, mas é genérico: não trata de casos nem de entidades concretas. Explica, em linguagem simples, as ameaças mais comuns e o que cada tipo de organização pode fazer — a maioria das medidas é barata e está ao alcance de equipas pequenas.</p>
+    <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span><a href="./">Ver o registo de casos do PTCyberattack</a></span></div></div>
     <div class="toc">{toc}</div>
   </div>
 </header>
 <main class="wrap">
-  <section id="padrao">
-    <h2 class="sec">O padrão que se repete</h2>
-    <p class="secsub">Quatro formas de ataque explicam a maior parte do registo. Na maioria dos casos públicos conhece-se o impacto, não a porta de entrada — mas a defesa correspondente é conhecida e, em grande parte, barata.</p>
+  <section id="ameacas">
+    <h2 class="sec">As ameaças mais comuns</h2>
+    <p class="secsub">Cinco formas de ataque explicam a maior parte do dano. Na maioria dos incidentes conhece-se o impacto, não a porta de entrada — mas a defesa correspondente é conhecida.</p>
     <div class="grid2">
-      <div class="panel"><div class="num">{ransomware}</div><h3>Ransomware com dupla extorsão</h3><p>Roubam os dados primeiro, cifram os sistemas depois e ameaçam publicar. <b>Defesa:</b> backups offline/imutáveis testados com reposição real, MFA em acessos remotos e segmentação da rede. Sem backups testados, a negociação é feita de joelhos.</p></div>
-      <div class="panel"><div class="num">{defacement}</div><h3>Sites públicos alterados</h3><p>Defacement em massa de sites de autarquias e organismos públicos, muitas vezes por plataformas partilhadas mal mantidas. <b>Defesa:</b> inventário de sites e subdomínios, atualizações com prazo e responsável nomeado, monitorização de alterações.</p></div>
-      <div class="panel"><div class="num">{supplier}</div><h3>Ataque via fornecedor</h3><p>Plataformas de reservas, avaliações, ensino, comércio ou gestão comercial concentram dados de muitas entidades — uma queda, muitas vítimas. <b>Defesa:</b> mapear fornecedores com dados teus, cláusulas de segurança e notificação rápida, minimizar os dados partilhados.</p></div>
-      <div class="panel"><div class="num">{credentials}</div><h3>Credenciais e contas tomadas</h3><p>Emails de juntas e empresas tomados para fraude, contas de redes sociais roubadas, autenticações antigas reutilizadas. <b>Defesa:</b> MFA em tudo, palavras-passe únicas com gestor, revisão de acessos quando as pessoas mudam de funções.</p></div>
+      <div class="panel"><h3>Ransomware com dupla extorsão</h3><p>Roubam os dados primeiro, cifram os sistemas depois e ameaçam publicar. <b>Defesa:</b> backups offline/imutáveis testados com reposição real, MFA em acessos remotos e segmentação da rede. Sem backups testados, a negociação é feita de joelhos.</p></div>
+      <div class="panel"><h3>Fuga de dados</h3><p>Dados pessoais, financeiros ou credenciais copiados e vendidos ou publicados. <b>Defesa:</b> guardar menos dados, durante menos tempo, com acesso restrito e registo de consultas — o que não existe não vaza, e o que está segmentado vaza menos.</p></div>
+      <div class="panel"><h3>Sites públicos alterados</h3><p>Defacement de sites de autarquias e organismos públicos, muitas vezes por plataformas partilhadas mal mantidas. <b>Defesa:</b> inventário de sites e subdomínios, atualizações com prazo e responsável nomeado, monitorização de alterações.</p></div>
+      <div class="panel"><h3>Ataque via fornecedor</h3><p>Plataformas de reservas, avaliações, ensino, comércio ou gestão comercial concentram dados de muitas entidades — uma queda, muitas vítimas. <b>Defesa:</b> mapear fornecedores com dados teus, cláusulas de segurança e notificação rápida, minimizar os dados partilhados.</p></div>
+      <div class="panel"><h3>Credenciais e contas tomadas</h3><p>Emails tomados para fraude, contas de redes sociais roubadas, palavras-passe reutilizadas. <b>Defesa:</b> MFA em tudo, palavras-passe únicas com gestor, revisão de acessos quando as pessoas mudam de funções.</p></div>
+      <div class="panel"><h3>Phishing e fraude por email</h3><p>Mensagens falsas que roubam credenciais ou desviam pagamentos — a porta de entrada mais barata. <b>Defesa:</b> formação regular, verificação por outro canal de mudanças de IBAN e MFA resistente a phishing nas contas críticas.</p></div>
     </div>
-    <div class="panel"><h3>E os dados?</h3><p>Em <b>{exposure_confirmed} casos</b> a exposição de dados está confirmada e em <b>{exposure_alleged}</b> é alegada pelos atacantes. A lição prática: guarda menos dados, durante menos tempo, com acesso mais restrito — o que não existe não vaza, e o que está segmentado vaza menos.</p></div>
   </section>
 
   <section id="setores">
-    <h2 class="sec">Proteção por setor</h2>
-    <p class="secsub">Para cada setor: quantos casos, como foram atacados, a checklist específica e exemplos reais ligados às páginas de caso do registo.</p>
+    <h2 class="sec">Proteção por tipo de organização</h2>
+    <p class="secsub">Para cada tipo de organização: os riscos típicos e a checklist específica.</p>
     {''.join(sector_html)}
   </section>
 
@@ -394,23 +326,21 @@ def main() -> None:
       <li><b>Ensaiar</b> — um exercício de mesa por ano: “os sistemas caíram numa sexta-feira à noite, e agora?”</li>
     </ul></div>
     <div class="panel"><h3>Se fores atacado</h3>
-    <p>Isola os sistemas afetados sem os desligar à pressa (preserva evidência), muda credenciais a partir de um equipamento limpo e pede ajuda cedo: o <b>CERT.PT</b>, serviço do Centro Nacional de Cibersegurança (<a href="https://www.cncs.gov.pt" target="_blank" rel="noopener">cncs.gov.pt</a>), apoia entidades em incidentes; se houver dados pessoais envolvidos, a <b>CNPD</b> tem de ser notificada nos prazos legais. Comunica de forma factual e rápida — o silêncio é preenchido por especulação e por burlas a usar o teu nome.</p></div>
+    <p>Isola os sistemas afetados sem os desligar à pressa (preserva evidência), muda credenciais a partir de um equipamento limpo e pede ajuda cedo: o <b>CERT.PT</b>, serviço do Centro Nacional de Cibersegurança (<a href="https://www.cncs.gov.pt">cncs.gov.pt</a>), apoia entidades em incidentes; se houver dados pessoais envolvidos, a <b>CNPD</b> tem de ser notificada nos prazos legais. Comunica de forma factual e rápida — o silêncio é preenchido por especulação e por burlas a usar o teu nome.</p></div>
   </section>
 
   <section id="rigor">
-    <h2 class="sec">Rigor e limites deste guia</h2>
+    <h2 class="sec">Âmbito deste guia</h2>
     <div class="panel">
-      <p>Os números vêm do <a href="./">registo PTCyberattack</a>: casos que se tornaram públicos nas notícias em 2026 — <b>não é uma estatística oficial</b> e subestima o total real. O CNCS registou {cncs_n} incidentes até {cncs_ate}, mas publica apenas agregados, sem lista de entidades; os dois números não são comparáveis um para um.</p>
-      <p><b>Confirmado</b> significa corroboração pela entidade, uma autoridade ou a imprensa; <b>por confirmar</b> é alegação ou reivindicação sem confirmação pública — está assinalado em cada exemplo e nunca deve ser lido como facto.</p>
-      <p>Este guia é prático e geral: não substitui uma auditoria de segurança nem aconselhamento jurídico. Entidades abrangidas pela NIS2 ou pelo DORA têm obrigações formais adicionais.</p>
-      <p>Correções e casos em falta são bem-vindos. Acompanha casos novos no <a href="feed.xml">feed RSS</a> e os dados abertos em <a href="data.json">data.json</a>.</p>
+      <p>Guia prático e genérico, inspirado na observação dos ataques em Portugal. Não descreve casos nem entidades concretas e não substitui uma auditoria de segurança nem aconselhamento jurídico. Entidades abrangidas pela NIS2 ou pelo DORA têm obrigações formais adicionais.</p>
+      <p>Para o registo de casos tornados públicos, vê o <a href="./">PTCyberattack</a> e acompanha novidades no <a href="feed.xml">feed RSS</a>.</p>
     </div>
   </section>
 </main>
 <footer>
   <div class="wrap">
     <div><b style="color:var(--text)">PTCyberattack</b> · Autor: Daniel Pereira</div>
-    <div><a href="./">Registo de casos</a> · <a href="feed.xml">RSS</a> · <a href="data.json">data.json</a></div>
+    <div><a href="./">Registo de casos</a> · <a href="feed.xml">RSS</a></div>
   </div>
 </footer>
 </body>
@@ -418,9 +348,7 @@ def main() -> None:
 """
     out = BASE_DIR / "proteger.html"
     out.write_text(page, encoding="utf-8")
-    print(f"proteger.html gerado: {total} casos ({confirmed}/{unconfirmed}), "
-          f"{len(ordered)} setores: " +
-          ", ".join(f"{s} {by_sector[s]}" for s in ordered))
+    print(f"proteger.html gerado (genérico): {len(ordered)} tipos de organização")
 
 
 if __name__ == "__main__":

@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Como proteger — guia por setor · PTCyberattack</title>
-<meta name="description" content="O que os 94 ciberataques a entidades portuguesas em 2026 ensinam, setor a setor, e a checklist prática de proteção para cada um. Por Daniel Pereira.">
+<title>Como proteger — guia prático por tipo de organização · PTCyberattack</title>
+<meta name="description" content="Guia prático e genérico de proteção contra ciberataques: ameaças mais comuns, checklists por tipo de organização e o que fazer se fores atacado. Por Daniel Pereira.">
 <meta name="author" content="Daniel Pereira">
 <link rel="canonical" href="https://secbit-a-dpereira.github.io/PTCyberattack/proteger.html">
 <link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="Como proteger — o que 94 ciberataques em Portugal ensinam, setor a setor">
-<meta property="og:description" content="Checklists práticas de proteção para autarquias, administração pública, retalho, banca, educação, saúde e mais, derivadas dos casos reais de 2026. Por Daniel Pereira.">
+<meta property="og:title" content="Como proteger — guia prático contra ciberataques">
+<meta property="og:description" content="Checklists práticas de proteção para autarquias, administração pública, retalho, banca, educação, saúde e mais. Por Daniel Pereira.">
 <meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/proteger.html">
 <meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — 94 casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — guia Como proteger">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Como proteger — guia por setor · PTCyberattack">
-<meta name="twitter:description" content="O que os ciberataques de 2026 em Portugal ensinam e como cada setor se protege. Por Daniel Pereira.">
+<meta name="twitter:title" content="Como proteger — guia prático · PTCyberattack">
+<meta name="twitter:description" content="Como cada tipo de organização se protege dos ciberataques mais comuns. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
 :root{--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px}
@@ -76,108 +76,83 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header class="wrap">
   <nav>
     <a class="logo" href="./">PT<span>Cyberattack</span></a>
-    <div class="navlinks"><a href="./">Registo de casos</a><a href="#padrao">O padrão que se repete</a><a href="#setores">Setores</a><a href="#checklist">Checklist universal</a><a href="feed.xml">RSS</a><a href="data.json">Dados (JSON)</a></div>
+    <div class="navlinks"><a href="./">Registo de casos</a><a href="#ameacas">Ameaças comuns</a><a href="#setores">Por tipo de organização</a><a href="#checklist">Checklist universal</a><a href="feed.xml">RSS</a></div>
   </nav>
   <div class="hero">
-    <div class="eyebrow">Guia prático · Portugal · 2026</div>
+    <div class="eyebrow">Guia prático · Portugal</div>
     <h1>Como <span class="grad">proteger</span> a tua entidade</h1>
-    <p class="lede">O registo PTCyberattack conta 94 ciberataques a entidades portuguesas tornados públicos em 2026 — 65 confirmados e 29 por confirmar, com 39 só em dezembro de 2026. Os setores mais atingidos são autarquias (19 casos) e administração pública (16). Este guia transforma esses casos em proteção prática, setor a setor, em linguagem simples.</p>
-    <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span>Dados do registo atualizados a 25 de dezembro de 2026 · <a href="./">ver o registo completo</a></span></div></div>
-    <div class="stats">
-      <div class="stat accent"><b>94</b><span>casos públicos em 2026</span><small>65 confirmados · 29 por confirmar</small></div>
-      <div class="stat warn"><b>39</b><span>só em dezembro de 2026</span><small>o mês mais pesado do registo</small></div>
-      <div class="stat"><b>20</b><span>casos de ransomware</span><small>roubo de dados + cifra + ameaça de publicar</small></div>
-      <div class="stat ok"><b>11</b><span>via fornecedor</span><small>o ataque entrou por um parceiro</small></div>
-    </div>
-    <div class="toc"><a href="#autarquias">Autarquias (19)</a><a href="#administracao-publica">Administração pública (16)</a><a href="#comercio-e-retalho">Comércio e retalho (8)</a><a href="#tecnologia-e-telecom">Tecnologia e telecom (8)</a><a href="#banca-e-financas">Banca e finanças (8)</a><a href="#educacao">Educação (7)</a><a href="#agua-e-energia">Água e energia (7)</a><a href="#industria-e-construcao">Indústria e construção (6)</a><a href="#transportes-e-logistica">Transportes e logística (5)</a><a href="#saude">Saúde (4)</a></div>
+    <p class="lede">Este guia nasce da observação dos ciberataques em Portugal, mas é genérico: não trata de casos nem de entidades concretas. Explica, em linguagem simples, as ameaças mais comuns e o que cada tipo de organização pode fazer — a maioria das medidas é barata e está ao alcance de equipas pequenas.</p>
+    <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span><a href="./">Ver o registo de casos do PTCyberattack</a></span></div></div>
+    <div class="toc"><a href="#autarquias">Autarquias</a><a href="#administracao-publica">Administração pública</a><a href="#comercio-e-retalho">Comércio e retalho</a><a href="#banca-e-financas">Banca e finanças</a><a href="#tecnologia-e-telecom">Tecnologia e telecom</a><a href="#educacao">Educação</a><a href="#agua-e-energia">Água e energia</a><a href="#industria-e-construcao">Indústria e construção</a><a href="#transportes-e-logistica">Transportes e logística</a><a href="#saude">Saúde</a></div>
   </div>
 </header>
 <main class="wrap">
-  <section id="padrao">
-    <h2 class="sec">O padrão que se repete</h2>
-    <p class="secsub">Quatro formas de ataque explicam a maior parte do registo. Na maioria dos casos públicos conhece-se o impacto, não a porta de entrada — mas a defesa correspondente é conhecida e, em grande parte, barata.</p>
+  <section id="ameacas">
+    <h2 class="sec">As ameaças mais comuns</h2>
+    <p class="secsub">Cinco formas de ataque explicam a maior parte do dano. Na maioria dos incidentes conhece-se o impacto, não a porta de entrada — mas a defesa correspondente é conhecida.</p>
     <div class="grid2">
-      <div class="panel"><div class="num">20</div><h3>Ransomware com dupla extorsão</h3><p>Roubam os dados primeiro, cifram os sistemas depois e ameaçam publicar. <b>Defesa:</b> backups offline/imutáveis testados com reposição real, MFA em acessos remotos e segmentação da rede. Sem backups testados, a negociação é feita de joelhos.</p></div>
-      <div class="panel"><div class="num">15</div><h3>Sites públicos alterados</h3><p>Defacement em massa de sites de autarquias e organismos públicos, muitas vezes por plataformas partilhadas mal mantidas. <b>Defesa:</b> inventário de sites e subdomínios, atualizações com prazo e responsável nomeado, monitorização de alterações.</p></div>
-      <div class="panel"><div class="num">11</div><h3>Ataque via fornecedor</h3><p>Plataformas de reservas, avaliações, ensino, comércio ou gestão comercial concentram dados de muitas entidades — uma queda, muitas vítimas. <b>Defesa:</b> mapear fornecedores com dados teus, cláusulas de segurança e notificação rápida, minimizar os dados partilhados.</p></div>
-      <div class="panel"><div class="num">6</div><h3>Credenciais e contas tomadas</h3><p>Emails de juntas e empresas tomados para fraude, contas de redes sociais roubadas, autenticações antigas reutilizadas. <b>Defesa:</b> MFA em tudo, palavras-passe únicas com gestor, revisão de acessos quando as pessoas mudam de funções.</p></div>
+      <div class="panel"><h3>Ransomware com dupla extorsão</h3><p>Roubam os dados primeiro, cifram os sistemas depois e ameaçam publicar. <b>Defesa:</b> backups offline/imutáveis testados com reposição real, MFA em acessos remotos e segmentação da rede. Sem backups testados, a negociação é feita de joelhos.</p></div>
+      <div class="panel"><h3>Fuga de dados</h3><p>Dados pessoais, financeiros ou credenciais copiados e vendidos ou publicados. <b>Defesa:</b> guardar menos dados, durante menos tempo, com acesso restrito e registo de consultas — o que não existe não vaza, e o que está segmentado vaza menos.</p></div>
+      <div class="panel"><h3>Sites públicos alterados</h3><p>Defacement de sites de autarquias e organismos públicos, muitas vezes por plataformas partilhadas mal mantidas. <b>Defesa:</b> inventário de sites e subdomínios, atualizações com prazo e responsável nomeado, monitorização de alterações.</p></div>
+      <div class="panel"><h3>Ataque via fornecedor</h3><p>Plataformas de reservas, avaliações, ensino, comércio ou gestão comercial concentram dados de muitas entidades — uma queda, muitas vítimas. <b>Defesa:</b> mapear fornecedores com dados teus, cláusulas de segurança e notificação rápida, minimizar os dados partilhados.</p></div>
+      <div class="panel"><h3>Credenciais e contas tomadas</h3><p>Emails tomados para fraude, contas de redes sociais roubadas, palavras-passe reutilizadas. <b>Defesa:</b> MFA em tudo, palavras-passe únicas com gestor, revisão de acessos quando as pessoas mudam de funções.</p></div>
+      <div class="panel"><h3>Phishing e fraude por email</h3><p>Mensagens falsas que roubam credenciais ou desviam pagamentos — a porta de entrada mais barata. <b>Defesa:</b> formação regular, verificação por outro canal de mudanças de IBAN e MFA resistente a phishing nas contas críticas.</p></div>
     </div>
-    <div class="panel"><h3>E os dados?</h3><p>Em <b>32 casos</b> a exposição de dados está confirmada e em <b>23</b> é alegada pelos atacantes. A lição prática: guarda menos dados, durante menos tempo, com acesso mais restrito — o que não existe não vaza, e o que está segmentado vaza menos.</p></div>
   </section>
 
   <section id="setores">
-    <h2 class="sec">Proteção por setor</h2>
-    <p class="secsub">Para cada setor: quantos casos, como foram atacados, a checklist específica e exemplos reais ligados às páginas de caso do registo.</p>
+    <h2 class="sec">Proteção por tipo de organização</h2>
+    <p class="secsub">Para cada tipo de organização: os riscos típicos e a checklist específica.</p>
     
     <article class="panel" id="autarquias">
       <h3>Autarquias</h3>
-      <div class="meta"><span class="tag"><b>19</b> casos no registo</span><span class="tag"><b>14</b> confirmados</span><span class="tag">Defacement: <b>6</b></span><span class="tag">Intrusão: <b>4</b></span><span class="tag">Email comprometido: <b>2</b></span></div>
-      <p>Câmaras e juntas de freguesia são o alvo mais frequente do registo. O padrão dominante não é sofisticado: sites públicos alterados (defacement), muitas vezes através de plataformas partilhadas por dezenas de juntas, e contas de email tomadas para esquemas de fraude. Quem ataca sabe que equipas pequenas têm pouco tempo para manter sites e contas.</p>
+      <p>Câmaras e juntas de freguesia são um alvo frequente. O padrão dominante não é sofisticado: sites públicos alterados (defacement), muitas vezes através de plataformas partilhadas por dezenas de juntas, e contas de email tomadas para esquemas de fraude. Quem ataca sabe que equipas pequenas têm pouco tempo para manter sites e contas.</p>
       <ul class="check"><li>Atualiza o site e a plataforma que o suporta (ou exige a atualização ao fornecedor, por escrito e com prazo). Plataformas partilhadas precisam de um responsável nomeado pela manutenção.</li><li>Autenticação multifator (MFA) em todas as contas de email e de administração do site — sem exceções para presidente, tesoureiro ou técnico.</li><li>Backups automáticos do site e dos documentos, guardados fora da rede da autarquia, e um teste de reposição pelo menos duas vezes por ano.</li><li>Contas de email com palavras-passe únicas e um gestor de palavras-passe; rever quem tem acesso quando alguém muda de funções.</li><li>Separar a rede dos serviços ao público (Wi-Fi, balcão) da rede interna de trabalho.</li><li>Plano de resposta de uma página: quem decide, quem comunica, contactos do fornecedor e do CERT.PT, e como atender munícipes com os sistemas em baixo.</li><li>Formação curta e regular contra phishing — o email continua a ser a porta de entrada mais barata.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/juntas-de-freguesia-plataforma-gesautarquia.html">Juntas de freguesia (plataforma GESAutarquia)</a> — defacement, 1 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/camara-municipal-de-evora.html">Câmara Municipal de Évora</a> — defacement, 29 de novembro de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/camara-municipal-de-montemor-o-novo.html">Câmara Municipal de Montemor-o-Novo</a> — defacement, 29 de novembro de 2026, <span class="status-warn">por confirmar</span></li></ul></div>
     </article>
     <article class="panel" id="administracao-publica">
       <h3>Administração pública</h3>
-      <div class="meta"><span class="tag"><b>16</b> casos no registo</span><span class="tag"><b>12</b> confirmados</span><span class="tag">Defacement: <b>8</b></span><span class="tag">Alegada fuga de dados: <b>3</b></span><span class="tag">Autenticação não autorizada: <b>1</b></span></div>
-      <p>Ministérios, institutos e forças de segurança concentram o segundo maior número de casos. Predominam sites públicos alterados em massa e alegadas fugas de dados de cidadãos. O impacto é duplo: o serviço pára e a confiança no Estado fica em causa.</p>
+      <p>Ministérios, institutos e forças de segurança gerem serviços e dados de cidadãos. Os riscos típicos são sites públicos alterados e fugas de dados. O impacto é duplo: o serviço pára e a confiança no Estado fica em causa.</p>
       <ul class="check"><li>Inventário vivo de todos os sites e subdomínios públicos — o que não está inventariado não é atualizado nem vigiado.</li><li>Atualizações de segurança com prazo máximo definido (dias, não meses) e registo de quem as aplicou.</li><li>MFA obrigatório para acessos remotos, VPN e contas privilegiadas; rever acessos de fornecedores e ex-colaboradores.</li><li>Segmentação entre sistemas expostos à internet e sistemas internos com dados de cidadãos.</li><li>Cópias de segurança offline/imutáveis e exercícios de reposição testados, não apenas backups configurados.</li><li>Monitorização e registo de acessos (logs) centralizados, com alertas para alterações em sites públicos.</li><li>Procedimento de notificação ensaiado: CNCS/CERT.PT, CNPD quando há dados pessoais, e comunicação pública rápida e factual.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/protecao-civil-dos-acores-srpcba.html">Proteção Civil dos Açores (SRPCBA)</a> — defacement, 20 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/autenticacao-gov-arte.html">Autenticação.gov (ARTE)</a> — autenticação não autorizada, 17 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/gnr-guarda-nacional-republicana.html">GNR — Guarda Nacional Republicana</a> — alegada fuga de dados, 11 de dezembro de 2026, <span class="status-warn">por confirmar</span></li></ul></div>
     </article>
     <article class="panel" id="comercio-e-retalho">
       <h3>Comércio e retalho</h3>
-      <div class="meta"><span class="tag"><b>8</b> casos no registo</span><span class="tag"><b>5</b> confirmados</span><span class="tag">Fuga de dados: <b>3</b></span><span class="tag">Fuga via fornecedor: <b>2</b></span><span class="tag">Ransomware (reivindicado): <b>2</b></span></div>
       <p>No retalho, o dano raramente entra pela loja: entra pelo fornecedor. Plataformas de avaliações, reservas, entregas e comércio eletrónico concentram dados de clientes de muitas marcas — quando caem, caem várias ao mesmo tempo.</p>
       <ul class="check"><li>Mapa dos fornecedores com acesso a dados de clientes: quem são, que dados têm, que segurança garantem por contrato.</li><li>Cláusulas contratuais de segurança e de notificação rápida de incidentes (horas, não semanas) com cada fornecedor digital.</li><li>Minimizar dados: não guardar o que não é preciso; prazos de retenção curtos para dados de encomendas e marketing.</li><li>MFA nas contas de administração da loja online, do email e das redes sociais da marca.</li><li>Atualizações da plataforma de e-commerce e dos plugins tratadas como urgentes.</li><li>Plano de comunicação a clientes pronto antes do incidente: o que dizer, por que canal, sem especular.</li><li>Backups testados da loja e da base de clientes, fora do fornecedor principal.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/ikea-portugal-via-yotpo.html">IKEA Portugal (via Yotpo)</a> — fuga via fornecedor, 23 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/brico-depot.html">Brico Depôt</a> — fuga via fornecedor, 21 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/vorwerk-portugal-bimby-kobold.html">Vorwerk Portugal (Bimby/Kobold)</a> — fuga de dados, 16 de dezembro de 2026, <span class="status-ok">confirmado</span></li></ul></div>
-    </article>
-    <article class="panel" id="tecnologia-e-telecom">
-      <h3>Tecnologia e telecom</h3>
-      <div class="meta"><span class="tag"><b>8</b> casos no registo</span><span class="tag"><b>5</b> confirmados</span><span class="tag">Ransomware (reivindicado): <b>2</b></span><span class="tag">Intrusão e roubo de dados: <b>1</b></span><span class="tag">Acesso não autorizado: <b>1</b></span></div>
-      <p>Empresas tecnológicas são atacadas pelo que guardam e pelo acesso que dão a outros: dados de clientes, código, tokens e infraestrutura. Um comprometimento aqui propaga-se aos clientes — é a cadeia de fornecimento a funcionar ao contrário.</p>
-      <ul class="check"><li>Segredos e tokens fora do código, com rotação automática e deteção de fugas em repositórios.</li><li>MFA/passkeys em tudo o que é administrativo; acessos just-in-time em vez de privilégios permanentes.</li><li>Atualizações e gestão de vulnerabilidades com prazos por severidade, incluindo dependências de software de terceiros.</li><li>Segmentação entre ambientes de produção, desenvolvimento e rede corporativa.</li><li>Backups imutáveis e testados, incluindo configurações e não só dados.</li><li>Registo e monitorização de acessos anómalos a dados de clientes.</li><li>Plano de divulgação responsável e notificação a clientes ensaiado antes de ser preciso.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/outsystems.html">OutSystems</a> — intrusão e roubo de dados, 15 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/dominios-pt.html">Dominios.pt</a> — acesso não autorizado, 14 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/ocr.html">OCR</a> — ransomware (reivindicado), 12 de dezembro de 2026, <span class="status-warn">por confirmar</span></li></ul></div>
     </article>
     <article class="panel" id="banca-e-financas">
       <h3>Banca e finanças</h3>
-      <div class="meta"><span class="tag"><b>8</b> casos no registo</span><span class="tag"><b>5</b> confirmados</span><span class="tag">Intrusão: <b>3</b></span><span class="tag">Alegada fuga de dados: <b>2</b></span><span class="tag">Acesso indevido via plataforma externa: <b>1</b></span></div>
       <p>Bancos, seguradoras e financeiras sofrem intrusões com impacto direto no cliente — canais digitais suspensos por precaução — e reivindicações de ransomware com ameaça de publicar dados. Mesmo sem fuga confirmada, a interrupção e o phishing oportunista a seguir ao incidente fazem dano real.</p>
       <ul class="check"><li>Deteção e resposta 24/7 (equipa própria ou serviço gerido) com autoridade para suspender canais antes de o dano crescer.</li><li>Segmentação forte entre canais digitais, sistemas centrais e rede corporativa.</li><li>MFA resistente a phishing (chaves de segurança/passkeys) para colaboradores e acessos privilegiados.</li><li>Exercícios regulares de crise com comunicação a clientes, regulador e autoridades — incluindo o cenário de canais em baixo vários dias.</li><li>Vigilância de fraude pós-incidente: SMS, emails e chamadas falsas a usar o nome da instituição.</li><li>Gestão rigorosa de fornecedores e plataformas externas ligadas a dados de clientes.</li><li>Backups imutáveis e reposição ensaiada dos serviços essenciais.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/banco-credibom.html">Banco Credibom</a> — acesso indevido via plataforma externa, 24 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/fidelidade.html">Fidelidade</a> — ransomware (reivindicado), 23 de dezembro de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/caixa-agricola-de-mafra.html">Caixa Agrícola de Mafra</a> — intrusão, 21 de dezembro de 2026, <span class="status-ok">confirmado</span></li></ul></div>
+    </article>
+    <article class="panel" id="tecnologia-e-telecom">
+      <h3>Tecnologia e telecom</h3>
+      <p>Empresas tecnológicas são atacadas pelo que guardam e pelo acesso que dão a outros: dados de clientes, código, tokens e infraestrutura. Um comprometimento aqui propaga-se aos clientes — é a cadeia de fornecimento a funcionar ao contrário.</p>
+      <ul class="check"><li>Segredos e tokens fora do código, com rotação automática e deteção de fugas em repositórios.</li><li>MFA/passkeys em tudo o que é administrativo; acessos just-in-time em vez de privilégios permanentes.</li><li>Atualizações e gestão de vulnerabilidades com prazos por severidade, incluindo dependências de software de terceiros.</li><li>Segmentação entre ambientes de produção, desenvolvimento e rede corporativa.</li><li>Backups imutáveis e testados, incluindo configurações e não só dados.</li><li>Registo e monitorização de acessos anómalos a dados de clientes.</li><li>Plano de divulgação responsável e notificação a clientes ensaiado antes de ser preciso.</li></ul>
     </article>
     <article class="panel" id="educacao">
       <h3>Educação</h3>
-      <div class="meta"><span class="tag"><b>7</b> casos no registo</span><span class="tag"><b>5</b> confirmados</span><span class="tag">Fuga de dados: <b>3</b></span><span class="tag">Ransomware: <b>2</b></span><span class="tag">Ataque a fornecedor: <b>2</b></span></div>
       <p>Escolas, agrupamentos e universidades guardam dados muito sensíveis — de alunos menores a formandos com documentos de identificação — com equipas de informática mínimas. Plataformas de ensino externas e portais antigos são os pontos fracos repetidos.</p>
       <ul class="check"><li>Atualizar ou desligar portais antigos; nenhum sistema esquecido exposto à internet.</li><li>MFA para direção, secretaria e professores com acesso a dados de alunos.</li><li>Minimizar e proteger documentos de identificação: acesso restrito, registo de consultas, prazos de eliminação.</li><li>Backups offline dos registos essenciais e teste de reposição.</li><li>Contratos com plataformas de ensino que incluam segurança e notificação de incidentes.</li><li>Contas de alunos e encarregados com políticas de palavras-passe e recuperação seguras.</li><li>Plano simples de resposta: quem avisa encarregados, CNPD e Ministério, e com que texto.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/cinel.html">CINEL</a> — fuga de dados, 21 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/agrupamento-de-escolas-das-olaias.html">Agrupamento de Escolas das Olaias</a> — fuga de dados, 16 de dezembro de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/universidade-da-madeira.html">Universidade da Madeira</a> — fuga de dados, 15 de dezembro de 2026, <span class="status-ok">confirmado</span></li></ul></div>
     </article>
     <article class="panel" id="agua-e-energia">
       <h3>Água e energia</h3>
-      <div class="meta"><span class="tag"><b>7</b> casos no registo</span><span class="tag"><b>7</b> confirmados</span><span class="tag">Intrusão: <b>4</b></span><span class="tag">Incidente num fornecedor tecnológico: <b>1</b></span><span class="tag">Ataque a fornecedor: <b>1</b></span></div>
-      <p>Entidades de água e energia são infraestrutura essencial: todos os casos deste setor no registo estão confirmados, vários por intrusão e alguns através de fornecedores. O risco não é só dados — é a continuidade de um serviço básico.</p>
+      <p>Entidades de água e energia são infraestrutura essencial, expostas a intrusões diretas e através de fornecedores. O risco não é só dados — é a continuidade de um serviço básico.</p>
       <ul class="check"><li>Separação rigorosa entre rede corporativa (email, gestão) e sistemas de operação/controlo.</li><li>Acesso remoto de fornecedores e técnicos sempre com MFA, registo e prazo de validade.</li><li>Inventário de ativos expostos à internet e atualização prioritária dos que gerem clientes e faturação.</li><li>Backups offline e procedimentos manuais ensaiados para manter o serviço essencial sem sistemas digitais.</li><li>Monitorização de intrusões com alertas fora de horas — estes ataques não esperam pelo expediente.</li><li>Contratos com fornecedores tecnológicos com cláusulas de segurança e notificação rápida.</li><li>Exercícios conjuntos de crise com proteção civil e autoridades setoriais.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/endesa-portugal.html">Endesa Portugal</a> — incidente num fornecedor tecnológico, 23 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/smas-de-leiria.html">SMAS de Leiria</a> — ataque a fornecedor, 23 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/vimagua-guimaraes.html">Vimágua (Guimarães)</a> — intrusão, 9 de dezembro de 2026, <span class="status-ok">confirmado</span></li></ul></div>
     </article>
     <article class="panel" id="industria-e-construcao">
       <h3>Indústria e construção</h3>
-      <div class="meta"><span class="tag"><b>6</b> casos no registo</span><span class="tag"><b>1</b> confirmados</span><span class="tag">Ransomware (reivindicado): <b>4</b></span><span class="tag">Ransomware: <b>2</b></span></div>
-      <p>Na indústria, o registo é quase só ransomware: grupos que roubam dados, cifram sistemas e ameaçam publicar. Muitas empresas só aparecem quando o grupo reivindica — o silêncio não significa ausência de ataque.</p>
+      <p>Na indústria, o ransomware é a ameaça dominante: grupos que roubam dados, cifram sistemas e ameaçam publicar. Muitas empresas só se conhecem quando o grupo reivindica — o silêncio não significa ausência de ataque.</p>
       <ul class="check"><li>Backups offline/imutáveis, testados com reposição real — é a diferença entre parar dias ou semanas.</li><li>MFA em VPN, email e acessos remotos de manutenção; desligar acessos remotos que já não são usados.</li><li>Segmentar rede de escritório, produção e máquinas; um posto infetado não deve parar a fábrica inteira.</li><li>Atualizações de sistemas expostos e fim de vida de software sem suporte.</li><li>Formação anti-phishing para quem trata de encomendas, faturas e pagamentos.</li><li>Plano de resposta com contactos de apoio jurídico, seguradora e CERT.PT decididos antes.</li><li>Decisão prévia e registada sobre resgates: quem decide, com que critérios — nunca improvisada sob pressão.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/grupo-jrc.html">Grupo JRC</a> — ransomware (reivindicado), 14 de dezembro de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/j-j-louro-pereira.html">J. J. Louro Pereira</a> — ransomware (reivindicado), 7 de novembro de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/conduril.html">Conduril</a> — ransomware (reivindicado), 28 de junho de 2026, <span class="status-warn">por confirmar</span></li></ul></div>
     </article>
     <article class="panel" id="transportes-e-logistica">
       <h3>Transportes e logística</h3>
-      <div class="meta"><span class="tag"><b>5</b> casos no registo</span><span class="tag"><b>4</b> confirmados</span><span class="tag">Ataque a fornecedor: <b>1</b></span><span class="tag">Ransomware (reivindicado): <b>1</b></span><span class="tag">Intrusão: <b>1</b></span></div>
-      <p>Transportes e logística juntam dados de passageiros e clientes, sistemas operacionais e muitos fornecedores. Os casos vão de ransomware a fugas através de parceiros de reservas e entregas.</p>
+      <p>Transportes e logística juntam dados de passageiros e clientes, sistemas operacionais e muitos fornecedores. Os riscos vão do ransomware a fugas através de parceiros de reservas e entregas.</p>
       <ul class="check"><li>MFA e acessos revistos em sistemas de reservas, bilhética e gestão de frotas.</li><li>Fornecedores com dados de clientes mapeados e contratualmente obrigados a notificar incidentes.</li><li>Segmentação entre sistemas operacionais e rede corporativa.</li><li>Backups testados dos sistemas que param a operação se caírem.</li><li>Atualizações prioritárias do que está exposto à internet.</li><li>Plano de comunicação a passageiros/clientes e de operação degradada ensaiado.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/topatlantico.html">TopAtlântico</a> — ataque a fornecedor, 24 de dezembro de 2026, <span class="status-ok">confirmado</span></li><li><a href="caso/botelho-rodrigues.html">Botelho &amp; Rodrigues</a> — ransomware (reivindicado), 17 de novembro de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/imt.html">IMT</a> — intrusão, 14 de novembro de 2026, <span class="status-ok">confirmado</span></li></ul></div>
     </article>
     <article class="panel" id="saude">
       <h3>Saúde</h3>
-      <div class="meta"><span class="tag"><b>4</b> casos no registo</span><span class="tag"><b>2</b> confirmados</span><span class="tag">Ransomware (reivindicado): <b>1</b></span><span class="tag">Alegada fuga de dados: <b>1</b></span><span class="tag">Ransomware: <b>1</b></span></div>
-      <p>Na saúde, os dados são dos mais sensíveis que existem e os sistemas não podem parar. O registo junta acessos indevidos a dados de utentes e ransomware em instituições de saúde e farmácias.</p>
+      <p>Na saúde, os dados são dos mais sensíveis que existem e os sistemas não podem parar. Os riscos típicos são acessos indevidos a dados de utentes e ransomware em instituições de saúde e farmácias.</p>
       <ul class="check"><li>Acesso a dados clínicos pelo mínimo necessário, com registo de consultas e revisão de acessos anómalos.</li><li>MFA para profissionais e acessos remotos; contas partilhadas eliminadas.</li><li>Segmentação entre sistemas clínicos, administrativos e rede de utentes/visitantes.</li><li>Backups imutáveis e procedimentos clínicos em papel ensaiados para quando os sistemas caem.</li><li>Atualizações de equipamentos e sistemas com software antigo — inventariar e isolar o que não pode ser atualizado.</li><li>Formação contínua contra phishing, o vetor que não precisa de vulnerabilidades.</li><li>Notificação rápida: CNCS/CERT.PT e CNPD quando há dados de saúde expostos.</li></ul>
-      <div class="examples"><div class="ehead">Exemplos reais do registo</div><ul><li><a href="caso/grupo-azevedos.html">Grupo Azevedos</a> — ransomware (reivindicado), 22 de dezembro de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/cuf.html">CUF</a> — alegada fuga de dados, 30 de julho de 2026, <span class="status-warn">por confirmar</span></li><li><a href="caso/santa-casa-da-misericordia-de-santo-tirso.html">Santa Casa da Misericórdia de Santo Tirso</a> — ransomware, 6 de junho de 2026, <span class="status-ok">confirmado</span></li></ul></div>
     </article>
   </section>
 
@@ -197,23 +172,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <li><b>Ensaiar</b> — um exercício de mesa por ano: “os sistemas caíram numa sexta-feira à noite, e agora?”</li>
     </ul></div>
     <div class="panel"><h3>Se fores atacado</h3>
-    <p>Isola os sistemas afetados sem os desligar à pressa (preserva evidência), muda credenciais a partir de um equipamento limpo e pede ajuda cedo: o <b>CERT.PT</b>, serviço do Centro Nacional de Cibersegurança (<a href="https://www.cncs.gov.pt" target="_blank" rel="noopener">cncs.gov.pt</a>), apoia entidades em incidentes; se houver dados pessoais envolvidos, a <b>CNPD</b> tem de ser notificada nos prazos legais. Comunica de forma factual e rápida — o silêncio é preenchido por especulação e por burlas a usar o teu nome.</p></div>
+    <p>Isola os sistemas afetados sem os desligar à pressa (preserva evidência), muda credenciais a partir de um equipamento limpo e pede ajuda cedo: o <b>CERT.PT</b>, serviço do Centro Nacional de Cibersegurança (<a href="https://www.cncs.gov.pt">cncs.gov.pt</a>), apoia entidades em incidentes; se houver dados pessoais envolvidos, a <b>CNPD</b> tem de ser notificada nos prazos legais. Comunica de forma factual e rápida — o silêncio é preenchido por especulação e por burlas a usar o teu nome.</p></div>
   </section>
 
   <section id="rigor">
-    <h2 class="sec">Rigor e limites deste guia</h2>
+    <h2 class="sec">Âmbito deste guia</h2>
     <div class="panel">
-      <p>Os números vêm do <a href="./">registo PTCyberattack</a>: casos que se tornaram públicos nas notícias em 2026 — <b>não é uma estatística oficial</b> e subestima o total real. O CNCS registou 5 797 incidentes até 14 de dezembro de 2026, mas publica apenas agregados, sem lista de entidades; os dois números não são comparáveis um para um.</p>
-      <p><b>Confirmado</b> significa corroboração pela entidade, uma autoridade ou a imprensa; <b>por confirmar</b> é alegação ou reivindicação sem confirmação pública — está assinalado em cada exemplo e nunca deve ser lido como facto.</p>
-      <p>Este guia é prático e geral: não substitui uma auditoria de segurança nem aconselhamento jurídico. Entidades abrangidas pela NIS2 ou pelo DORA têm obrigações formais adicionais.</p>
-      <p>Correções e casos em falta são bem-vindos. Acompanha casos novos no <a href="feed.xml">feed RSS</a> e os dados abertos em <a href="data.json">data.json</a>.</p>
+      <p>Guia prático e genérico, inspirado na observação dos ataques em Portugal. Não descreve casos nem entidades concretas e não substitui uma auditoria de segurança nem aconselhamento jurídico. Entidades abrangidas pela NIS2 ou pelo DORA têm obrigações formais adicionais.</p>
+      <p>Para o registo de casos tornados públicos, vê o <a href="./">PTCyberattack</a> e acompanha novidades no <a href="feed.xml">feed RSS</a>.</p>
     </div>
   </section>
 </main>
 <footer>
   <div class="wrap">
     <div><b style="color:var(--text)">PTCyberattack</b> · Autor: Daniel Pereira</div>
-    <div><a href="./">Registo de casos</a> · <a href="feed.xml">RSS</a> · <a href="data.json">data.json</a></div>
+    <div><a href="./">Registo de casos</a> · <a href="feed.xml">RSS</a></div>
   </div>
 </footer>
 </body>
