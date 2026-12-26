@@ -22,54 +22,8 @@
 <meta name="twitter:title" content="SIRP (serviços de informações) — ciberataque em 2026 (confirmado)">
 <meta name="twitter:description" content="SIRP (serviços de informações) (Administração pública, 7 de outubro de 2026): Anunciada a venda de 120 GB. A origem foi um servidor de desenvolvimento de um prestador contratado em 2025; dados não cl…">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
-<style>
-:root{--bg:#070d18;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--border:#223655;--radius:18px}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55;overflow-x:clip}
-a{color:var(--accent)}a:hover{text-decoration:underline}
-.wrap{max-width:860px;margin:0 auto;padding:0 18px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
-.logo{font-weight:900;letter-spacing:-.02em;font-size:22px;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks a:hover{color:var(--text)}
-.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--accent);font-weight:800}
-h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:12px 0 14px;overflow-wrap:break-word}
-.meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 18px}
-.tag{border:1px solid var(--border);border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.03)}
-.tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
-.panel{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin:16px 0}
-.panel h2{margin:0 0 12px;font-size:20px;letter-spacing:-.01em}
-.summary{font-size:17px;color:var(--text);margin:0}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:0}
-.facts div{min-width:0}.facts dt{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
-.facts dd{margin:0;font-size:16px;overflow-wrap:break-word}
-.source{font-weight:700;text-decoration:none;overflow-wrap:break-word}.source:hover{text-decoration:underline}
-.note{color:var(--muted);font-size:14px;margin:10px 0 0}
-.base .bhead{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:800;margin:0 0 6px}
-.base .btotal{font-size:30px;font-weight:900;letter-spacing:-.02em;margin:4px 0}
-.base .bnote{color:var(--muted);font-size:14px;margin:4px 0}
-.base details{margin-top:10px}.base summary{cursor:pointer;color:var(--accent);font-weight:700}
-.base ul{list-style:none;margin:12px 0 0;padding:0 0 0 14px;border-left:2px solid var(--border)}
-.base li{position:relative;padding:0 0 12px 10px;font-size:14px;color:var(--muted);overflow-wrap:break-word}
-.base li::before{content:'';position:absolute;left:-20px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--accent2)}
-.base li b{color:var(--text)}.base li .bprice{color:var(--ok);font-weight:800}
-.related{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.related li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02)}
-.related a{font-weight:700;text-decoration:none}.related a:hover{text-decoration:underline}
-.related span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
-.back{display:inline-block;margin:8px 0 0;font-weight:800;text-decoration:none}
-.sources{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.sources li{border:1px solid var(--border);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02);overflow-wrap:break-word}
-.sources a{font-weight:700;text-decoration:none}.sources a:hover{text-decoration:underline}
-.sources .smeta{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
-.pos-ok{color:var(--ok)}.pos-no{color:var(--warn)}
-.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--border)}
-.timeline li{position:relative;padding:0 0 16px 12px;overflow-wrap:break-word}
-.timeline li:last-child{padding-bottom:2px}
-.timeline li::before{content:'';position:absolute;left:-21px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
-.timeline .tdate{display:block;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
-footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-@media(max-width:640px){.wrap{padding:0 14px}.panel{padding:16px;border-radius:16px}.summary{font-size:16px}.base .btotal{font-size:24px}nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}}
-</style>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../case.css">
 </head>
 <body>
 <header class="wrap">
@@ -97,7 +51,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   <section class="panel"><h2>Como se desenrolou</h2><ol class="timeline"><li><span class="tdate">7 de outubro de 2026</span>Fuga via fornecedor — SIRP (serviços de informações) (7 out (revelado) 2026).</li></ol></section>
   <section class="panel"><h2>Fontes</h2><ul class="sources"><li><a href="https://www.rtp.pt/noticias/pais/ciberataque-expoe-na-internet-dados-nao-classificados-das-secretas-portuguesas_n1770309" target="_blank" rel="noopener noreferrer">RTP ↗</a><span class="smeta">imprensa nacional · <span class="pos-ok">corrobora</span></span></li></ul><p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, <b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>
   <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Portal BASE</p><p class="bnote">SIRP sem adjudicante identificado no Portal BASE (serviços de informações).</p></section>
-  <section class="panel"><h2>Outros casos em Administração pública</h2><ul class="related"><li><a href="protecao-civil-dos-acores-srpcba.html">Proteção Civil dos Açores (SRPCBA)</a><span>20 dez 2026 · Confirmado · Defacement</span></li><li><a href="autenticacao-gov-arte.html">Autenticação.gov (ARTE)</a><span>17 dez (reportado) 2026 · Confirmado · Autenticação não autorizada</span></li><li><a href="ministerio-da-justica-plataforma-digital-da-justica.html">Ministério da Justiça (Plataforma Digital da Justiça)</a><span>7–8 dez 2026 · Confirmado · Defacement</span></li><li><a href="biblioteca-nacional-de-portugal.html">Biblioteca Nacional de Portugal</a><span>7 dez 2026 · Confirmado · Defacement</span></li><li><a href="ministerio-publico.html">Ministério Público</a><span>21 nov 2026 · Por confirmar · Defacement</span></li><li><a href="messes-do-exercito-servidor.html">Messes do Exército (servidor)</a><span>15 nov 2026 · Confirmado · Defacement</span></li></ul></section>
+  <section class="panel"><h2>Outros casos em Administração pública</h2><ul class="related"><li><a href="protecao-civil-dos-acores-srpcba.html">Proteção Civil dos Açores (SRPCBA)</a><span>20 dez 2026 · Confirmado · Defacement</span></li><li><a href="autenticacao-gov-arte.html">Autenticação.gov (ARTE)</a><span>17 dez (reportado) 2026 · Confirmado · Autenticação não autorizada</span></li><li><a href="igamaot-inspecao-geral-da-agricultura-do-mar-do-ambiente-e-do-ordenamento-do-territorio.html">IGAMAOT — Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território</a><span>11 dez (revelado) 2026 · Por confirmar · Alegada fuga de dados</span></li><li><a href="dgrm-direcao-geral-de-recursos-naturais-seguranca-e-servicos-maritimos.html">DGRM — Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos</a><span>11 dez (revelado) 2026 · Por confirmar · Alegada fuga de dados</span></li><li><a href="gnr-guarda-nacional-republicana.html">GNR — Guarda Nacional Republicana</a><span>11 dez (revelado) 2026 · Por confirmar · Alegada fuga de dados</span></li><li><a href="ministerio-da-justica-plataforma-digital-da-justica.html">Ministério da Justiça (Plataforma Digital da Justiça)</a><span>7–8 dez 2026 · Confirmado · Defacement</span></li></ul></section>
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>
 </main>
 <footer>
