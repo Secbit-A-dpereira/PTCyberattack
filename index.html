@@ -26,6 +26,10 @@
 :root{--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55}
 a{color:var(--accent)}a:hover{text-decoration:underline}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:-9999px;top:12px;z-index:100;background:var(--accent);color:#06121f;font-weight:800;padding:10px 16px;border-radius:10px;text-decoration:none}
+.skip-link:focus{left:12px;outline:3px solid #fff;outline-offset:2px}
+main:focus{outline:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
 nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
 .logo{font-weight:900;letter-spacing:-.02em;font-size:22px}.logo span{color:var(--accent)}
@@ -49,7 +53,7 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .ai-copy{cursor:pointer;font:inherit;font-weight:800;color:#06121f;background:var(--ok);border:0;border-radius:999px;padding:10px 18px}
 .ai-close{cursor:pointer;font:inherit;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:999px;padding:10px 16px}
 .ai-msg{color:var(--ok);font-weight:700;font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0;padding:0}
 .stat{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
 .stat b{font-size:clamp(38px,5vw,56px);line-height:1;display:block;letter-spacing:-.03em}
 .stat span{color:var(--muted);font-size:14px}.stat small{display:block;color:var(--muted);margin-top:8px}
@@ -66,13 +70,16 @@ section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:
 .panel{background:rgba(16,28,48,.82);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
 .panel h3{margin:0 0 16px}
 .bar-row{display:grid;grid-template-columns:190px 1fr 34px;gap:10px;align-items:center;margin:9px 0;font-size:14px;width:100%;background:none;border:0;color:var(--text);text-align:left;padding:2px;border-radius:8px;cursor:pointer;font:inherit}
-.bar-row:hover{background:rgba(56,189,248,.08)}.bar-row.active{outline:1px solid var(--accent)}
+.bar-row:hover{background:rgba(56,189,248,.08)}.bar-row.active{outline:1px solid var(--accent)}.bar-row:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .bar{height:15px;background:#1b2b47;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
 .months{display:flex;align-items:flex-end;gap:8px;height:190px;padding-top:18px}
-.month{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end;background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0}
+.month{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end;background:none;border:0;border-radius:8px;color:var(--muted);cursor:pointer;font:inherit;padding:0}
 .month .col{width:100%;max-width:44px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--danger),var(--accent2));min-height:4px;position:relative}
 .month b{color:var(--text);font-size:14px}.month span{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .month:hover .col,.month.active .col{filter:brightness(1.35)}
+.month.active{outline:2px solid var(--accent);outline-offset:2px}
+.month.active .mlabel{color:var(--text);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.month:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .controls{position:sticky;top:0;z-index:5;background:rgba(7,13,24,.92);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin:10px 0 22px}
 .controls-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px;align-items:end}
 .field{display:grid;gap:6px}.field label{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
@@ -171,7 +178,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   h1{font-size:39px;margin:10px 0 12px}
   .lede{font-size:16.5px}
   .author{margin-top:16px}
-  .stats{gap:10px;margin:24px 0}
+  .stats{gap:10px;margin:24px 0;padding:0}
   .stat{padding:16px;border-radius:16px}
   .stat b{font-size:36px}.stat span{font-size:13px}.stat small{font-size:12px;margin-top:5px}
   .cncs,.alert,.latest{padding:18px;border-radius:16px}
@@ -214,6 +221,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#conteudo-principal">Saltar para o conteúdo principal</a>
 <header class="wrap">
   <nav>
     <div class="logo">PT<span>Cyberattack</span></div>
@@ -223,7 +231,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <div class="eyebrow">Portugal · 2026 · Registo público</div>
     <h1>Quantos ciberataques sofreram entidades portuguesas em <span class="grad">2026?</span></h1>
     <p class="lede">Quantidade, setor e notícias associadas — e, nas entidades públicas, quanto contrataram em cibersegurança no Portal BASE. Cada caso com fonte ligada e distinção clara entre o que está confirmado e o que é apenas alegação ou reivindicação sem confirmação pública.</p>
-    <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span id="updated">A carregar dados…</span></div></div>
+    <div class="author"><div class="avatar" aria-hidden="true">DP</div><div>Autor: <b>Daniel Pereira</b><br><span id="updated" role="status" aria-live="polite">A carregar dados…</span></div></div>
     <div class="ai-summary">
       <button type="button" class="ai-btn" id="aiToggle" aria-expanded="false" aria-controls="aiBox">✨ Resumir com IA</button>
       <div class="ai-box" id="aiBox" hidden>
@@ -240,13 +248,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   </div>
 </header>
 
-<main class="wrap">
-  <div class="stats" id="numeros" aria-label="Contadores">
+<main class="wrap" id="conteudo-principal" tabindex="-1">
+  <section class="stats" id="numeros" aria-label="Contadores">
     <div class="stat accent"><b id="total">–</b><span>casos registados</span><small>entidades portuguesas em 2026</small></div>
     <div class="stat ok"><b id="confirmed">–</b><span>confirmados</span><small id="confirmedPct"></small></div>
     <div class="stat warn"><b id="unconfirmed">–</b><span>por confirmar</span><small>alegações sem confirmação pública</small></div>
     <div class="stat"><b id="sectors">–</b><span>setores atingidos</span><small id="topSector"></small></div>
-  </div>
+  </section>
 
   <div class="cncs" id="cncs">
     <div class="eyebrow">Contexto oficial · CNCS</div>
@@ -275,8 +283,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <h2 class="sec">Onde estão a bater?</h2>
     <p class="secsub">Casos por setor e por mês. Clica numa barra ou num mês para filtrar a lista de casos.</p>
     <div class="grid2">
-      <div class="panel"><h3>Por setor</h3><div id="sectorChart" aria-label="Gráfico por setor"></div></div>
-      <div class="panel"><h3>Por mês</h3><div class="months" id="monthChart" aria-label="Gráfico por mês"></div></div>
+      <div class="panel"><h3 id="sectorChartHeading">Por setor</h3><div id="sectorChart" role="group" aria-labelledby="sectorChartHeading"></div></div>
+      <div class="panel"><h3 id="monthChartHeading">Por mês</h3><div class="months" id="monthChart" role="group" aria-labelledby="monthChartHeading"></div></div>
     </div>
   </section>
 
@@ -286,7 +294,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     <div class="panel mapwrap">
       <div>
         <!--MAPA-INICIO--><svg id="realMap" viewBox="0 0 560 660" role="group" aria-label="Mapa de Portugal por distrito — clica num distrito para filtrar"><rect class="inset" x="4" y="196" width="196" height="118" rx="8"/><text class="inset-label" x="12" y="212">Madeira</text><rect class="inset" x="4" y="8" width="196" height="128" rx="8"/><text class="inset-label" x="12" y="24">Açores</text><path class="dist" data-district="Évora" d="M437.2 409.4L431.9 415.3L431.1 422.8L433.2 426.0L428.7 432.9L426.2 439.9L427.2 442.7L425.0 445.2L428.8 447.6L442.6 464.7L447.2 474.6L445.4 475.5L442.1 473.9L439.6 467.6L434.8 464.2L431.5 458.0L421.2 461.6L419.9 465.2L410.4 473.2L395.1 471.6L368.9 460.0L365.0 461.0L360.3 458.5L351.1 459.6L337.7 453.0L339.4 447.6L336.6 445.0L335.5 439.2L332.1 435.2L323.5 437.1L320.1 434.5L318.4 437.1L313.6 436.0L307.3 433.6L306.1 429.2L309.4 423.3L319.3 415.3L320.1 410.3L315.7 409.3L331.5 399.7L339.0 398.8L346.9 403.1L350.5 407.7L353.7 407.1L353.9 404.5L349.8 400.9L349.9 397.3L342.1 392.8L344.8 385.1L352.6 380.4L356.5 380.7L357.0 385.7L358.2 383.1L362.0 383.0L364.6 389.2L373.1 386.6L381.8 394.5L388.5 393.5L390.9 390.8L399.3 392.3L408.0 387.0L407.5 384.0L409.5 383.2L415.1 387.0L421.8 403.9L426.1 405.6L435.6 400.8L438.2 402.7L437.2 409.4Z" tabindex="0" role="button" aria-label="Évora"><title>Évora</title></path><path class="dist" data-district="Portalegre" d="M448.3 402.6L444.1 403.5L437.2 409.4L438.2 402.7L435.6 400.8L424.1 405.5L420.0 400.9L415.1 387.0L409.4 383.2L407.5 384.0L408.0 387.0L399.3 392.3L390.9 390.8L388.5 393.5L380.9 394.4L373.1 386.6L366.8 389.6L364.3 389.0L364.1 385.2L361.5 382.8L358.2 383.1L357.0 385.7L356.5 380.7L355.1 380.2L347.9 383.1L343.8 381.9L335.3 370.1L354.1 351.5L358.8 350.7L363.8 342.9L368.9 339.5L370.6 336.0L365.1 330.7L368.9 323.1L371.8 321.3L378.7 325.0L394.1 310.1L399.2 311.3L405.9 307.0L414.9 321.6L422.7 329.0L429.1 332.0L427.9 345.0L434.9 352.8L433.5 357.3L435.6 361.2L442.5 364.0L443.6 366.2L442.6 370.5L446.3 372.3L454.4 371.0L459.3 375.7L460.5 381.6L451.9 393.8L452.8 399.4L448.3 402.6Z" tabindex="0" role="button" aria-label="Portalegre"><title>Portalegre</title></path><path class="dist" data-district="Viana do Castelo" d="M345.6 30.0L347.2 32.8L347.2 39.4L353.3 39.0L357.3 42.6L344.8 57.8L345.8 62.0L349.7 64.0L349.5 68.1L337.0 73.4L319.7 77.0L315.2 88.8L307.4 86.3L290.6 90.0L289.9 82.7L302.0 78.3L289.6 81.4L286.8 80.4L285.0 76.7L285.5 64.0L295.8 54.8L296.9 50.7L304.3 47.2L308.3 41.5L334.1 35.8L345.6 30.0Z" tabindex="0" role="button" aria-label="Viana do Castelo"><title>Viana do Castelo</title></path><path class="dist" data-district="Castelo Branco" d="M463.3 242.6L456.5 245.9L454.0 250.9L456.5 257.9L462.0 259.7L469.0 270.2L464.9 280.4L464.6 286.7L458.0 293.3L458.6 296.5L456.1 305.5L441.2 307.6L405.9 307.0L399.2 311.3L394.1 310.1L383.9 320.8L378.2 312.0L370.6 308.6L369.2 300.5L362.1 299.9L359.5 309.1L360.3 313.3L353.2 314.2L344.9 309.4L344.9 298.4L340.9 296.0L339.9 292.9L341.6 289.1L351.6 284.2L356.7 277.5L374.5 270.1L375.7 265.9L380.3 264.7L383.8 266.6L384.3 261.9L387.3 262.5L390.3 259.3L383.8 250.5L386.1 245.2L398.8 239.1L402.6 234.6L408.0 234.8L416.2 224.9L422.0 228.3L428.0 225.3L433.1 225.3L432.2 232.0L428.5 238.6L429.5 239.8L435.3 241.3L443.8 239.8L447.9 235.5L451.1 239.2L458.3 239.2L463.3 242.6Z" tabindex="0" role="button" aria-label="Castelo Branco"><title>Castelo Branco</title></path><path class="dist" data-district="Guarda" d="M469.5 240.0L467.6 242.6L463.3 242.6L458.3 239.2L451.1 239.2L447.9 235.5L443.8 239.8L431.0 240.4L428.5 238.6L432.2 232.0L433.1 225.3L428.0 225.3L422.0 228.3L416.2 224.9L408.0 234.8L402.6 234.6L390.5 243.9L386.1 245.2L382.1 242.0L387.4 233.8L385.1 231.2L384.5 226.2L380.9 223.7L384.3 220.0L382.1 215.4L404.8 207.1L408.3 194.5L404.7 191.2L405.0 187.0L401.1 182.2L406.7 173.5L417.0 179.4L420.0 173.6L419.1 168.5L423.7 168.6L426.6 166.1L427.3 162.2L423.6 158.1L427.3 157.0L430.3 141.4L442.4 141.5L447.6 137.7L446.4 140.8L449.4 142.5L450.1 148.3L459.2 153.3L464.7 153.8L463.5 158.9L468.6 164.9L471.3 171.9L474.5 173.8L472.8 186.3L475.1 198.7L471.8 206.0L475.2 213.5L471.2 221.7L471.7 225.3L477.0 231.3L469.5 240.0Z" tabindex="0" role="button" aria-label="Guarda"><title>Guarda</title></path><path class="dist" data-district="Bragança" d="M505.7 125.3L498.2 128.8L490.5 129.2L480.5 141.4L479.6 147.0L474.7 153.2L459.2 153.3L451.1 149.5L448.9 145.3L449.4 142.5L446.4 140.8L447.6 137.7L442.4 141.5L428.0 141.5L418.3 135.0L421.8 131.6L424.1 123.6L428.8 121.1L425.2 117.5L424.7 109.7L436.3 99.8L434.7 91.6L437.8 82.1L442.1 75.5L439.0 65.8L439.6 51.2L444.7 48.7L453.3 53.7L458.7 51.0L465.6 54.0L473.5 52.4L474.1 49.0L483.0 54.9L492.7 53.8L494.0 51.5L497.4 53.6L497.0 60.3L501.8 62.1L496.9 76.3L500.1 85.4L503.7 86.1L507.6 83.4L516.3 84.8L525.0 88.9L531.0 95.4L524.2 103.5L520.5 113.2L515.1 114.7L515.1 117.0L505.7 125.3Z" tabindex="0" role="button" aria-label="Bragança"><title>Bragança</title></path><path class="dist" data-district="Vila Real" d="M361.4 67.8L366.6 62.4L371.1 62.1L374.6 56.8L375.5 63.1L391.6 58.5L402.2 61.4L400.7 64.9L402.2 66.7L407.7 66.0L410.5 62.3L414.9 63.7L417.2 68.9L421.9 64.9L434.9 62.4L438.8 59.6L439.2 67.8L442.1 75.5L437.8 82.1L434.7 91.6L436.3 99.8L424.7 109.7L425.2 117.5L428.8 121.1L424.1 123.6L421.8 131.6L418.3 135.0L407.4 138.7L397.4 139.0L390.1 142.1L382.3 138.4L375.6 141.4L377.5 131.5L368.2 117.8L372.2 105.9L379.2 100.3L383.1 93.9L380.2 90.4L375.6 93.1L366.2 90.8L367.1 83.3L363.3 80.6L355.1 81.7L358.2 77.7L361.4 67.8Z" tabindex="0" role="button" aria-label="Vila Real"><title>Vila Real</title></path><path class="dist" data-district="Braga" d="M349.5 68.1L361.6 68.0L355.1 81.7L363.3 80.6L366.8 82.6L366.2 90.8L375.6 93.1L380.2 90.4L383.1 93.9L379.2 100.3L372.2 105.9L367.7 119.3L364.3 122.5L355.7 120.0L350.4 114.3L345.9 112.7L336.9 118.1L322.9 117.1L310.4 120.1L308.7 116.5L311.2 114.6L309.9 113.2L304.6 109.5L294.7 106.8L290.6 90.0L307.4 86.3L315.2 88.8L319.7 77.0L337.0 73.4L349.5 68.1Z" tabindex="0" role="button" aria-label="Braga"><title>Braga</title></path><path class="dist" data-district="Faro" d="M410.6 548.1L414.9 553.9L418.5 580.7L421.2 587.9L410.9 587.9L382.6 607.3L366.8 605.6L368.1 608.7L362.8 602.9L349.5 597.3L339.0 598.5L332.4 596.2L325.6 597.9L312.6 593.3L306.9 594.0L302.9 597.9L285.1 601.9L279.0 606.3L274.2 604.8L281.9 588.2L281.1 584.8L284.9 581.2L286.2 576.2L284.8 572.5L288.8 566.9L291.7 556.9L299.9 562.4L307.4 564.2L313.2 561.7L323.1 565.2L327.9 560.8L337.8 558.6L350.3 569.5L359.5 570.6L366.8 566.4L365.9 564.5L367.7 562.3L374.4 561.4L385.7 554.1L393.0 551.2L401.0 551.9L405.7 548.5L410.6 548.1ZM370.0 609.3L374.8 610.0L378.9 607.2L379.5 608.7L374.8 611.0L370.0 609.3Z" tabindex="0" role="button" aria-label="Faro"><title>Faro</title></path><path class="dist" data-district="Beja" d="M462.5 473.0L455.8 492.6L446.7 490.7L443.3 495.5L432.9 497.8L429.8 511.9L417.2 525.4L414.6 535.9L410.7 539.9L409.2 543.7L410.6 548.1L405.7 548.5L401.0 551.9L393.0 551.2L385.7 554.1L374.4 561.4L367.7 562.3L365.9 564.5L366.8 566.4L359.5 570.6L350.3 569.5L337.8 558.6L327.9 560.8L323.1 565.2L313.2 561.7L307.4 564.2L299.9 562.4L291.7 556.9L292.9 547.3L289.9 539.9L292.5 529.0L296.3 528.0L296.8 525.3L291.6 526.2L292.3 514.6L294.1 516.5L298.5 516.1L303.1 522.3L304.9 520.8L309.6 522.8L318.0 511.7L326.3 510.1L335.7 512.3L338.5 505.4L339.0 497.2L337.6 493.7L332.9 492.0L329.1 486.7L334.0 479.2L338.1 479.4L340.5 474.9L353.6 470.2L351.5 458.6L368.9 460.0L395.1 471.6L410.4 473.2L419.9 465.2L421.2 461.6L431.5 458.0L444.0 475.5L462.5 473.0Z" tabindex="0" role="button" aria-label="Beja"><title>Beja</title></path><path class="dist" data-district="Setúbal" d="M292.3 514.6L292.5 508.9L290.5 503.4L283.7 500.5L290.9 488.3L294.8 474.3L292.9 455.0L285.2 444.9L279.2 441.3L282.7 440.8L292.5 447.5L305.6 449.7L310.2 448.3L298.3 444.6L296.7 440.5L298.2 436.7L294.9 431.9L291.2 436.0L294.2 438.6L293.5 441.3L282.6 437.9L278.1 438.6L274.7 443.8L269.5 445.8L252.7 448.3L256.5 442.2L257.1 433.4L250.7 420.7L260.7 418.9L264.1 421.4L263.5 419.2L269.2 417.5L280.3 408.1L283.1 412.2L288.5 410.5L295.9 412.5L301.3 401.8L306.8 403.9L310.1 402.2L311.4 408.7L320.4 411.4L317.1 418.1L306.0 427.3L307.3 433.6L318.4 437.1L319.2 434.4L323.5 437.1L332.1 435.2L335.5 439.2L336.6 445.0L339.4 447.6L337.7 453.0L351.1 459.6L354.0 468.9L344.7 473.0L343.7 475.2L340.5 474.9L338.8 479.1L335.2 478.4L332.6 483.2L330.0 483.8L329.8 489.0L337.6 493.7L339.0 497.2L338.5 505.4L335.7 512.3L326.3 510.1L318.0 511.7L309.6 522.8L304.9 520.8L303.1 522.3L298.5 516.1L294.1 516.5L292.3 514.6Z" tabindex="0" role="button" aria-label="Setúbal"><title>Setúbal</title></path><path class="dist" data-district="Lisboa" d="M279.2 408.3L277.4 399.9L275.3 400.1L272.9 392.9L279.2 381.5L293.3 375.2L290.8 378.7L287.4 379.7L288.7 381.4L278.0 401.0L281.1 408.1L279.2 408.3ZM293.1 374.0L289.1 376.8L279.9 378.6L264.8 402.2L263.6 415.2L247.8 416.9L244.4 420.2L236.7 416.4L228.7 415.9L228.3 404.5L232.1 400.0L235.1 390.9L233.8 380.0L241.7 361.1L242.0 350.5L252.7 347.8L258.5 358.4L267.8 348.3L274.6 349.7L275.5 354.1L285.5 354.8L290.8 360.7L282.9 363.9L293.1 374.0Z" tabindex="0" role="button" aria-label="Lisboa"><title>Lisboa</title></path><path class="dist" data-district="Santarém" d="M293.3 375.2L295.6 372.2L293.1 374.0L282.9 363.9L290.8 360.7L285.5 354.8L275.5 354.1L273.7 344.1L283.7 330.4L296.9 329.4L298.6 327.4L297.7 324.1L301.2 323.6L304.2 319.9L302.1 311.3L306.8 307.2L304.0 302.4L304.7 296.6L322.7 289.5L325.2 300.1L336.2 297.1L335.8 293.6L340.3 294.2L344.9 298.4L345.8 310.8L353.2 314.2L360.3 313.3L359.5 309.1L362.1 299.9L369.2 300.5L370.6 308.6L378.2 312.0L383.9 320.8L378.7 325.0L371.8 321.3L368.9 323.1L365.1 330.7L370.6 336.0L368.9 339.5L363.8 342.9L358.8 350.7L354.1 351.5L335.3 370.1L342.5 380.8L347.9 383.1L344.4 385.8L342.1 392.8L349.9 397.3L349.8 400.9L353.9 404.5L352.0 408.5L346.9 403.1L338.5 398.8L331.5 399.7L315.7 409.3L310.3 407.4L310.5 402.5L306.8 403.9L302.0 401.6L295.9 412.5L288.5 410.5L282.2 412.0L278.0 401.0L288.7 381.4L287.4 379.7L290.8 378.7L293.3 375.2Z" tabindex="0" role="button" aria-label="Santarém"><title>Santarém</title></path><path class="dist" data-district="Leiria" d="M242.0 350.5L236.4 341.2L241.5 342.0L250.0 336.4L255.0 336.7L252.8 333.8L261.5 325.4L265.7 318.4L267.4 307.0L283.0 265.9L291.0 268.8L301.8 267.6L308.1 271.6L313.8 268.1L316.8 276.1L327.4 269.5L330.6 276.0L328.7 278.6L330.1 278.7L337.1 274.0L340.9 273.9L339.0 269.4L344.4 264.0L347.1 265.0L349.9 261.6L352.3 263.5L352.3 269.3L356.1 275.1L352.6 283.4L342.1 288.6L340.3 294.2L335.8 293.6L335.7 297.4L325.2 300.1L322.7 289.5L304.7 296.6L304.0 302.4L306.8 307.2L302.1 311.3L304.2 319.9L301.2 323.6L297.7 324.1L298.6 327.4L296.9 329.4L286.4 329.6L282.5 331.7L274.1 342.8L274.6 349.7L267.2 348.6L258.5 358.4L252.7 347.8L242.0 350.5Z" tabindex="0" role="button" aria-label="Leiria"><title>Leiria</title></path><path class="dist" data-district="Coimbra" d="M283.0 265.9L287.5 255.6L293.8 257.9L290.9 254.7L283.6 252.7L282.5 248.7L286.4 240.4L293.5 212.6L303.9 222.5L306.9 222.8L310.0 217.0L313.6 219.2L313.9 226.0L319.5 224.2L321.3 229.1L318.0 237.9L324.0 239.2L333.8 229.5L344.4 235.2L346.0 233.1L355.3 233.2L372.9 223.0L380.3 215.9L382.1 215.4L384.2 219.2L380.9 223.7L384.5 226.2L385.1 231.2L387.4 233.8L382.1 242.0L386.1 245.2L384.2 251.8L390.3 259.3L387.3 262.5L384.3 261.9L383.8 266.6L377.9 264.9L374.6 267.1L374.5 270.1L363.6 274.0L354.4 280.0L356.1 275.1L352.3 269.3L352.7 264.3L349.9 261.6L347.1 265.0L344.4 264.0L340.4 267.3L339.0 269.4L340.3 274.3L337.1 274.0L330.1 278.7L328.7 278.6L330.6 276.0L327.4 269.5L316.8 276.1L313.8 268.1L308.1 271.6L301.8 267.6L291.0 268.8L283.0 265.9Z" tabindex="0" role="button" aria-label="Coimbra"><title>Coimbra</title></path><path class="dist" data-district="Aveiro" d="M293.5 212.6L297.0 199.1L297.5 201.9L300.7 198.1L302.5 198.7L302.0 195.7L305.1 196.2L306.9 193.5L304.9 190.1L313.3 186.5L304.5 187.5L303.1 183.5L306.6 178.9L305.7 176.6L305.0 179.9L303.8 178.9L302.5 181.2L300.3 191.8L296.9 198.1L305.7 157.3L317.6 155.6L321.5 157.3L324.8 153.0L330.1 157.9L329.9 154.7L334.2 154.3L339.3 149.9L344.8 153.2L345.4 158.2L352.3 161.2L357.9 158.4L354.1 166.4L355.4 175.7L343.0 175.4L343.9 179.5L336.1 189.8L339.5 199.7L343.1 201.9L338.2 204.7L342.7 213.5L335.5 217.0L336.4 221.4L332.0 232.7L329.3 232.7L324.0 239.2L318.6 238.7L318.1 235.1L321.3 229.1L319.5 224.2L313.9 226.0L313.6 219.2L310.0 217.0L306.9 222.8L303.9 222.5L293.5 212.6Z" tabindex="0" role="button" aria-label="Aveiro"><title>Aveiro</title></path><path class="dist" data-district="Porto" d="M305.7 157.3L304.7 144.3L306.4 142.1L302.9 141.4L298.2 131.2L297.6 122.5L293.9 115.1L294.7 106.8L304.6 109.5L309.9 113.2L311.2 114.6L308.7 116.5L310.4 120.1L322.9 117.1L336.9 118.1L345.9 112.7L362.7 122.8L368.2 117.8L377.5 131.5L375.6 141.4L371.5 143.7L360.3 147.3L345.5 147.7L334.2 154.3L329.9 154.7L330.1 157.9L324.8 153.0L321.5 157.3L317.6 155.6L305.7 157.3Z" tabindex="0" role="button" aria-label="Porto"><title>Porto</title></path><path class="dist" data-district="Madeira" d="M67.7 263.3L64.3 256.4L66.5 259.3L67.7 263.3ZM49.0 248.1L47.9 250.5L45.3 251.5L37.3 251.2L24.7 245.1L21.0 240.9L20.3 238.1L24.4 233.5L31.7 238.2L40.9 236.1L48.5 241.2L56.2 242.5L51.4 244.7L49.0 248.1ZM76.8 219.3L75.3 221.0L73.2 220.6L76.8 215.4L80.0 215.2L79.9 217.5L80.9 219.0L76.8 219.3Z" tabindex="0" role="button" aria-label="Madeira"><title>Madeira</title></path><path class="dist" data-district="Açores" d="M122.3 99.6L123.2 100.9L121.4 101.3L120.0 100.4L122.3 99.6ZM120.0 77.6L121.1 78.7L120.8 80.5L114.6 81.7L112.7 80.8L111.2 80.8L109.1 78.9L108.5 77.9L108.8 76.5L110.1 76.4L111.2 77.1L113.8 78.5L114.8 78.0L117.6 77.7L120.0 77.6ZM69.1 62.5L70.3 63.5L67.8 63.5L66.8 64.3L65.8 63.4L63.0 63.5L61.4 61.5L61.4 60.3L62.5 59.6L64.4 59.8L67.4 61.9L69.1 62.5ZM60.3 58.6L60.6 59.7L58.3 60.7L56.3 58.5L57.6 58.3L58.4 57.3L60.3 58.6ZM72.9 58.4L74.9 59.4L73.9 60.0L71.4 58.7L69.7 58.0L67.9 57.3L67.2 56.4L65.5 55.0L70.4 56.8L72.9 58.4ZM88.2 56.1L87.6 57.3L85.3 57.5L82.8 56.8L81.6 54.4L83.3 53.2L86.0 53.4L87.7 54.8L88.2 56.1ZM71.3 47.7L69.9 47.2L70.0 45.6L72.0 46.7L71.3 47.7ZM14.9 34.9L16.0 35.5L16.2 37.1L15.4 38.8L14.0 38.8L13.5 37.8L13.6 36.6L14.0 34.9ZM16.5 29.2L17.1 30.1L16.2 31.0L15.8 29.9Z" tabindex="0" role="button" aria-label="Açores"><title>Açores</title></path><path class="dist" data-district="Viseu" d="M403.1 139.3L419.6 135.0L424.9 140.6L430.3 141.4L427.3 157.0L423.6 158.1L427.3 162.2L426.6 166.1L423.7 168.6L419.1 168.5L420.0 173.6L417.0 179.4L406.7 173.5L401.1 182.2L405.0 187.0L404.7 191.2L408.3 194.5L404.8 207.1L380.3 215.9L372.9 223.0L355.3 233.2L346.0 233.1L344.4 235.2L333.8 229.5L333.4 226.1L336.4 221.4L335.5 217.0L342.7 213.5L338.2 204.7L343.1 201.9L339.5 199.7L336.1 189.8L343.9 179.5L343.0 175.4L355.4 175.7L354.1 166.4L358.0 159.2L357.0 158.0L352.3 161.2L345.4 158.2L344.8 153.2L339.3 149.9L348.5 147.0L360.3 147.3L380.4 138.6L390.1 142.1L397.4 139.0L403.1 139.3Z" tabindex="0" role="button" aria-label="Viseu"><title>Viseu</title></path><g id="mapPoints"></g></svg><!--MAPA-FIM-->
-        <div class="maplegend" aria-label="Legenda do mapa">
+        <div class="maplegend" role="group" aria-label="Legenda do mapa">
           <span><i style="background:rgba(148,163,184,.16)"></i>0</span>
           <span><i style="background:rgba(56,189,248,.30)"></i>1</span>
           <span><i style="background:rgba(56,189,248,.52)"></i>2</span>
@@ -298,15 +306,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
         <p class="count" id="mapNote" role="status"></p>
         <div class="mapctl">
           <button type="button" class="play" id="mapPlay" aria-label="Reproduzir evolução mensal de 2026">▶</button>
-          <div class="hist" id="mapHist" aria-label="Casos por mês em 2026 — clica num mês para ver o mapa acumulado até esse mês"></div>
+          <div class="hist" id="mapHist" role="group" aria-label="Casos por mês em 2026 — clica num mês para ver o mapa acumulado até esse mês"></div>
         </div>
         <p class="count" id="mapPeriod"></p>
       </div>
       <div>
-        <h3>Por região</h3>
-        <div class="regionlist" id="regionChart" aria-label="Casos por região"></div>
-        <h3 style="margin-top:20px">Por distrito (tabela)</h3>
-        <table class="disttable" id="distTable" aria-label="Casos por distrito"></table>
+        <h3 id="regionChartHeading">Por região</h3>
+        <div class="regionlist" id="regionChart" role="group" aria-labelledby="regionChartHeading"></div>
+        <h3 id="distTableHeading" style="margin-top:20px">Por distrito (tabela)</h3>
+        <table class="disttable" id="distTable" aria-labelledby="distTableHeading"></table>
         <div class="rssbox"><a href="feed.xml">Subscrever RSS de casos novos</a><span class="count" style="margin:0">Casos novos no teu leitor de feeds.</span></div>
       </div>
     </div>
@@ -414,6 +422,14 @@ function card(i){
   </article>`;
 }
 
+function syncPressed(selector,predicate){
+  document.querySelectorAll(selector).forEach(b=>{
+    const on=!!predicate(b);
+    b.classList.toggle('active',on);
+    b.setAttribute('aria-pressed',String(on));
+  });
+}
+
 function render(focusKey){
   const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
   const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
@@ -423,11 +439,12 @@ function render(focusKey){
   const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
   [['q',q],['sector',sec],['status',st],['type',ty]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
-  document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
-  document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
-  document.querySelectorAll('#realMap .dist[data-district]').forEach(b=>b.classList.toggle('active',b.dataset.district===activeDistrict&&!!activeDistrict));
-  document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.region===activeDistrict&&!!activeDistrict));
+  syncPressed('#sectorChart .bar-row',b=>b.dataset.sector===sec&&!!sec);
+  syncPressed('#monthChart .month',b=>b.dataset.month===activeMonth&&!!activeMonth);
+  syncPressed('#realMap .dist[data-district]',b=>b.dataset.district===activeDistrict&&!!activeDistrict);
+  syncPressed('#regionChart .bar-row',b=>b.dataset.region===activeDistrict&&!!activeDistrict);
   document.querySelectorAll('#distTable tr[data-district]').forEach(r=>r.classList.toggle('active',r.dataset.district===activeDistrict&&!!activeDistrict));
+  syncPressed('#distTable button[data-district]',b=>b.dataset.district===activeDistrict&&!!activeDistrict);
   // Mudança de filtros repõe o estado das abas: sem filtros abre só o último mês;
   // com pesquisa/filtros abre todos os meses com resultados, para nada ficar escondido.
   const sig=JSON.stringify([q,sec,st,ty,activeMonth,activeDistrict]);
@@ -534,7 +551,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
 
   const maxS=Math.max(...Object.values(sectors));
-  $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');
+  $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" aria-pressed="false" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.addEventListener('click',()=>{
     $('sector').value=$('sector').value===b.dataset.sector?'':b.dataset.sector;render();
     document.getElementById('casos').scrollIntoView({behavior:'smooth'});
@@ -543,8 +560,8 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   const byMonth={};incidents.forEach(i=>{const k=i.occurredOn.slice(0,7);byMonth[k]=(byMonth[k]||0)+1});
   const maxM=Math.max(...Object.values(byMonth));
   $('monthChart').innerHTML=Array.from({length:12},(_,idx)=>{
-    const k='2026-'+String(idx+1).padStart(2,'0'),n=byMonth[k]||0;
-    return `<button type="button" class="month" data-month="${k}" title="${MONTHS[idx]}: ${n} casos"><b>${n||''}</b><span class="col" style="height:${Math.max(n/maxM*120,n?10:3)}px"></span><span>${MONTHS_SHORT[idx]}</span></button>`;
+    const k='2026-'+String(idx+1).padStart(2,'0'),n=byMonth[k]||0,unit=n===1?'caso':'casos';
+    return `<button type="button" class="month" data-month="${k}" aria-pressed="false" title="${MONTHS[idx]}: ${n} ${unit}"><b>${n||''}</b><span class="col" aria-hidden="true" style="height:${Math.max(n/maxM*120,n?10:3)}px"></span><span class="mlabel">${MONTHS_SHORT[idx]}</span><span class="sr-only"> — ${MONTHS[idx]}, ${n} ${unit}</span></button>`;
   }).join('');
   document.querySelectorAll('#monthChart .month').forEach(b=>b.addEventListener('click',()=>{
     activeMonth=activeMonth===b.dataset.month?'':b.dataset.month;render();
@@ -559,10 +576,12 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     const upto=incidents.filter(i=>+i.occurredOn.slice(5,7)<=mapUntil);
     const dc={};upto.forEach(i=>dc[i.district||'Nacional']=(dc[i.district||'Nacional']||0)+1);
     document.querySelectorAll('#realMap .dist').forEach(path=>{
-      const n=dc[path.dataset.district]||0;
-      path.setAttribute('class','dist '+clsFor(n));
-      path.setAttribute('aria-label',`${path.dataset.district}: ${n} casos — clicar para filtrar`);
-      path.querySelector('title').textContent=`${path.dataset.district}: ${n} casos`;
+      const n=dc[path.dataset.district]||0,unit=n===1?'caso':'casos';
+      const on=path.dataset.district===activeDistrict&&!!activeDistrict;
+      path.setAttribute('class','dist '+clsFor(n)+(on?' active':''));
+      path.setAttribute('aria-pressed',String(on));
+      path.setAttribute('aria-label',`${path.dataset.district}: ${n} ${unit} — clicar para filtrar`);
+      path.querySelector('title').textContent=`${path.dataset.district}: ${n} ${unit}`;
     });
     $('mapPoints').innerHTML=upto.filter(i=>MAP_POINTS[i.id]).map(i=>{
       const [x,y,label]=MAP_POINTS[i.id];
@@ -571,11 +590,14 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     const nac=dc['Nacional']||0;
     $('mapNote').textContent=`${upto.length} casos ${mapUntil>=12?'em 2026':'acumulados até '+MONTHS[mapUntil-1]}: ${upto.length-nac} localizados por distrito/região, ${nac} de âmbito nacional / sem distrito.`;
     $('mapPeriod').textContent=mapUntil>=12?'A mostrar o ano todo. Clica num mês ou em ▶ para ver a evolução.':`Acumulado até ${MONTHS[mapUntil-1]} de 2026. Clica em dezembro ou ▶/⏸ para continuar.`;
-    document.querySelectorAll('#mapHist button').forEach(b=>b.classList.toggle('sel',+b.dataset.month===mapUntil));
+    document.querySelectorAll('#mapHist button').forEach(b=>{const on=+b.dataset.month===mapUntil;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',String(on))});
     // tabela de distritos (ano todo, vista alternativa acessível)
     const all=countBy('district');
     $('distTable').innerHTML='<tr><th>Distrito/região</th><th>Casos</th></tr>'+
-      [...DISTRICTS,'Nacional'].map(name=>`<tr data-district="${esc(name)}"><td><button type="button" data-district="${esc(name)}">${name==='Nacional'?'Nacional / sem distrito':esc(name)}</button></td><td>${all[name]||0}</td></tr>`).join('');
+      [...DISTRICTS,'Nacional'].map(name=>{
+        const on=name===activeDistrict&&!!activeDistrict;
+        return `<tr data-district="${esc(name)}"${on?' class="active"':''}><td><button type="button" data-district="${esc(name)}" aria-pressed="${on}">${name==='Nacional'?'Nacional / sem distrito':esc(name)}</button></td><td>${all[name]||0}</td></tr>`;
+      }).join('');
     document.querySelectorAll('#distTable button').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.district)));
   }
   document.querySelectorAll('#realMap .dist').forEach(path=>{
@@ -586,8 +608,8 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   const byMonthAll={};incidents.forEach(i=>{const m=+i.occurredOn.slice(5,7);byMonthAll[m]=(byMonthAll[m]||0)+1});
   const maxH=Math.max(...Object.values(byMonthAll),1);
   $('mapHist').innerHTML=Array.from({length:12},(_,idx)=>{
-    const m=idx+1,n=byMonthAll[m]||0;
-    return `<button type="button" data-month="${m}" class="${m===12?'dec':''}" title="${MONTHS[idx]}: ${n} casos (mapa acumulado até ${MONTHS[idx]})" aria-label="${MONTHS[idx]}: ${n} casos"><span>${n||''}</span><span class="hbar" style="height:${Math.max(n/maxH*38,n?5:2)}px"></span><span>${MONTHS_SHORT[idx]}</span></button>`;
+    const m=idx+1,n=byMonthAll[m]||0,unit=n===1?'caso':'casos';
+    return `<button type="button" data-month="${m}" aria-pressed="${m===mapUntil}" class="${m===12?'dec':''}" title="${MONTHS[idx]}: ${n} ${unit} (mapa acumulado até ${MONTHS[idx]})"><span>${n||''}</span><span class="hbar" aria-hidden="true" style="height:${Math.max(n/maxH*38,n?5:2)}px"></span><span>${MONTHS_SHORT[idx]}</span><span class="sr-only"> — ${MONTHS[idx]}, ${n} ${unit}</span></button>`;
   }).join('');
   document.querySelectorAll('#mapHist button').forEach(b=>b.addEventListener('click',()=>{stopPlay();mapUntil=+b.dataset.month;paintMap()}));
   function stopPlay(){if(mapTimer){clearInterval(mapTimer);mapTimer=null;$('mapPlay').textContent='▶';$('mapPlay').setAttribute('aria-label','Reproduzir evolução mensal de 2026')}}
@@ -600,7 +622,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   const regionRows=Object.entries(regions).sort((a,b)=>b[1]-a[1]);
   const maxR=Math.max(...Object.values(regions),1);
   $('regionChart').innerHTML=regionRows.map(([r,n])=>{
-    return `<button type="button" class="bar-row" data-region="${esc(r)}" title="Filtrar por ${esc(r)}"><span>${esc(r)}</span><span class="bar"><i style="width:${n/maxR*100}%"></i></span><b>${n}</b></button>`;
+    return `<button type="button" class="bar-row" data-region="${esc(r)}" aria-pressed="false" title="Filtrar por ${esc(r)}"><span>${esc(r)}</span><span class="bar"><i style="width:${n/maxR*100}%"></i></span><b>${n}</b></button>`;
   }).join('');
   document.querySelectorAll('#regionChart .bar-row').forEach(b=>b.addEventListener('click',()=>pickDistrict(b.dataset.region)));
   paintMap();
@@ -617,7 +639,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
   $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
   render();
-}).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
+}).catch(()=>{$('list').innerHTML='<div class="empty" role="alert">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
 </body>
 </html>
