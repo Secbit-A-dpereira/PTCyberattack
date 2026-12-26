@@ -388,13 +388,39 @@ function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(
 function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
 
 const eur=v=>v.toLocaleString('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const contractItemsHtml=contracts=>contracts.map(c=>`<li><b>${esc(c.date)}</b> · <span class="bprice">${eur(c.price)}</span><br>${esc(c.object)}<br><span>${esc(c.supplier)}</span> · <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">BASE ↗</a></li>`).join('');
+let baseContractsPromise=null;
+function loadBaseContracts(){
+  if(!baseContractsPromise){
+    baseContractsPromise=fetch('base-contracts.json').then(r=>{
+      if(!r.ok) throw new Error(r.status);
+      return r.json();
+    }).catch(err=>{
+      baseContractsPromise=null;
+      throw err;
+    });
+  }
+  return baseContractsPromise;
+}
+const searchIndex=new Map();
+function buildSearchText(i){
+  const b=i.baseGov;
+  return [
+    i.entity, i.summary, i.sector, i.district||'Nacional', i.region,
+    i.attackType, i.status, i.status==='confirmado'?'confirmado':'por confirmar',
+    i.dateLabel, i.occurredOn, i.sourceName, i.sourceUrl,
+    b&&b.baseEntity, b&&b.nipc, b&&b.period, b&&b.note
+  ].filter(Boolean).join(' ').toLowerCase();
+}
 function baseBlock(i){
   const b=i.baseGov; if(!b) return '';
   if(b.status!=='publico') return `<div class="base"><div class="bhead">Portal BASE</div><p class="bnote">${esc(b.note||'Sem dados públicos de contratação.')}</p></div>`;
   const head=`<div class="base"><div class="bhead">Contratos cyber no Portal BASE · ${esc(b.period)}</div>`;
   if(!b.count) return head+`<p class="bnote">Sem contratos de cibersegurança explícitos identificados para ${esc(b.baseEntity)} (NIPC ${esc(b.nipc)}) em ${esc(b.period)}.${b.note?' '+esc(b.note):''}</p></div>`;
-  const items=b.contracts.map(c=>`<li><b>${esc(c.date)}</b> · <span class="bprice">${eur(c.price)}</span><br>${esc(c.object)}<br><span>${esc(c.supplier)}</span> · <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">BASE ↗</a></li>`).join('');
-  return head+`<div class="btotal">${eur(b.total)}</div><p class="bnote">${b.count} ${b.count===1?'contrato':'contratos'} · ${esc(b.baseEntity)} · NIPC ${esc(b.nipc)} · preço contratual, não despesa paga.${b.note?' '+esc(b.note):''}</p><details><summary>Timeline de compras (${b.count})</summary><ul>${items}</ul></details></div>`;
+  const details=Array.isArray(b.contracts)
+    ?`<details class="base-contracts" data-id="${esc(i.id)}" data-loaded="1"><summary>Timeline de compras (${b.count})</summary><ul>${contractItemsHtml(b.contracts)}</ul></details>`
+    :`<details class="base-contracts" data-id="${esc(i.id)}"><summary>Timeline de compras (${b.count})</summary></details>`;
+  return head+`<div class="btotal">${eur(b.total)}</div><p class="bnote">${b.count} ${b.count===1?'contrato':'contratos'} · ${esc(b.baseEntity)} · NIPC ${esc(b.nipc)} · preço contratual, não despesa paga.${b.note?' '+esc(b.note):''}</p>${details}</div>`;
 }
 // Slug da página do caso — mesma regra de gerar-paginas-caso.py (slugify);
 // em colisão o gerador acrescenta -<id>, aqui idem via mapa global de slugs.
@@ -418,7 +444,7 @@ function render(focusKey){
   const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
   const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
       &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)&&(!activeDistrict||(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict)
-      &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
+      &&(!q||(searchIndex.get(i.id)||'').includes(q)))
     .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
   const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
@@ -510,8 +536,10 @@ function aiRefresh(){const t=document.getElementById('aiPrompt');if(t)t.value=ai
   });
 })();
 
-fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+fetch('index-data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   incidents=d.incidents||[];
+  searchIndex.clear();
+  incidents.forEach(i=>searchIndex.set(i.id,buildSearchText(i)));
   buildCaseSlugs();
   const confirmed=incidents.filter(i=>i.status==='confirmado').length;
   $('total').textContent=incidents.length;
@@ -613,11 +641,48 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     openMonths.has(b.dataset.month)?openMonths.delete(b.dataset.month):openMonths.add(b.dataset.month);
     render(b.dataset.month);
   });
+  $('list').addEventListener('toggle',e=>{
+    const det=e.target;
+    if(!(det instanceof HTMLDetailsElement)||!det.classList.contains('base-contracts')||!det.open)return;
+    if(det.dataset.loaded==='1'||det.dataset.loading==='1')return;
+    det.querySelector('.bnote-err')?.remove();
+    det.dataset.loading='1';
+    const loadingEl=document.createElement('p');
+    loadingEl.className='bnote bnote-loading';
+    loadingEl.textContent='A carregar contratos…';
+    det.appendChild(loadingEl);
+    loadBaseContracts().then(map=>{
+      if(!det.isConnected)return;
+      loadingEl.remove();
+      delete det.dataset.loading;
+      const list=map[det.dataset.id]||[];
+      det.dataset.loaded='1';
+      if(list.length){
+        const ul=document.createElement('ul');
+        ul.innerHTML=contractItemsHtml(list);
+        det.appendChild(ul);
+      }else{
+        const emptyEl=document.createElement('p');
+        emptyEl.className='bnote';
+        emptyEl.textContent='Sem contratos disponíveis.';
+        det.appendChild(emptyEl);
+      }
+    }).catch(()=>{
+      if(!det.isConnected)return;
+      loadingEl.remove();
+      delete det.dataset.loading;
+      const errEl=document.createElement('p');
+      errEl.className='bnote bnote-err';
+      errEl.setAttribute('role','alert');
+      errEl.textContent='Não foi possível carregar os contratos do Portal BASE. Fecha e volta a abrir para tentar novamente.';
+      det.appendChild(errEl);
+    });
+  },true);
   $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
   $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
   render();
-}).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
+}).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>index-data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
 </body>
 </html>
