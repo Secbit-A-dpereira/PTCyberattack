@@ -5851,6 +5851,32 @@
    ]
   }
  ],
+ "externalSignals": [
+  {
+   "title": "Heymondo",
+   "dateLabel": "23 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Corretora espanhola de seguros de viagem com clientes em Portugal confirmou acesso não autorizado detetado a 19 dez, com descarga de relatórios com nome, email e n.º de documento/passaporte (TugaTech, 23 dez). Entidade estrangeira sem operação portuguesa autónoma — sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": null,
+   "sourceUrl": null
+  },
+  {
+   "title": "Cegid",
+   "dateLabel": "20 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "A fabricante francesa de software de gestão desligou por precaução as plataformas bancárias Cegid Relations Bancaires (CRB) e Cegid Serveur Bancaire (CSB) após um ataque detetado a 20 dez, com tentativas de teste em contas de empresas clientes da Qonto (TugaTech, com base no The Record). A Cegid tem presença forte em Portugal (Primavera, PHC), mas sem indicação pública de impacto nos sistemas usados no mercado português — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96306-ciberataque-a-cegid-desliga-plataformas-bancarias-apos-testes-em-contas-de-empresas"
+  },
+  {
+   "title": "11 milhões de registos",
+   "dateLabel": null,
+   "scopeLabel": "Fora da contagem",
+   "summary": "Anúncio em fórum de cibercrime (7 dez), conta nova a imitar o CNCS. CNCS/PJ a avaliar, sem indícios de exfiltração dessa escala — não entrou como caso.",
+   "sourceName": null,
+   "sourceUrl": null
+  }
+ ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
  "updatedAt": "2026-12-25T10:31:03Z",
