@@ -26,6 +26,10 @@
 :root{--bg:#070d18;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--border:#223655;--radius:18px}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55;overflow-x:clip}
 a{color:var(--accent)}a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus,.skip-link:focus-visible{position:fixed;left:16px;top:16px;width:auto;height:auto;overflow:visible;z-index:100;padding:10px 16px;border-radius:10px;background:var(--bg);color:var(--text);font-weight:800;text-decoration:none;border:2px solid var(--accent);outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+main:focus{outline:none}
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
 nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
 .logo{font-weight:900;letter-spacing:-.02em;font-size:22px;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
@@ -72,13 +76,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Saltar para o conteúdo principal</a>
 <header class="wrap">
   <nav>
     <a class="logo" href="../">PT<span>Cyberattack</span></a>
     <div class="navlinks"><a href="../#casos">Casos</a><a href="../#setores">Setores</a><a href="../#mapa">Mapa</a><a href="../#metodologia">Metodologia</a><a href="../feed.xml">RSS</a></div>
   </nav>
 </header>
-<main class="wrap">
+<main class="wrap" id="main-content" tabindex="-1">
   <p class="eyebrow">Caso · Administração pública · 2026</p>
   <h1>Biblioteca Nacional de Portugal</h1>
   <div class="meta">
@@ -97,7 +102,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   <section class="panel"><h2>Como se desenrolou</h2><ol class="timeline"><li><span class="tdate">7 de dezembro de 2026</span>Cinco sites da Biblioteca Nacional no mesmo servidor alterados pelo Panda_Gótico (catálogo, PORBASE, Depósito Legal, ISSN, ISMN).</li><li><span class="tdate">7 de dezembro de 2026</span>A BNP confirma depois intrusão e acesso não autorizado a servidores, sem alterações a registos bibliográficos.</li></ol></section>
   <section class="panel"><h2>Fontes</h2><ul class="sources"><li><a href="https://www.zone-h.org/archive/notifier=Panda_G%25C3%25B3tico" target="_blank" rel="noopener noreferrer">Zone-H ↗</a><span class="smeta">monitor de ransomware · <span class="pos-ok">corrobora</span></span></li></ul><p class="note">Posição face ao caso: <b>corrobora</b> sustenta a ocorrência, <b>contradiz</b> contesta-a (ex.: entidade sem indícios), <b>neutro</b> apenas regista.</p></section>
   <section class="panel base"><h2>Contratação pública (Portal BASE)</h2><p class="bhead">Contratos cyber no Portal BASE · 2023–2026</p><p class="bnote">Sem contratos de cibersegurança explícitos identificados para Biblioteca Nacional de Portugal (NIPC 501516980) em 2023–2026.</p></section>
-  <section class="panel"><h2>Outros casos em Administração pública</h2><ul class="related"><li><a href="protecao-civil-dos-acores-srpcba.html">Proteção Civil dos Açores (SRPCBA)</a><span>20 dez 2026 · Confirmado · Defacement</span></li><li><a href="autenticacao-gov-arte.html">Autenticação.gov (ARTE)</a><span>17 dez (reportado) 2026 · Confirmado · Autenticação não autorizada</span></li><li><a href="ministerio-da-justica-plataforma-digital-da-justica.html">Ministério da Justiça (Plataforma Digital da Justiça)</a><span>7–8 dez 2026 · Confirmado · Defacement</span></li><li><a href="ministerio-publico.html">Ministério Público</a><span>21 nov 2026 · Por confirmar · Defacement</span></li><li><a href="messes-do-exercito-servidor.html">Messes do Exército (servidor)</a><span>15 nov 2026 · Confirmado · Defacement</span></li><li><a href="asae.html">ASAE</a><span>15 nov 2026 · Confirmado · Defacement</span></li></ul></section>
+  <section class="panel"><h2>Outros casos em Administração pública</h2><ul class="related"><li><a href="protecao-civil-dos-acores-srpcba.html">Proteção Civil dos Açores (SRPCBA)</a><span>20 dez 2026 · Confirmado · Defacement</span></li><li><a href="autenticacao-gov-arte.html">Autenticação.gov (ARTE)</a><span>17 dez (reportado) 2026 · Confirmado · Autenticação não autorizada</span></li><li><a href="igamaot-inspecao-geral-da-agricultura-do-mar-do-ambiente-e-do-ordenamento-do-territorio.html">IGAMAOT — Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território</a><span>11 dez (revelado) 2026 · Por confirmar · Alegada fuga de dados</span></li><li><a href="dgrm-direcao-geral-de-recursos-naturais-seguranca-e-servicos-maritimos.html">DGRM — Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos</a><span>11 dez (revelado) 2026 · Por confirmar · Alegada fuga de dados</span></li><li><a href="gnr-guarda-nacional-republicana.html">GNR — Guarda Nacional Republicana</a><span>11 dez (revelado) 2026 · Por confirmar · Alegada fuga de dados</span></li><li><a href="ministerio-da-justica-plataforma-digital-da-justica.html">Ministério da Justiça (Plataforma Digital da Justiça)</a><span>7–8 dez 2026 · Confirmado · Defacement</span></li></ul></section>
   <a class="back" href="../#casos">← Voltar ao registo de casos</a>
 </main>
 <footer>
