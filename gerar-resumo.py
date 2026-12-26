@@ -129,6 +129,39 @@ def llms_txt(r):
 """
 
 
+INDEX_FIELDS = (
+    "id", "entity", "occurredOn", "dateLabel", "sector", "district", "region",
+    "attackType", "status", "summary", "sourceName", "sourceUrl", "baseGov",
+)
+
+
+def build_index_data(data):
+    slim_incidents = []
+    for inc in data.get("incidents", []):
+        item = {}
+        for k in INDEX_FIELDS:
+            if k not in inc:
+                continue
+            if k == "baseGov" and isinstance(inc[k], dict):
+                item[k] = {bk: bv for bk, bv in inc[k].items() if bk != "contracts"}
+            else:
+                item[k] = inc[k]
+        slim_incidents.append(item)
+    return {
+        "updatedAt": data.get("updatedAt"),
+        "incidents": slim_incidents,
+    }
+
+
+def build_base_contracts(data):
+    contracts_map = {}
+    for inc in data.get("incidents", []):
+        bg = inc.get("baseGov")
+        if isinstance(bg, dict) and bg.get("count", 0) > 0 and bg.get("contracts"):
+            contracts_map[str(inc["id"])] = bg["contracts"]
+    return contracts_map
+
+
 def main():
     path = BASE_DIR / "data.json"
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -144,10 +177,18 @@ def main():
         json.dumps({"resumo": resumo, "casosRecentes": recent_cases(data)},
                    ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (BASE_DIR / "llms.txt").write_text(llms_txt(resumo), encoding="utf-8")
+    index_data = build_index_data(data)
+    base_contracts = build_base_contracts(data)
+    (BASE_DIR / "index-data.json").write_text(
+        json.dumps(index_data, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8")
+    (BASE_DIR / "base-contracts.json").write_text(
+        json.dumps(base_contracts, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8")
     print(f"resumo: {resumo['total']} casos "
           f"({resumo['confirmados']} confirmados, "
           f"{resumo['porConfirmar']} por confirmar); "
-          f"resumo.json + llms.txt gerados")
+          f"resumo.json + llms.txt + index-data.json + base-contracts.json gerados")
 
 
 if __name__ == "__main__":
