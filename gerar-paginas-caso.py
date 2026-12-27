@@ -87,6 +87,16 @@ def base_block(c) -> str:
             f'<p class="bhead">{label}</p><p class="bnote">{esc(note)}</p></section>')
 
 
+def leak_pill(c) -> str:
+    """Pill de fuga de dados: confirmada (forte) ou alegada (suave)."""
+    st = (c.get("dataExposure") or {}).get("status")
+    if st == "confirmado":
+        return '<span class="tag leak-ok">Fuga de dados</span>'
+    if st == "alegado":
+        return '<span class="tag leak-warn">Fuga de dados alegada</span>'
+    return ""
+
+
 EXPOSURE_LABEL = {"confirmado": "exposição confirmada", "alegado": "exposição alegada",
                   "sem_evidencia": "sem evidência de exposição",
                   "desconhecido": "desconhecido"}
@@ -209,6 +219,7 @@ def case_page(c, cases) -> str:
   <h1>{esc(c['entity'])}</h1>
   <div class="meta">
     <span class="tag {'status-ok' if ok else 'status-warn'}">● {status_label}</span>
+    {leak_pill(c)}
     <span class="tag">{esc(c['dateLabel'])} 2026</span>
     <span class="tag">{esc(c['sector'])}</span>
     <span class="tag">{esc(geo_label)}</span>
