@@ -58,7 +58,7 @@ def truncate(s: str, n: int = 200) -> str:
 
 
 CSS = """
-:root{--bg:#070d18;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--border:#223655;--radius:18px}
+:root{--bg:#070d18;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55;overflow-x:clip}
 a{color:var(--accent)}a:hover{text-decoration:underline}
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
@@ -70,6 +70,8 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 18px}
 .tag{border:1px solid var(--border);border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.03)}
 .tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
+.tag.leak-ok{color:#fff;background:rgba(251,113,133,.85);border-color:rgba(251,113,133,.9);font-weight:800}
+.tag.leak-warn{color:var(--danger);border-color:rgba(251,113,133,.55);border-style:dashed;background:rgba(251,113,133,.08)}
 .panel{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin:16px 0}
 .panel h2{margin:0 0 12px;font-size:20px;letter-spacing:-.01em}
 .summary{font-size:17px;color:var(--text);margin:0}
@@ -135,6 +137,16 @@ def base_block(c) -> str:
     label = "Análise BASE pendente" if pending else "Portal BASE"
     return (f'<section class="panel base"><h2>Contratação pública (Portal BASE)</h2>'
             f'<p class="bhead">{label}</p><p class="bnote">{esc(note)}</p></section>')
+
+
+def leak_pill(c) -> str:
+    """Pill de fuga de dados: confirmada (forte) ou alegada (suave)."""
+    st = (c.get("dataExposure") or {}).get("status")
+    if st == "confirmado":
+        return '<span class="tag leak-ok">Fuga de dados</span>'
+    if st == "alegado":
+        return '<span class="tag leak-warn">Fuga de dados alegada</span>'
+    return ""
 
 
 EXPOSURE_LABEL = {"confirmado": "exposição confirmada", "alegado": "exposição alegada",
@@ -260,6 +272,7 @@ def case_page(c, cases) -> str:
   <h1>{esc(c['entity'])}</h1>
   <div class="meta">
     <span class="tag {'status-ok' if ok else 'status-warn'}">● {status_label}</span>
+    {leak_pill(c)}
     <span class="tag">{esc(c['dateLabel'])} 2026</span>
     <span class="tag">{esc(c['sector'])}</span>
     <span class="tag">{esc(geo_label)}</span>
