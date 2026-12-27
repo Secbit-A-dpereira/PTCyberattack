@@ -70,7 +70,7 @@ h1{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 18px}
 .tag{border:1px solid var(--border);border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.03)}
 .tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
-.tag.leak-ok{color:#fff;background:rgba(251,113,133,.85);border-color:rgba(251,113,133,.9);font-weight:800}
+.tag.leak-ok{color:#fff;background:#be123c;border-color:#be123c;font-weight:800}
 .tag.leak-warn{color:var(--danger);border-color:rgba(251,113,133,.55);border-style:dashed;background:rgba(251,113,133,.08)}
 .panel{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin:16px 0}
 .panel h2{margin:0 0 12px;font-size:20px;letter-spacing:-.01em}

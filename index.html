@@ -107,9 +107,12 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-bottom:10px}
 .tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.03)}
 .tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
-.tag.leak-ok{color:#fff;background:rgba(251,113,133,.85);border-color:rgba(251,113,133,.9);font-weight:800}
+.tag.leak-ok{color:#fff;background:#be123c;border-color:#be123c;font-weight:800}
 .tag.leak-warn{color:var(--danger);border-color:rgba(251,113,133,.55);border-style:dashed;background:rgba(251,113,133,.08)}
-button.tag{font:inherit;font-size:inherit;cursor:pointer}button.tag:hover{filter:brightness(1.15)}button.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.tag{font:inherit;font-size:inherit;cursor:pointer}button.tag:hover{filter:brightness(1.12)}button.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.leak-pill{display:inline-flex;align-items:center;gap:5px;transition:box-shadow .15s,border-color .15s,filter .15s}
+button.leak-pill svg{width:11px;height:11px;flex-shrink:0}
+button.leak-pill.active,button.leak-pill[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 .card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card h4 a{color:var(--text);text-decoration:none}.card h4 a:hover{color:var(--accent);text-decoration:underline}.card p{color:var(--muted);margin:0 0 14px}
 .cardlinks{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .case-link{font-weight:800;text-decoration:none}.case-link:hover{text-decoration:underline}
@@ -408,11 +411,26 @@ let caseSlugs={};
 function buildCaseSlugs(){caseSlugs={};const used=new Set();
   [...incidents].sort((a,b)=>a.id-b.id).forEach(i=>{let s=slugify(i.entity);if(used.has(s))s=`${s}-${i.id}`;used.add(s);caseSlugs[i.id]=s})}
 const caseUrl=i=>`caso/${caseSlugs[i.id]||slugify(i.entity)}.html`;
+const FILTER_ICON='<svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M2.628 1.601C5.028 1.206 7.49 1 10 1s4.973.206 7.372.601a.75.75 0 01.628.74v2.288a2.25 2.25 0 01-.659 1.59l-4.682 4.683a2.25 2.25 0 00-.659 1.59v3.037c0 .684-.31 1.33-.844 1.757l-1.937 1.55A.75.75 0 018 18.25v-5.757a2.25 2.25 0 00-.659-1.591L2.659 6.22A2.25 2.25 0 012 4.629V2.34a.75.75 0 01.628-.74z"/></svg>';
 function leakPill(i){
   const st=(i.dataExposure||{}).status;
-  if(st==='confirmado')return `<button type="button" class="tag leak-ok leak-pill" data-leak="confirmado" title="Filtrar casos com fuga de dados confirmada">Fuga de dados</button>`;
-  if(st==='alegado')return `<button type="button" class="tag leak-warn leak-pill" data-leak="alegado" title="Filtrar casos com fuga de dados alegada">Fuga de dados alegada</button>`;
+  const activeLeak=$('leak')?$('leak').value:'';
+  if(st==='confirmado'){
+    const on=activeLeak==='confirmado';
+    return `<button type="button" class="tag leak-ok leak-pill${on?' active':''}" data-leak="confirmado" aria-pressed="${on}" title="Filtrar casos com fuga de dados confirmada (clicar de novo para limpar)">${FILTER_ICON}Fuga de dados</button>`;
+  }
+  if(st==='alegado'){
+    const on=activeLeak==='alegado';
+    return `<button type="button" class="tag leak-warn leak-pill${on?' active':''}" data-leak="alegado" aria-pressed="${on}" title="Filtrar casos com fuga de dados alegada (clicar de novo para limpar)">${FILTER_ICON}Fuga de dados alegada</button>`;
+  }
   return '';
+}
+function syncLeakPills(leak){
+  document.querySelectorAll('.leak-pill').forEach(p=>{
+    const on=!!leak&&p.dataset.leak===leak;
+    p.classList.toggle('active',on);
+    p.setAttribute('aria-pressed',String(on));
+  });
 }
 function card(i){
   const ok=i.status==='confirmado';
@@ -443,7 +461,7 @@ function render(focusKey){
   // com pesquisa/filtros abre todos os meses com resultados, para nada ficar escondido.
   const sig=JSON.stringify([q,sec,st,ty,leak,activeMonth,activeDistrict]);
   if(sig!==prevFilterSig){openMonths=null;prevFilterSig=sig}
-  if(!rows.length){currentKeys=[];currentOpen=[];$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';return}
+  if(!rows.length){currentKeys=[];currentOpen=[];$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';syncLeakPills(leak);return}
   const groups={};rows.forEach(i=>{const k=i.occurredOn.slice(0,7);(groups[k]??=[]).push(i)});
   const keys=Object.keys(groups).sort().reverse();
   currentKeys=keys;
@@ -464,6 +482,7 @@ function render(focusKey){
       </div>
     </div>`;
   }).join('')+'</div>';
+  syncLeakPills(leak);
   if(focusKey){const b=document.querySelector(`.month-tab[data-month="${focusKey}"]`);if(b)b.focus()}
 }
 
@@ -542,7 +561,16 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
 
   const latest=[...incidents].sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id)[0];
   if(latest){const el=$('latest');el.hidden=false;
-    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2><p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;}
+    const lp=leakPill(latest);
+    el.innerHTML=`<div class="eyebrow">Caso mais recente · ${esc(latest.dateLabel)} 2026</div><h2>${esc(latest.entity)}</h2>${lp?`<div class="meta">${lp}</div>`:''}<p>${esc(latest.summary)}</p><div class="cardlinks"><a class="case-link" href="${caseUrl(latest)}">Ver caso →</a>${latest.sourceUrl?`<a class="source" href="${esc(latest.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(latest.sourceName)} ↗</a>`:''}</div>`;
+    el.addEventListener('click',e=>{
+      const pill=e.target.closest('.leak-pill');
+      if(!pill)return;
+      $('leak').value=$('leak').value===pill.dataset.leak?'':pill.dataset.leak;
+      render();
+      document.getElementById('casos').scrollIntoView({behavior:'smooth'});
+    });
+  }
 
   const maxS=Math.max(...Object.values(sectors));
   $('sectorChart').innerHTML=top.map(([s,n])=>`<button type="button" class="bar-row" data-sector="${esc(s)}" title="Filtrar por ${esc(s)}"><span>${esc(s)}</span><span class="bar"><i style="width:${n/maxS*100}%"></i></span><b>${n}</b></button>`).join('');
@@ -622,7 +650,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   ['q','sector','status','type','leak'].forEach(id=>$(id).addEventListener('input',()=>render()));
   $('list').addEventListener('click',e=>{
     const pill=e.target.closest('.leak-pill');
-    if(pill){$('leak').value=pill.dataset.leak;render();return}
+    if(pill){$('leak').value=$('leak').value===pill.dataset.leak?'':pill.dataset.leak;render();return}
     const b=e.target.closest('.month-tab');if(!b)return;
     if(!openMonths)openMonths=new Set(currentOpen);
     openMonths.has(b.dataset.month)?openMonths.delete(b.dataset.month):openMonths.add(b.dataset.month);

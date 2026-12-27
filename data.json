@@ -1090,10 +1090,8 @@
    "summary": "Acesso externo indevido durante a noite; email e comunicações em baixo.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -1427,8 +1425,10 @@
    "summary": "Anunciada a venda de 120 GB. A origem foi um servidor de desenvolvimento de um prestador contratado em 2025; dados não classificados e candidaturas.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "desconhecido",
-    "categories": []
+    "status": "confirmado",
+    "categories": [
+     "outros dados"
+    ]
    },
    "defacement": false,
    "disclosedOn": null,
@@ -1620,10 +1620,8 @@
    "summary": "Telemóvel de Nuno Melo invadido e usado para enviar mensagens em seu nome. A Comissão para a Proteção de Dados pediu esclarecimentos ao Governo.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -1727,10 +1725,8 @@
    "summary": "Fotografias do site do instituto da habitação trocadas por um panda acampado.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": true,
    "disclosedOn": null,
@@ -1774,10 +1770,8 @@
    "summary": "Contas de email da junta usadas para enviar a pais pedidos de pagamento fraudulentos.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -1843,10 +1837,8 @@
    "summary": "Ataque noturno que afetou todos os sistemas informáticos do município; email e telefones fixos em baixo.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -1885,8 +1877,10 @@
    "summary": "Dados de um grupo reduzido de clientes e prestadores: NIF, telefone, email e números de encomenda. Sem passwords nem pagamentos.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "sem_evidencia",
-    "categories": []
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
    },
    "defacement": false,
    "disclosedOn": null,
@@ -3037,10 +3031,8 @@
    "summary": "Cinco sites no mesmo servidor alterados pelo Panda_Gótico (catálogo, PORBASE, Depósito Legal, ISSN, ISMN); a BNP confirmou depois intrusão e acesso não autorizado a servidores, sem alterações a registos bibliográficos.",
    "actor": "Gothic Panda",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "outros dados"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": true,
    "disclosedOn": null,
@@ -4830,10 +4822,8 @@
    "summary": "A Vimágua EIM SA confirmou atividade maliciosa em servidores com dados pessoais de clientes (nome e contactos) entre 9 e 10 dez; acesso ou extração de dados não confirmado nem excluído. SIG isolado da Internet, investigação forense e notificação à CNPD.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "sem_evidencia",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -5075,10 +5065,8 @@
    "summary": "A Endesa bloqueou por precaução o acesso à My Endesa, a sua área de cliente em Portugal, após um incidente de cibersegurança num fornecedor tecnológico não identificado. A empresa diz não ter encontrado, até ao momento, sinais de acesso indevido a dados de clientes, e o fornecimento de eletricidade e gás não foi afetado.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "sem_evidencia",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -5214,10 +5202,8 @@
    "summary": "Incidente de segurança no fornecedor da plataforma de gestão comercial: atividade maliciosa e acessos não autorizados a sistemas internos do fornecedor. Dados de clientes (nome, identificação, morada, contactos/faturação) poderão ter sido acedidos; sem confirmação de exfiltração. Incidente comunicado à CNPD.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "sem_evidencia",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -5609,10 +5595,8 @@
    "summary": "A junta alertou oficialmente, a 5 nov, ter sido alvo de ataque informático e pediu para não abrirem emails em seu nome; nesse dia circularam emails fraudulentos de fatura eletrónica em nome da freguesia (Terra Ruiva, 6 nov).",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
@@ -5651,10 +5635,8 @@
    "summary": "Piratas informáticos assumiram o controlo da conta profissional Meta da empresa proprietária, eliminaram a página de Facebook da estação e comprometeram a conta de Instagram do diretor. Uma tentativa contra o site foi travada; a estação preparava queixa contra suspeitos identificados.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "outros dados"
-    ]
+    "status": "desconhecido",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
