@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 97,
-  "confirmados": 67,
+  "total": 98,
+  "confirmados": 68,
   "porConfirmar": 30,
-  "atualizadoEm": "2026-12-29T08:00:00Z",
+  "atualizadoEm": "2026-12-29T18:33:47Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,15 +15,15 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 42
+   "2026-12": 43
   },
   "casosPorSetor": {
    "Autarquias": 19,
    "Administração pública": 18,
+   "Banca e finanças": 9,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
-   "Banca e finanças": 8,
    "Educação": 7,
    "Indústria e construção": 6,
    "Transportes e logística": 5,
@@ -57,10 +57,11 @@
    "Acesso indevido a dados de clientes": 1,
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
-   "Ocorrência informática": 1
+   "Ocorrência informática": 1,
+   "Ciberataque": 1
   },
   "geografia": {
-   "nacional": 60,
+   "nacional": 61,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
@@ -82,7 +83,7 @@
     "Açores": 2,
     "Centro": 10,
     "Madeira": 2,
-    "Nacional": 60,
+    "Nacional": 61,
     "Norte": 7,
     "Península de Setúbal": 1,
     "Área Metropolitana de Lisboa": 7
@@ -110,6 +111,16 @@
   }
  },
  "casosRecentes": [
+  {
+   "entidade": "Bison Bank",
+   "data": "2026-12-29",
+   "estado": "confirmado",
+   "setor": "Banca e finanças",
+   "tipoAtaque": "Ciberataque",
+   "distrito": "Nacional",
+   "fonte": "Público",
+   "fonteUrl": "https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619"
+  },
   {
    "entidade": "CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro",
    "data": "2026-12-29",
@@ -249,16 +260,6 @@
    "distrito": "Açores",
    "fonte": "CrimeSite (Lusa/Público)",
    "fonteUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443"
-  },
-  {
-   "entidade": "GoFit (Lisboa)",
-   "data": "2026-12-19",
-   "estado": "confirmado",
-   "setor": "Política e sociedade",
-   "tipoAtaque": "Acesso indevido a dados de clientes",
-   "distrito": "Lisboa",
-   "fonte": "CA Notícias",
-   "fonteUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/"
   }
  ]
 }

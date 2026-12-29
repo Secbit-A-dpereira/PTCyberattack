@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 97,
-  "confirmados": 67,
+  "total": 98,
+  "confirmados": 68,
   "porConfirmar": 30,
-  "atualizadoEm": "2026-12-29T08:00:00Z",
+  "atualizadoEm": "2026-12-29T18:33:47Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,15 +15,15 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 42
+   "2026-12": 43
   },
   "casosPorSetor": {
    "Autarquias": 19,
    "Administração pública": 18,
+   "Banca e finanças": 9,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
-   "Banca e finanças": 8,
    "Educação": 7,
    "Indústria e construção": 6,
    "Transportes e logística": 5,
@@ -57,10 +57,11 @@
    "Acesso indevido a dados de clientes": 1,
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
-   "Ocorrência informática": 1
+   "Ocorrência informática": 1,
+   "Ciberataque": 1
   },
   "geografia": {
-   "nacional": 60,
+   "nacional": 61,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
@@ -82,7 +83,7 @@
     "Açores": 2,
     "Centro": 10,
     "Madeira": 2,
-    "Nacional": 60,
+    "Nacional": 61,
     "Norte": 7,
     "Península de Setúbal": 1,
     "Área Metropolitana de Lisboa": 7
@@ -128,7 +129,7 @@
    "Leiria": 2,
    "Lisboa": 7,
    "Madeira": 2,
-   "Nacional": 60,
+   "Nacional": 61,
    "Porto": 5,
    "Setúbal": 1,
    "Évora": 4
@@ -140,7 +141,7 @@
    "Açores": 2,
    "Centro": 10,
    "Madeira": 2,
-   "Nacional": 60,
+   "Nacional": 61,
    "Norte": 7,
    "Península de Setúbal": 1,
    "Área Metropolitana de Lisboa": 7
@@ -4873,7 +4874,7 @@
    "sourceName": "SOCRadar / ransomware.live",
    "sourceUrl": "https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35",
    "status": "por_confirmar",
-   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar.",
+   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07; até às 18:30 desse dia não foi encontrada divulgação dos dados nem confirmação nova. Ataque por confirmar.",
    "actor": "n0n",
    "dataExposure": {
     "status": "alegado",
@@ -4885,7 +4886,7 @@
    },
    "defacement": false,
    "disclosedOn": null,
-   "updatedOn": "2026-12-24",
+   "updatedOn": "2026-12-29",
    "sources": [
     {
      "name": "SOCRadar",
@@ -4895,7 +4896,7 @@
     },
     {
      "name": "ransomware.live",
-     "url": null,
+     "url": "https://www.ransomware.live/id/RmlkZWxpZGFkZUBOMG4",
      "type": "monitor de ransomware",
      "position": "corrobora"
     },
@@ -4921,7 +4922,7 @@
     },
     {
      "date": "2026-12-29",
-     "text": "Prazo alegado pelo grupo para divulgar os dados."
+     "text": "Prazo alegado pelo grupo (17:07) vencido; até às 18:30 não foi encontrada divulgação dos dados nem confirmação nova — caso continua por confirmar."
     }
    ]
   },
@@ -6007,10 +6008,50 @@
      "text": "Grupo Wasp lista a CCDRC no site de fuga de dados, com prazo de publicação anunciado para 12 de janeiro de 2027; sem confirmação pública da entidade."
     }
    ]
+  },
+  {
+   "id": 98,
+   "entity": "Bison Bank",
+   "sector": "Banca e finanças",
+   "attackType": "Ciberataque",
+   "status": "confirmado",
+   "occurredOn": "2026-12-29",
+   "dateLabel": "dez (revelado a 29 dez)",
+   "summary": "O Bison Bank, instituição financeira portuguesa de capital chinês, confirmou ter sido alvo de um ciberataque em dezembro, sem data exata divulgada. O banco garantiu não terem sido identificados acessos não autorizados às contas dos clientes nem movimentações fraudulentas de fundos resultantes do ataque (Público, 29 dez).",
+   "sourceName": "Público",
+   "sourceUrl": "https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-29",
+   "sources": [
+    {
+     "name": "Público",
+     "url": "https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "Público noticia que o Bison Bank confirmou ter sido alvo de um ciberataque em dezembro (data exata não divulgada), sem acessos não autorizados às contas dos clientes nem movimentações fraudulentas identificados."
+    }
+   ]
   }
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-29T08:00:00Z",
+ "updatedAt": "2026-12-29T18:33:47Z",
  "year": 2026
 }
