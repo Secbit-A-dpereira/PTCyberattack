@@ -10,16 +10,16 @@
 <link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="PTCyberattack — 94 ciberataques em Portugal em 2026">
-<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 94 casos, por setor, com notícias associadas. Por Daniel Pereira.">
+<meta property="og:title" content="PTCyberattack — 97 ciberataques em Portugal em 2026">
+<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 97 casos, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — 94 casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — 97 casos registados em Portugal em 2026">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PTCyberattack — 94 ciberataques em Portugal em 2026">
+<meta name="twitter:title" content="PTCyberattack — 97 ciberataques em Portugal em 2026">
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
@@ -410,7 +410,7 @@ const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','ago
 const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 let incidents=[], activeMonth='', activeDistrict='';
 let mapUntil=12, mapTimer=null; // mapa acumulado até ao mês mapUntil (12 = ano todo)
-const MAP_POINTS={"1": [433.4, 211.1, "Guarda"], "4": [260.9, 414.3, "Lisboa"], "6": [378.5, 231.0, "Oliveira do Hospital"], "9": [403.1, 501.6, "Serpa"], "10": [322.1, 120.8, "Santo Tirso"], "12": [328.3, 248.5, "Coimbra"], "13": [308.1, 141.5, "Porto"], "14": [372.4, 605.1, "Faro"], "15": [305.8, 199.4, "Aveiro"], "20": [308.5, 175.0, "Ovar"], "26": [326.7, 98.2, "Braga"], "27": [315.6, 167.5, "Santa Maria da Feira"], "29": [238.9, 405.4, "Sintra"], "33": [348.2, 118.2, "Felgueiras"], "34": [308.1, 141.5, "Porto"], "37": [245.7, 417.0, "Oeiras"], "38": [374.4, 431.8, "Évora"], "39": [346.3, 423.0, "Montemor-o-Novo"], "48": [40.6, 249.8, "Funchal"], "49": [60.0, 57.1, "Angra do Heroísmo"], "51": [243.5, 390.3, "Mafra"], "58": [84.7, 57.1, "Angra do Heroísmo"], "61": [351.3, 520.5, "Aljustrel"], "69": [291.8, 299.9, "Leiria"], "70": [408.6, 447.6, "Reguengos de Monsaraz"], "71": [419.7, 408.1, "Vila Viçosa"], "72": [339.1, 109.7, "Guimarães"], "75": [284.3, 436.5, "Setúbal"], "76": [260.9, 414.3, "Lisboa"], "80": [291.8, 299.9, "Leiria"], "81": [263.1, 412.0, "Lisboa"], "82": [77.2, 219.0, "Porto Santo"], "84": [325.1, 206.7, "Águeda"], "88": [260.9, 414.3, "Lisboa"], "89": [330.6, 579.0, "São Marcos da Serra"], "90": [308.1, 141.5, "Porto"]};
+const MAP_POINTS={"1": [433.4, 211.1, "Guarda"], "4": [260.9, 414.3, "Lisboa"], "6": [378.5, 231.0, "Oliveira do Hospital"], "9": [403.1, 501.6, "Serpa"], "10": [322.1, 120.8, "Santo Tirso"], "12": [328.3, 248.5, "Coimbra"], "13": [308.1, 141.5, "Porto"], "14": [372.4, 605.1, "Faro"], "15": [305.8, 199.4, "Aveiro"], "20": [308.5, 175.0, "Ovar"], "26": [326.7, 98.2, "Braga"], "27": [315.6, 167.5, "Santa Maria da Feira"], "29": [238.9, 405.4, "Sintra"], "33": [348.2, 118.2, "Felgueiras"], "34": [308.1, 141.5, "Porto"], "37": [245.7, 417.0, "Oeiras"], "38": [374.4, 431.8, "Évora"], "39": [346.3, 423.0, "Montemor-o-Novo"], "48": [40.6, 249.8, "Funchal"], "49": [60.0, 57.1, "Angra do Heroísmo"], "51": [243.5, 390.3, "Mafra"], "58": [84.7, 57.1, "Angra do Heroísmo"], "61": [351.3, 520.5, "Aljustrel"], "69": [291.8, 299.9, "Leiria"], "70": [408.6, 447.6, "Reguengos de Monsaraz"], "71": [419.7, 408.1, "Vila Viçosa"], "72": [339.1, 109.7, "Guimarães"], "75": [284.3, 436.5, "Setúbal"], "76": [260.9, 414.3, "Lisboa"], "80": [291.8, 299.9, "Leiria"], "81": [263.1, 412.0, "Lisboa"], "82": [77.2, 219.0, "Porto Santo"], "84": [325.1, 206.7, "Águeda"], "88": [260.9, 414.3, "Lisboa"], "89": [330.6, 579.0, "São Marcos da Serra"], "90": [308.1, 141.5, "Porto"], "97": [328.3, 248.5, "Coimbra"]};
 let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
 
 function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(c).sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=`${v} (${c[v]})`;$(id).appendChild(o)})}

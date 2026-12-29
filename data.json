@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 94,
-  "confirmados": 65,
-  "porConfirmar": 29,
-  "atualizadoEm": "2026-12-25T10:31:03Z",
+  "total": 97,
+  "confirmados": 67,
+  "porConfirmar": 30,
+  "atualizadoEm": "2026-12-29T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,16 +15,16 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 39
+   "2026-12": 42
   },
   "casosPorSetor": {
    "Autarquias": 19,
-   "Administração pública": 16,
+   "Administração pública": 18,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
+   "Água e energia": 8,
    "Banca e finanças": 8,
    "Educação": 7,
-   "Água e energia": 7,
    "Indústria e construção": 6,
    "Transportes e logística": 5,
    "Saúde": 4,
@@ -34,13 +34,13 @@
   "casosPorTipoAtaque": {
    "Defacement": 15,
    "Intrusão": 14,
-   "Ransomware (reivindicado)": 11,
+   "Ransomware (reivindicado)": 12,
    "Fuga de dados": 9,
    "Ransomware": 8,
    "Alegada fuga de dados": 8,
    "Ataque a fornecedor": 5,
-   "Fuga via fornecedor": 3,
-   "Acesso indevido a dados": 2,
+   "Fuga via fornecedor": 4,
+   "Acesso indevido a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
    "Cadeia de fornecimento": 1,
@@ -60,16 +60,16 @@
    "Ocorrência informática": 1
   },
   "geografia": {
-   "nacional": 55,
+   "nacional": 60,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
     "Aveiro": 4,
     "Évora": 4,
+    "Coimbra": 3,
     "Açores": 2,
     "Beja": 2,
     "Braga": 2,
-    "Coimbra": 2,
     "Faro": 2,
     "Leiria": 2,
     "Madeira": 2,
@@ -80,9 +80,9 @@
     "Alentejo": 6,
     "Algarve": 2,
     "Açores": 2,
-    "Centro": 9,
+    "Centro": 10,
     "Madeira": 2,
-    "Nacional": 55,
+    "Nacional": 60,
     "Norte": 7,
     "Península de Setúbal": 1,
     "Área Metropolitana de Lisboa": 7
@@ -122,13 +122,13 @@
    "Açores": 2,
    "Beja": 2,
    "Braga": 2,
-   "Coimbra": 2,
+   "Coimbra": 3,
    "Faro": 2,
    "Guarda": 1,
    "Leiria": 2,
    "Lisboa": 7,
    "Madeira": 2,
-   "Nacional": 55,
+   "Nacional": 60,
    "Porto": 5,
    "Setúbal": 1,
    "Évora": 4
@@ -138,9 +138,9 @@
    "Alentejo": 6,
    "Algarve": 2,
    "Açores": 2,
-   "Centro": 9,
+   "Centro": 10,
    "Madeira": 2,
-   "Nacional": 55,
+   "Nacional": 60,
    "Norte": 7,
    "Península de Setúbal": 1,
    "Área Metropolitana de Lisboa": 7
@@ -5849,6 +5849,164 @@
      "text": "Publicação em fórum da dark web disponibiliza ficheiros alegadamente desta entidade, sem confirmação pública nem validação independente (TugaTech)."
     }
    ]
+  },
+  {
+   "id": 95,
+   "entity": "Automóvel Online (IRN)",
+   "sector": "Administração pública",
+   "attackType": "Acesso indevido a dados",
+   "status": "confirmado",
+   "occurredOn": "2026-12-22",
+   "dateLabel": "22 dez (revelado a 28 dez)",
+   "summary": "Incidente de segurança na plataforma Automóvel Online do Instituto dos Registos e do Notariado (IRN) permitiu a emissão e descarga automatizadas e não autorizadas de certidões permanentes do registo automóvel, com nomes e moradas de proprietários e dados de encargos registados (sem contactos nem dados bancários). O IRN cancelou os códigos de acesso às certidões indevidas, bloqueou a conta envolvida e notificou a CNPD; integridade e disponibilidade do registo sem impacto, segundo o instituto. Volume de certidões e proprietários abrangidos não divulgados (TugaTech/Observador/ECO, 28 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96371-incidente-de-seguranca-na-automovel-online-expoe-nomes-e-moradas-em-portugal",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "sem_adjudicante",
+    "note": "Entidade pública (IRN): análise BASE pendente."
+   },
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-28",
+   "updatedOn": "2026-12-28",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96371-incidente-de-seguranca-na-automovel-online-expoe-nomes-e-moradas-em-portugal",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/28/incidente-de-seguranca-na-plataforma-automovel-online-deu-acesso-a-nomes-e-moradas-de-condutores",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/28/falha-de-seguranca-no-automovel-online-expoe-dados-de-proprietarios-de-veiculos",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "Incidente de segurança na plataforma Automóvel Online: emissão e descarga automatizadas e não autorizadas de certidões permanentes do registo automóvel."
+    },
+    {
+     "date": "2026-12-28",
+     "text": "IRN divulga o incidente: códigos de acesso cancelados, conta envolvida bloqueada e CNPD notificada; alerta aos proprietários para contactos fraudulentos."
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "entity": "Repsol Portugal",
+   "sector": "Água e energia",
+   "attackType": "Fuga via fornecedor",
+   "status": "confirmado",
+   "occurredOn": "2026-12-07",
+   "dateLabel": "7 dez (revelado a 28 dez)",
+   "summary": "A Repsol notificou consumidores em Portugal de um incidente de segurança a 7 de dezembro numa plataforma externa gerida por um prestador de serviços, com extração indevida de dados pessoais (nome e apelidos, telefone, email e NIF) de pessoas que mantiveram contactos comerciais para eletricidade ou gás, mesmo sem contrato celebrado. Sem dados bancários nem categorias especiais identificados. A empresa suspendeu o serviço afetado e comunicou o caso à CNPD e ao CNCS; número de pessoas abrangidas e identidade do prestador não divulgados (TugaTech/Observador, 28 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96388-repsol-sofre-incidente-informatico-em-portugal-que-expoe-nif-email-e-telefone",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-28",
+   "updatedOn": "2026-12-28",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96388-repsol-sofre-incidente-informatico-em-portugal-que-expoe-nif-email-e-telefone",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/28/incidente-de-seguranca-tera-exposto-dados-de-clientes-da-repsol",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "Pplware",
+     "url": "https://pplware.sapo.pt/informacao/repsol-sofre-incidente-de-ciberseguranca-dados-pessoais-de-clientes-expostos",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-07",
+     "text": "Incidente de segurança em plataforma externa gerida por prestador de serviços, com extração indevida de dados pessoais de contactos comerciais de eletricidade/gás."
+    },
+    {
+     "date": "2026-12-28",
+     "text": "Repsol notifica consumidores em Portugal; caso comunicado à CNPD e ao CNCS e noticiado pelo TugaTech e Observador."
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "entity": "CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro",
+   "sector": "Administração pública",
+   "attackType": "Ransomware (reivindicado)",
+   "status": "por_confirmar",
+   "occurredOn": "2026-12-29",
+   "dateLabel": "29 dez (reivindicado)",
+   "summary": "O grupo de ransomware Wasp listou a CCDRC no seu site de fuga de dados a 29 de dezembro, com prazo de publicação anunciado para 12 de janeiro de 2027 (Ransomware.live). A entidade não confirmou publicamente o ataque e não há corroboração na imprensa — alegação por confirmar.",
+   "sourceName": "Ransomware.live",
+   "sourceUrl": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA",
+   "district": "Coimbra",
+   "region": "Centro",
+   "baseGov": {
+    "status": "sem_adjudicante",
+    "note": "Entidade pública: análise BASE pendente."
+   },
+   "actor": "Wasp",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-29",
+   "sources": [
+    {
+     "name": "Ransomware.live",
+     "url": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "Grupo Wasp lista a CCDRC no site de fuga de dados, com prazo de publicação anunciado para 12 de janeiro de 2027; sem confirmação pública da entidade."
+    }
+   ]
   }
  ],
  "externalSignals": [
@@ -5872,7 +6030,7 @@
    "title": "Vodafone UK",
    "dateLabel": "22 dez",
    "scopeLabel": "Fora da contagem",
-   "summary": "A Vodafone confirmou a 27 dez um acesso não autorizado detetado a 22 dez a partes limitadas do seu ambiente digital no Reino Unido, com acesso a informação limitada de menos de 25.000 clientes britânicos (contactos e, segundo os emails aos afetados, dados bancários parciais); sistemas afetados desligados, serviços de comunicações sem impacto e autoridades britânicas notificadas. Sem indicação pública de impacto na Vodafone Portugal ou em clientes portugueses — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "summary": "A Vodafone confirmou a 27 dez um acesso não autorizado detetado a 22 dez a partes limitadas do seu ambiente digital no Reino Unido, com acesso a informação limitada de menos de 25.000 clientes britânicos (contactos e, segundo os emails aos afetados, dados bancários parciais); sistemas afetados desligados, serviços de comunicações sem impacto e autoridades britânicas notificadas. A 28 dez, Público e Notícias ao Minuto noticiaram que os clientes em Portugal não foram afetados — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
    "sourceName": "The Gazette (PA)",
    "sourceUrl": "https://www.the-gazette.co.uk/news/national/uk-today/26848828.vodafone-hit-cyber-attack-affecting-25-000-customers/"
   },
@@ -5887,6 +6045,6 @@
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-25T10:31:03Z",
+ "updatedAt": "2026-12-29T08:00:00Z",
  "year": 2026
 }
