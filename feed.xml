@@ -5,9 +5,18 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Tue, 29 Dec 2026 07:59:32 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 18:34:43 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
+<item>
+<title>Bison Bank — dez (revelado a 29 dez) 2026 (confirmado)</title>
+<link>https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619</link>
+<guid isPermaLink="false">ptcyberattack-2026-98</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Confirmado · Banca e finanças · Nacional (Nacional) · Ciberataque. O Bison Bank, instituição financeira portuguesa de capital chinês, confirmou ter sido alvo de um ciberataque em dezembro, sem data exata divulgada. O banco garantiu não terem sido identificados acessos não autorizados às contas dos clientes nem movimentações fraudulentas de fundos resultantes do ataque (Público, 29 dez).</description>
+</item>
 <item>
 <title>CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro — 29 dez (reivindicado) 2026 (por confirmar)</title>
 <link>https://www.ransomware.live/id/Q0NEUkNAV2FzcA</link>
@@ -69,7 +78,7 @@
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <category>Banca e finanças</category>
 <category>Nacional</category>
-<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar.</description>
+<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07; até às 18:30 desse dia não foi encontrada divulgação dos dados nem confirmação nova. Ataque por confirmar.</description>
 </item>
 <item>
 <title>Automóvel Online (IRN) — 22 dez (revelado a 28 dez) 2026 (confirmado)</title>
