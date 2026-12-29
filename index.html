@@ -10,16 +10,16 @@
 <link rel="alternate" type="application/rss+xml" title="PTCyberattack — casos novos (RSS)" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PTCyberattack">
-<meta property="og:title" content="PTCyberattack — 94 ciberataques em Portugal em 2026">
-<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 94 casos, por setor, com notícias associadas. Por Daniel Pereira.">
+<meta property="og:title" content="PTCyberattack — 97 ciberataques em Portugal em 2026">
+<meta property="og:description" content="Registo público dos ciberataques a entidades portuguesas em 2026: 97 casos, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta property="og:url" content="https://secbit-a-dpereira.github.io/PTCyberattack/">
 <meta property="og:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PTCyberattack — 94 casos registados em Portugal em 2026">
+<meta property="og:image:alt" content="PTCyberattack — 97 casos registados em Portugal em 2026">
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PTCyberattack — 94 ciberataques em Portugal em 2026">
+<meta name="twitter:title" content="PTCyberattack — 97 ciberataques em Portugal em 2026">
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
@@ -74,7 +74,7 @@ section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:
 .month b{color:var(--text);font-size:14px}.month span{font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .month:hover .col,.month.active .col{filter:brightness(1.35)}
 .controls{position:sticky;top:0;z-index:5;background:rgba(7,13,24,.92);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin:10px 0 22px}
-.controls-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px;align-items:end}
+.controls-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr auto;gap:10px;align-items:end}
 .field{display:grid;gap:6px}.field label{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 select.active-filter,input.active-filter{border-color:var(--accent);box-shadow:0 0 0 2px rgba(56,189,248,.25)}
 input,select,button.clear{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit}
@@ -107,6 +107,9 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-bottom:10px}
 .tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.03)}
 .tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
+.tag.leak-ok{color:#fff;background:rgba(251,113,133,.85);border-color:rgba(251,113,133,.9);font-weight:800}
+.tag.leak-warn{color:var(--danger);border-color:rgba(251,113,133,.55);border-style:dashed;background:rgba(251,113,133,.08)}
+button.tag{font:inherit;font-size:inherit;cursor:pointer}button.tag:hover{filter:brightness(1.15)}button.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card h4 a{color:var(--text);text-decoration:none}.card h4 a:hover{color:var(--accent);text-decoration:underline}.card p{color:var(--muted);margin:0 0 14px}
 .cardlinks{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .case-link{font-weight:800;text-decoration:none}.case-link:hover{text-decoration:underline}
@@ -216,7 +219,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 <header class="wrap">
   <nav>
     <div class="logo">PT<span>Cyberattack</span></div>
-    <div class="navlinks"><a href="#numeros">Números</a><a href="#setores">Setores</a><a href="#mapa">Mapa</a><a href="#casos">Casos</a><a href="#sinais">Sinais da comunidade</a><a href="#metodologia">Metodologia</a><a href="feed.xml">RSS</a><a href="data.json">Dados (JSON)</a></div>
+    <div class="navlinks"><a href="#numeros">Números</a><a href="#setores">Setores</a><a href="#mapa">Mapa</a><a href="#casos">Casos</a><a href="#sinais">Sinais da comunidade</a><a href="#metodologia">Metodologia</a><a href="proteger.html">Como proteger</a><a href="feed.xml">RSS</a><a href="data.json">Dados (JSON)</a></div>
   </nav>
   <div class="hero">
     <div class="eyebrow">Portugal · 2026 · Registo público</div>
@@ -320,6 +323,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
         <div class="field"><label for="sector">Setor</label><select id="sector"><option value="">Todos os setores</option></select></div>
         <div class="field"><label for="status">Estado</label><select id="status"><option value="">Confirmados + por confirmar</option><option value="confirmado">Confirmados</option><option value="por_confirmar">Por confirmar</option></select></div>
         <div class="field"><label for="type">Tipo de ataque</label><select id="type"><option value="">Todos os tipos</option></select></div>
+        <div class="field"><label for="leak">Fuga de dados</label><select id="leak"><option value="">Com e sem fuga</option><option value="com_fuga">Com fuga de dados</option><option value="confirmado">Fuga confirmada</option><option value="alegado">Fuga alegada</option></select></div>
         <button class="clear" id="clear" type="button">Limpar filtros</button>
       </div>
       <p class="count" id="count" role="status"></p>
@@ -349,6 +353,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
       <div class="panel"><h3>GNR · DGRM · IGAMAOT · 11 dez</h3><p>Publicação em fórum da dark web com ficheiros alegadamente destas entidades públicas (e da Universidade da Madeira, caso confirmado à parte), sem confirmação das entidades nem validação independente — por confirmar. <a href="https://tugatech.com.pt/t95887-alegada-fuga-de-dados-da-gnr-e-mais-quatro-entidades-portuguesas-surge-na-dark-web" target="_blank" rel="noopener">TugaTech ↗</a></p></div>
       <div class="panel"><h3>Heymondo · 23 dez</h3><p>Corretora espanhola de seguros de viagem com clientes em Portugal confirmou acesso não autorizado detetado a 19 dez, com descarga de relatórios com nome, email e n.º de documento/passaporte (TugaTech, 23 dez). Entidade estrangeira sem operação portuguesa autónoma — sinal acompanhado, não contado como caso de entidade portuguesa.</p></div>
       <div class="panel"><h3>Cegid · 20 dez</h3><p>A fabricante francesa de software de gestão desligou por precaução as plataformas bancárias Cegid Relations Bancaires (CRB) e Cegid Serveur Bancaire (CSB) após um ataque detetado a 20 dez, com tentativas de teste em contas de empresas clientes da Qonto (TugaTech, com base no The Record). A Cegid tem presença forte em Portugal (Primavera, PHC), mas sem indicação pública de impacto nos sistemas usados no mercado português — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa. <a href="https://tugatech.com.pt/t96306-ciberataque-a-cegid-desliga-plataformas-bancarias-apos-testes-em-contas-de-empresas" target="_blank" rel="noopener">TugaTech ↗</a></p></div>
+      <div class="panel"><h3>Vodafone UK · 22 dez</h3><p>A Vodafone confirmou a 27 dez um acesso não autorizado detetado a 22 dez a partes limitadas do seu ambiente digital no Reino Unido, com acesso a informação limitada de menos de 25.000 clientes britânicos (contactos e, segundo os emails aos afetados, dados bancários parciais); sistemas afetados desligados, serviços de comunicações sem impacto e autoridades britânicas notificadas. A 28 dez, Público e Notícias ao Minuto noticiaram que os clientes em Portugal não foram afetados — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa. <a href="https://www.the-gazette.co.uk/news/national/uk-today/26848828.vodafone-hit-cyber-attack-affecting-25-000-customers/" target="_blank" rel="noopener">The Gazette (PA) ↗</a></p></div>
+      <div class="panel"><h3>CCDRC · 29 dez</h3><p>Reivindicação de ransomware do grupo Wasp via Ransomware.live, com prazo de publicação anunciado para 12 de janeiro de 2027. Sem confirmação pública da entidade — por confirmar. <a href="https://www.ransomware.live/id/Q0NEUkNAV2FzcA" target="_blank" rel="noopener">Ransomware.live ↗</a></p></div>
       <div class="panel"><h3>11 milhões de registos</h3><p>Anúncio em fórum de cibercrime (7 dez), conta nova a imitar o CNCS. CNCS/PJ a avaliar, sem indícios de exfiltração dessa escala — não entrou como caso.</p></div>
     </div>
   </section>
@@ -368,7 +374,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <div><b style="color:var(--text)">PTCyberattack</b> · Autor: Daniel Pereira</div>
+    <div><b style="color:var(--text)">PTCyberattack</b> · Autor: Daniel Pereira · <a href="proteger.html">Guia “Como proteger”</a></div>
     <div>Fontes ligadas em cada caso · Limites do mapa: Natural Earth (domínio público) · <a href="feed.xml">RSS</a> · <a href="data.json">data.json</a></div>
   </div>
 </footer>
@@ -380,7 +386,7 @@ const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','ago
 const MONTHS_SHORT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 let incidents=[], activeMonth='', activeDistrict='';
 let mapUntil=12, mapTimer=null; // mapa acumulado até ao mês mapUntil (12 = ano todo)
-const MAP_POINTS={"1": [433.4, 211.1, "Guarda"], "4": [260.9, 414.3, "Lisboa"], "6": [378.5, 231.0, "Oliveira do Hospital"], "9": [403.1, 501.6, "Serpa"], "10": [322.1, 120.8, "Santo Tirso"], "12": [328.3, 248.5, "Coimbra"], "13": [308.1, 141.5, "Porto"], "14": [372.4, 605.1, "Faro"], "15": [305.8, 199.4, "Aveiro"], "20": [308.5, 175.0, "Ovar"], "26": [326.7, 98.2, "Braga"], "27": [315.6, 167.5, "Santa Maria da Feira"], "29": [238.9, 405.4, "Sintra"], "33": [348.2, 118.2, "Felgueiras"], "34": [308.1, 141.5, "Porto"], "37": [245.7, 417.0, "Oeiras"], "38": [374.4, 431.8, "Évora"], "39": [346.3, 423.0, "Montemor-o-Novo"], "48": [40.6, 249.8, "Funchal"], "49": [60.0, 57.1, "Angra do Heroísmo"], "51": [243.5, 390.3, "Mafra"], "58": [84.7, 57.1, "Angra do Heroísmo"], "61": [351.3, 520.5, "Aljustrel"], "69": [291.8, 299.9, "Leiria"], "70": [408.6, 447.6, "Reguengos de Monsaraz"], "71": [419.7, 408.1, "Vila Viçosa"], "72": [339.1, 109.7, "Guimarães"], "75": [284.3, 436.5, "Setúbal"], "76": [260.9, 414.3, "Lisboa"], "80": [291.8, 299.9, "Leiria"], "81": [263.1, 412.0, "Lisboa"], "82": [77.2, 219.0, "Porto Santo"], "84": [325.1, 206.7, "Águeda"], "88": [260.9, 414.3, "Lisboa"], "89": [330.6, 579.0, "São Marcos da Serra"], "90": [308.1, 141.5, "Porto"]};
+const MAP_POINTS={"1": [433.4, 211.1, "Guarda"], "4": [260.9, 414.3, "Lisboa"], "6": [378.5, 231.0, "Oliveira do Hospital"], "9": [403.1, 501.6, "Serpa"], "10": [322.1, 120.8, "Santo Tirso"], "12": [328.3, 248.5, "Coimbra"], "13": [308.1, 141.5, "Porto"], "14": [372.4, 605.1, "Faro"], "15": [305.8, 199.4, "Aveiro"], "20": [308.5, 175.0, "Ovar"], "26": [326.7, 98.2, "Braga"], "27": [315.6, 167.5, "Santa Maria da Feira"], "29": [238.9, 405.4, "Sintra"], "33": [348.2, 118.2, "Felgueiras"], "34": [308.1, 141.5, "Porto"], "37": [245.7, 417.0, "Oeiras"], "38": [374.4, 431.8, "Évora"], "39": [346.3, 423.0, "Montemor-o-Novo"], "48": [40.6, 249.8, "Funchal"], "49": [60.0, 57.1, "Angra do Heroísmo"], "51": [243.5, 390.3, "Mafra"], "58": [84.7, 57.1, "Angra do Heroísmo"], "61": [351.3, 520.5, "Aljustrel"], "69": [291.8, 299.9, "Leiria"], "70": [408.6, 447.6, "Reguengos de Monsaraz"], "71": [419.7, 408.1, "Vila Viçosa"], "72": [339.1, 109.7, "Guimarães"], "75": [284.3, 436.5, "Setúbal"], "76": [260.9, 414.3, "Lisboa"], "80": [291.8, 299.9, "Leiria"], "81": [263.1, 412.0, "Lisboa"], "82": [77.2, 219.0, "Porto Santo"], "84": [325.1, 206.7, "Águeda"], "88": [260.9, 414.3, "Lisboa"], "89": [330.6, 579.0, "São Marcos da Serra"], "90": [308.1, 141.5, "Porto"], "97": [328.3, 248.5, "Coimbra"]};
 let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
 
 function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(c).sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=`${v} (${c[v]})`;$(id).appendChild(o)})}
@@ -402,10 +408,16 @@ let caseSlugs={};
 function buildCaseSlugs(){caseSlugs={};const used=new Set();
   [...incidents].sort((a,b)=>a.id-b.id).forEach(i=>{let s=slugify(i.entity);if(used.has(s))s=`${s}-${i.id}`;used.add(s);caseSlugs[i.id]=s})}
 const caseUrl=i=>`caso/${caseSlugs[i.id]||slugify(i.entity)}.html`;
+function leakPill(i){
+  const st=(i.dataExposure||{}).status;
+  if(st==='confirmado')return `<button type="button" class="tag leak-ok leak-pill" data-leak="confirmado" title="Filtrar casos com fuga de dados confirmada">Fuga de dados</button>`;
+  if(st==='alegado')return `<button type="button" class="tag leak-warn leak-pill" data-leak="alegado" title="Filtrar casos com fuga de dados alegada">Fuga de dados alegada</button>`;
+  return '';
+}
 function card(i){
   const ok=i.status==='confirmado';
   return `<article class="card${ok?'':' unconfirmed'}">
-    <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.district||'Nacional')}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span></div>
+    <div class="meta"><span class="tag">${esc(i.dateLabel)} 2026</span><span class="tag">${esc(i.sector)}</span><span class="tag">${esc(i.district||'Nacional')}</span><span class="tag">${esc(i.attackType)}</span><span class="tag ${ok?'status-ok':'status-warn'}">${ok?'● Confirmado':'● Por confirmar'}</span>${leakPill(i)}</div>
     <h4><a href="${caseUrl(i)}">${esc(i.entity)}</a></h4><p>${esc(i.summary)}</p>
     <div class="cardlinks"><a class="case-link" href="${caseUrl(i)}">Ver caso →</a>
     ${i.sourceUrl?`<a class="source" href="${esc(i.sourceUrl)}" target="_blank" rel="noopener noreferrer">Notícia: ${esc(i.sourceName)} ↗</a>`:`<span class="source">${esc(i.sourceName)}</span>`}</div>
@@ -414,14 +426,14 @@ function card(i){
 }
 
 function render(focusKey){
-  const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value;
-  const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)
+  const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value,leak=$('leak').value;
+  const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)&&(!leak||(leak==='com_fuga'?['confirmado','alegado'].includes((i.dataExposure||{}).status):(i.dataExposure||{}).status===leak))
       &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)&&(!activeDistrict||(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict)
       &&(!q||JSON.stringify(i).toLowerCase().includes(q)))
     .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
-  const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
+  const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,leak&&`fuga de dados: ${leak==='com_fuga'?'confirmada ou alegada':leak==='confirmado'?'confirmada':'alegada'}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
-  [['q',q],['sector',sec],['status',st],['type',ty]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
+  [['q',q],['sector',sec],['status',st],['type',ty],['leak',leak]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
   document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
   document.querySelectorAll('#realMap .dist[data-district]').forEach(b=>b.classList.toggle('active',b.dataset.district===activeDistrict&&!!activeDistrict));
@@ -429,13 +441,13 @@ function render(focusKey){
   document.querySelectorAll('#distTable tr[data-district]').forEach(r=>r.classList.toggle('active',r.dataset.district===activeDistrict&&!!activeDistrict));
   // Mudança de filtros repõe o estado das abas: sem filtros abre só o último mês;
   // com pesquisa/filtros abre todos os meses com resultados, para nada ficar escondido.
-  const sig=JSON.stringify([q,sec,st,ty,activeMonth,activeDistrict]);
+  const sig=JSON.stringify([q,sec,st,ty,leak,activeMonth,activeDistrict]);
   if(sig!==prevFilterSig){openMonths=null;prevFilterSig=sig}
   if(!rows.length){currentKeys=[];currentOpen=[];$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';return}
   const groups={};rows.forEach(i=>{const k=i.occurredOn.slice(0,7);(groups[k]??=[]).push(i)});
   const keys=Object.keys(groups).sort().reverse();
   currentKeys=keys;
-  const filtering=!!(q||sec||st||ty||activeMonth||activeDistrict);
+  const filtering=!!(q||sec||st||ty||leak||activeMonth||activeDistrict);
   const openSet=openMonths?new Set([...openMonths].filter(k=>keys.includes(k))):new Set(filtering?keys:keys.slice(0,1));
   currentOpen=[...openSet];
   $('list').innerHTML='<div class="month-tabs">'+keys.map(k=>{
@@ -605,8 +617,12 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   paintMap();
 
   fill('sector',incidents.map(i=>i.sector));fill('type',incidents.map(i=>i.attackType));
-  ['q','sector','status','type'].forEach(id=>$(id).addEventListener('input',()=>render()));
+  const leakN=st=>incidents.filter(i=>(i.dataExposure||{}).status===st).length;
+  [...$('leak').options].forEach(o=>{if(o.value==='com_fuga')o.textContent=`Com fuga de dados (${leakN('confirmado')+leakN('alegado')})`;if(o.value==='confirmado')o.textContent=`Fuga confirmada (${leakN('confirmado')})`;if(o.value==='alegado')o.textContent=`Fuga alegada (${leakN('alegado')})`});
+  ['q','sector','status','type','leak'].forEach(id=>$(id).addEventListener('input',()=>render()));
   $('list').addEventListener('click',e=>{
+    const pill=e.target.closest('.leak-pill');
+    if(pill){$('leak').value=pill.dataset.leak;render();return}
     const b=e.target.closest('.month-tab');if(!b)return;
     if(!openMonths)openMonths=new Set(currentOpen);
     openMonths.has(b.dataset.month)?openMonths.delete(b.dataset.month):openMonths.add(b.dataset.month);
@@ -614,7 +630,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   });
   $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
-  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';activeMonth='';activeDistrict='';render()});
+  $('clear').addEventListener('click',()=>{$('q').value='';$('sector').value='';$('status').value='';$('type').value='';$('leak').value='';activeMonth='';activeDistrict='';render()});
   render();
 }).catch(()=>{$('list').innerHTML='<div class="empty">Não foi possível carregar <code>data.json</code>. Serve a pasta por HTTP (ex.: <code>python3 -m http.server</code>) ou abre o site publicado.</div>';$('updated').textContent='Dados indisponíveis.'});
 </script>
