@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 94,
-  "confirmados": 65,
-  "porConfirmar": 29,
-  "atualizadoEm": "2026-12-25T10:31:03Z",
+  "total": 97,
+  "confirmados": 67,
+  "porConfirmar": 30,
+  "atualizadoEm": "2026-12-29T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,16 +15,16 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 39
+   "2026-12": 42
   },
   "casosPorSetor": {
    "Autarquias": 19,
-   "Administração pública": 16,
+   "Administração pública": 18,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
+   "Água e energia": 8,
    "Banca e finanças": 8,
    "Educação": 7,
-   "Água e energia": 7,
    "Indústria e construção": 6,
    "Transportes e logística": 5,
    "Saúde": 4,
@@ -34,13 +34,13 @@
   "casosPorTipoAtaque": {
    "Defacement": 15,
    "Intrusão": 14,
-   "Ransomware (reivindicado)": 11,
+   "Ransomware (reivindicado)": 12,
    "Fuga de dados": 9,
    "Ransomware": 8,
    "Alegada fuga de dados": 8,
    "Ataque a fornecedor": 5,
-   "Fuga via fornecedor": 3,
-   "Acesso indevido a dados": 2,
+   "Fuga via fornecedor": 4,
+   "Acesso indevido a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
    "Cadeia de fornecimento": 1,
@@ -60,16 +60,16 @@
    "Ocorrência informática": 1
   },
   "geografia": {
-   "nacional": 55,
+   "nacional": 60,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
     "Aveiro": 4,
     "Évora": 4,
+    "Coimbra": 3,
     "Açores": 2,
     "Beja": 2,
     "Braga": 2,
-    "Coimbra": 2,
     "Faro": 2,
     "Leiria": 2,
     "Madeira": 2,
@@ -80,9 +80,9 @@
     "Alentejo": 6,
     "Algarve": 2,
     "Açores": 2,
-    "Centro": 9,
+    "Centro": 10,
     "Madeira": 2,
-    "Nacional": 55,
+    "Nacional": 60,
     "Norte": 7,
     "Península de Setúbal": 1,
     "Área Metropolitana de Lisboa": 7
@@ -110,6 +110,16 @@
   }
  },
  "casosRecentes": [
+  {
+   "entidade": "CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro",
+   "data": "2026-12-29",
+   "estado": "por_confirmar",
+   "setor": "Administração pública",
+   "tipoAtaque": "Ransomware (reivindicado)",
+   "distrito": "Coimbra",
+   "fonte": "Ransomware.live",
+   "fonteUrl": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA"
+  },
   {
    "entidade": "TopAtlântico",
    "data": "2026-12-24",
@@ -169,6 +179,16 @@
    "distrito": "Nacional",
    "fonte": "SOCRadar / ransomware.live",
    "fonteUrl": "https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35"
+  },
+  {
+   "entidade": "Automóvel Online (IRN)",
+   "data": "2026-12-22",
+   "estado": "confirmado",
+   "setor": "Administração pública",
+   "tipoAtaque": "Acesso indevido a dados",
+   "distrito": "Nacional",
+   "fonte": "TugaTech",
+   "fonteUrl": "https://tugatech.com.pt/t96371-incidente-de-seguranca-na-automovel-online-expoe-nomes-e-moradas-em-portugal"
   },
   {
    "entidade": "Grupo Azevedos",
@@ -239,26 +259,6 @@
    "distrito": "Lisboa",
    "fonte": "CA Notícias",
    "fonteUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/"
-  },
-  {
-   "entidade": "Autenticação.gov (ARTE)",
-   "data": "2026-12-17",
-   "estado": "confirmado",
-   "setor": "Administração pública",
-   "tipoAtaque": "Autenticação não autorizada",
-   "distrito": "Nacional",
-   "fonte": "TechBit",
-   "fonteUrl": "https://techbit.pt/autenticacao-gov-falha-sessoes-encerradas/"
-  },
-  {
-   "entidade": "Agrupamento de Escolas das Olaias",
-   "data": "2026-12-16",
-   "estado": "por_confirmar",
-   "setor": "Educação",
-   "tipoAtaque": "Fuga de dados",
-   "distrito": "Lisboa",
-   "fonte": "Correio da Manhã / NOW",
-   "fonteUrl": "https://www.nowcanal.pt/portugal/detalhe/ciberataque-a-agrupamento-de-escolas-das-olaias-expoe-dados-de-menores-e-familias"
   }
  ]
 }

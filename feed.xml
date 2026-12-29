@@ -5,9 +5,18 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Fri, 25 Dec 2026 10:31:37 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:59:32 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
+<item>
+<title>CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro — 29 dez (reivindicado) 2026 (por confirmar)</title>
+<link>https://www.ransomware.live/id/Q0NEUkNAV2FzcA</link>
+<guid isPermaLink="false">ptcyberattack-2026-97</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Coimbra</category>
+<description>Por confirmar · Administração pública · Coimbra (Centro) · Ransomware (reivindicado). O grupo de ransomware Wasp listou a CCDRC no seu site de fuga de dados a 29 de dezembro, com prazo de publicação anunciado para 12 de janeiro de 2027 (Ransomware.live). A entidade não confirmou publicamente o ataque e não há corroboração na imprensa — alegação por confirmar.</description>
+</item>
 <item>
 <title>TopAtlântico — 24 dez (clientes avisados) 2026 (confirmado)</title>
 <link>https://www.ciberseguranca.pt/topatlantico-avisa-clientes-dados-reservas-fornecedor/</link>
@@ -61,6 +70,15 @@
 <category>Banca e finanças</category>
 <category>Nacional</category>
 <description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar.</description>
+</item>
+<item>
+<title>Automóvel Online (IRN) — 22 dez (revelado a 28 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96371-incidente-de-seguranca-na-automovel-online-expoe-nomes-e-moradas-em-portugal</link>
+<guid isPermaLink="false">ptcyberattack-2026-95</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Acesso indevido a dados. Incidente de segurança na plataforma Automóvel Online do Instituto dos Registos e do Notariado (IRN) permitiu a emissão e descarga automatizadas e não autorizadas de certidões permanentes do registo automóvel, com nomes e moradas de proprietários e dados de encargos registados (sem contactos nem dados bancários). O IRN cancelou os códigos de acesso às certidões indevidas, bloqueou a conta envolvida e notificou a CNPD; integridade e disponibilidade do registo sem impacto, segundo o instituto. Volume de certidões e proprietários abrangidos não divulgados (TugaTech/Observador/ECO, 28 dez).</description>
 </item>
 <item>
 <title>Grupo Azevedos — 22 dez (reivindicado) 2026 (por confirmar)</title>
@@ -313,6 +331,15 @@
 <category>Água e energia</category>
 <category>Nacional</category>
 <description>Confirmado · Água e energia · Nacional (Nacional) · Intrusão. Ataque reivindicado pelo Islanders New Generation Cartel; a 10 dez a EPAL admitiu acesso a dados de trabalhadores e clientes. Abastecimento e qualidade da água sem impacto.</description>
+</item>
+<item>
+<title>Repsol Portugal — 7 dez (revelado a 28 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96388-repsol-sofre-incidente-informatico-em-portugal-que-expoe-nif-email-e-telefone</link>
+<guid isPermaLink="false">ptcyberattack-2026-96</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Nacional</category>
+<description>Confirmado · Água e energia · Nacional (Nacional) · Fuga via fornecedor. A Repsol notificou consumidores em Portugal de um incidente de segurança a 7 de dezembro numa plataforma externa gerida por um prestador de serviços, com extração indevida de dados pessoais (nome e apelidos, telefone, email e NIF) de pessoas que mantiveram contactos comerciais para eletricidade ou gás, mesmo sem contrato celebrado. Sem dados bancários nem categorias especiais identificados. A empresa suspendeu o serviço afetado e comunicou o caso à CNPD e ao CNCS; número de pessoas abrangidas e identidade do prestador não divulgados (TugaTech/Observador, 28 dez).</description>
 </item>
 <item>
 <title>Ministério da Justiça (Plataforma Digital da Justiça) — 7–8 dez 2026 (confirmado)</title>
