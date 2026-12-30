@@ -5,9 +5,18 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:00:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:32:00 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
+<item>
+<title>Trivalor — 23 dez (revelado a 29 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco</link>
+<guid isPermaLink="false">ptcyberattack-2026-101</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Indústria e construção</category>
+<category>Nacional</category>
+<description>Confirmado · Indústria e construção · Nacional (Nacional) · Acesso não autorizado a dados. O grupo português de serviços Trivalor confirmou, em email de 29 de dezembro aos afetados, um acesso não autorizado à sua plataforma SAP detetado a 23 de dezembro. Podem ter sido expostos dados de colaboradores, fornecedores e beneficiários de pagamentos — identificação, NIF, IBAN e valores pagos — e emails e hashes de palavras-passe de utilizadores SAP; a extensão real continua a ser apurada. Servidores SAP isolados, palavras-passe redefinidas, auditoria forense aberta e notificações à CNPD e ao CNCS (TugaTech, 30 dez).</description>
+</item>
 <item>
 <title>Impress (Portugal) — 16 dez (revelado a 29 dez) 2026 (confirmado)</title>
 <link>https://observador.pt/2026/12/29/rede-de-clinicas-dentarias-alvo-de-ciberataque-dados-dos-utentes-nao-foram-afetados</link>
