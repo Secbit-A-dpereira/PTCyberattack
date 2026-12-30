@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 100,
-  "confirmados": 70,
+  "total": 101,
+  "confirmados": 71,
   "porConfirmar": 30,
-  "atualizadoEm": "2026-12-30T08:00:00Z",
+  "atualizadoEm": "2026-12-30T21:32:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,7 +15,7 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 45
+   "2026-12": 46
   },
   "casosPorSetor": {
    "Autarquias": 19,
@@ -24,8 +24,8 @@
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
+   "Indústria e construção": 7,
    "Educação": 7,
-   "Indústria e construção": 6,
    "Transportes e logística": 5,
    "Saúde": 5,
    "Política e sociedade": 4,
@@ -43,6 +43,7 @@
    "Acesso indevido a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
+   "Acesso não autorizado a dados": 2,
    "Cadeia de fornecimento": 1,
    "DDoS": 1,
    "Comprometimento de dispositivo": 1,
@@ -59,36 +60,35 @@
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
    "Ciberataque": 1,
-   "Incidente de cibersegurança": 1,
-   "Acesso não autorizado a dados": 1
+   "Incidente de cibersegurança": 1
   },
   "geografia": {
-   "nacional": 61,
+   "nacional": 64,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
     "Aveiro": 4,
     "Évora": 4,
     "Coimbra": 3,
-    "Açores": 2,
     "Beja": 2,
-    "Braga": 2,
     "Faro": 2,
-    "Leiria": 2,
+    "Braga": 2,
     "Madeira": 2,
+    "Açores": 2,
+    "Leiria": 2,
     "Guarda": 1,
     "Setúbal": 1
    },
    "regioes": {
-    "Alentejo": 6,
-    "Algarve": 2,
-    "Açores": 2,
     "Centro": 10,
-    "Madeira": 2,
-    "Nacional": 61,
+    "Nacional": 64,
+    "Área Metropolitana de Lisboa": 7,
+    "Alentejo": 6,
     "Norte": 7,
-    "Península de Setúbal": 1,
-    "Área Metropolitana de Lisboa": 7
+    "Algarve": 2,
+    "Madeira": 2,
+    "Açores": 2,
+    "Península de Setúbal": 1
    },
    "nota": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede."
   },
@@ -121,33 +121,33 @@
  },
  "geography": {
   "districts": {
-   "Aveiro": 4,
-   "Açores": 2,
-   "Beja": 2,
-   "Braga": 2,
-   "Coimbra": 3,
-   "Faro": 2,
    "Guarda": 1,
-   "Leiria": 2,
+   "Nacional": 64,
    "Lisboa": 7,
-   "Madeira": 2,
-   "Nacional": 61,
+   "Coimbra": 3,
+   "Beja": 2,
    "Porto": 5,
-   "Setúbal": 1,
-   "Évora": 4
-  },
-  "method": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede.",
-  "regions": {
-   "Alentejo": 6,
-   "Algarve": 2,
-   "Açores": 2,
-   "Centro": 10,
+   "Faro": 2,
+   "Aveiro": 4,
+   "Braga": 2,
+   "Évora": 4,
    "Madeira": 2,
-   "Nacional": 61,
+   "Açores": 2,
+   "Leiria": 2,
+   "Setúbal": 1
+  },
+  "regions": {
+   "Centro": 10,
+   "Nacional": 64,
+   "Área Metropolitana de Lisboa": 7,
+   "Alentejo": 6,
    "Norte": 7,
-   "Península de Setúbal": 1,
-   "Área Metropolitana de Lisboa": 7
-  }
+   "Algarve": 2,
+   "Madeira": 2,
+   "Açores": 2,
+   "Península de Setúbal": 1
+  },
+  "method": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede."
  },
  "incidents": [
   {
@@ -6382,6 +6382,12 @@
      "url": "https://eldiariodemalaga.es/economia/credito-y-caucion-detecta-un-incidente-de-ciberseguridad-en-espana-y-portugal/",
      "type": "imprensa nacional",
      "position": "corrobora"
+    },
+    {
+     "name": "ECO (Lusa)",
+     "url": "https://eco.sapo.pt/2026/12/30/seguradora-credito-y-caucion-alvo-de-ciberataque-em-portugal-e-espanha",
+     "type": "imprensa nacional",
+     "position": "corrobora"
     }
    ],
    "timeline": [
@@ -6392,6 +6398,10 @@
     {
      "date": "2026-12-29",
      "text": "Companhia confirma o incidente em comunicado noticiado pela Europa Press: sem evidências, até ao momento, de acesso ou extração de informação de clientes; investigação a decorrer."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Imprensa portuguesa noticia o caso (ECO/Lusa): site português indisponível durante a manhã e prazos de comunicação de clientes e mediadores ajustados; continua sem evidências de acesso ou extração de dados de clientes."
     }
    ],
    "dateNote": "revelado a 29 dez",
@@ -6452,10 +6462,65 @@
    "dateNote": "revelado a 29 dez",
    "dateShort": "16 dez 2026 · revelado a 29 dez",
    "sourcePrefix": "Notícia:"
+  },
+  {
+   "id": 101,
+   "entity": "Trivalor",
+   "sector": "Indústria e construção",
+   "attackType": "Acesso não autorizado a dados",
+   "status": "confirmado",
+   "occurredOn": "2026-12-23",
+   "dateLabel": "23 dez (revelado a 29 dez)",
+   "summary": "O grupo português de serviços Trivalor confirmou, em email de 29 de dezembro aos afetados, um acesso não autorizado à sua plataforma SAP detetado a 23 de dezembro. Podem ter sido expostos dados de colaboradores, fornecedores e beneficiários de pagamentos — identificação, NIF, IBAN e valores pagos — e emails e hashes de palavras-passe de utilizadores SAP; a extensão real continua a ser apurada. Servidores SAP isolados, palavras-passe redefinidas, auditoria forense aberta e notificações à CNPD e ao CNCS (TugaTech, 30 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros",
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-30",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Acesso não autorizado à plataforma SAP da Trivalor detetado; Gabinete de Crise acionado, servidores SAP isolados e palavras-passe dos utilizadores redefinidas."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Trivalor avisa os afetados por email: podem ter sido expostos dados de identificação, NIF, IBAN, valores pagos e hashes de palavras-passe; CNPD e CNCS notificados, extensão ainda a apurar."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "TugaTech noticia o caso em Portugal, com alerta para phishing e fraude financeira."
+    }
+   ],
+   "dateNote": "revelado a 29 dez",
+   "dateShort": "23 dez 2026 · revelado a 29 dez",
+   "sourcePrefix": "Notícia:"
   }
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-30T08:00:00Z",
+ "updatedAt": "2026-12-30T21:32:00Z",
  "year": 2026
 }
