@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 98,
-  "confirmados": 68,
+  "total": 100,
+  "confirmados": 70,
   "porConfirmar": 30,
-  "atualizadoEm": "2026-12-29T18:33:47Z",
+  "atualizadoEm": "2026-12-30T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,19 +15,19 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 43
+   "2026-12": 45
   },
   "casosPorSetor": {
    "Autarquias": 19,
    "Administração pública": 18,
-   "Banca e finanças": 9,
+   "Banca e finanças": 10,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
    "Educação": 7,
    "Indústria e construção": 6,
    "Transportes e logística": 5,
-   "Saúde": 4,
+   "Saúde": 5,
    "Política e sociedade": 4,
    "Jogos": 2
   },
@@ -58,7 +58,9 @@
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
-   "Ciberataque": 1
+   "Ciberataque": 1,
+   "Incidente de cibersegurança": 1,
+   "Acesso não autorizado a dados": 1
   },
   "geografia": {
    "nacional": 61,
@@ -130,6 +132,16 @@
    "distrito": "Coimbra",
    "fonte": "Ransomware.live",
    "fonteUrl": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA"
+  },
+  {
+   "entidade": "Crédito y Caución (Portugal)",
+   "data": "2026-12-28",
+   "estado": "confirmado",
+   "setor": "Banca e finanças",
+   "tipoAtaque": "Incidente de cibersegurança",
+   "distrito": "Nacional",
+   "fonte": "Capital (Europa Press)",
+   "fonteUrl": "https://capital.es/empresas/un-incidente-de-ciberseguridad-afecta-a-aplicaciones-de-credito-y-caucion-en-espana-y-portugal/245173"
   },
   {
    "entidade": "TopAtlântico",
@@ -250,16 +262,6 @@
    "distrito": "Nacional",
    "fonte": "ITJobs (Lusa)",
    "fonteUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato"
-  },
-  {
-   "entidade": "Proteção Civil dos Açores (SRPCBA)",
-   "data": "2026-12-20",
-   "estado": "confirmado",
-   "setor": "Administração pública",
-   "tipoAtaque": "Defacement",
-   "distrito": "Açores",
-   "fonte": "CrimeSite (Lusa/Público)",
-   "fonteUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443"
   }
  ]
 }

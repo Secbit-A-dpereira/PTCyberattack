@@ -48,7 +48,7 @@ SOURCE_TYPES = [
     ("imprensa especializada", ["tugatech", "pplware", "cibersegurança.pt",
                                 "ciberseguranca.pt", "ctrlshift", "itjobs", "techbit",
                                 "dupin", "crime", "ca notícias", "matt", "compara",
-                                "leak.pt"]),
+                                "leak.pt", "smtpedia"]),
     ("imprensa local", ["diário de leiria", "diário as beiras", "voz da planície",
                         "braga tv", "felgueiras magazine", "terra ruiva",
                         "notícias de águeda"]),
