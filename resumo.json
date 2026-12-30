@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 100,
-  "confirmados": 70,
+  "total": 101,
+  "confirmados": 71,
   "porConfirmar": 30,
-  "atualizadoEm": "2026-12-30T08:00:00Z",
+  "atualizadoEm": "2026-12-30T21:32:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,7 +15,7 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 45
+   "2026-12": 46
   },
   "casosPorSetor": {
    "Autarquias": 19,
@@ -24,8 +24,8 @@
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
+   "Indústria e construção": 7,
    "Educação": 7,
-   "Indústria e construção": 6,
    "Transportes e logística": 5,
    "Saúde": 5,
    "Política e sociedade": 4,
@@ -43,6 +43,7 @@
    "Acesso indevido a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
+   "Acesso não autorizado a dados": 2,
    "Cadeia de fornecimento": 1,
    "DDoS": 1,
    "Comprometimento de dispositivo": 1,
@@ -59,11 +60,10 @@
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
    "Ciberataque": 1,
-   "Incidente de cibersegurança": 1,
-   "Acesso não autorizado a dados": 1
+   "Incidente de cibersegurança": 1
   },
   "geografia": {
-   "nacional": 63,
+   "nacional": 64,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
@@ -81,7 +81,7 @@
    },
    "regioes": {
     "Centro": 10,
-    "Nacional": 63,
+    "Nacional": 64,
     "Área Metropolitana de Lisboa": 7,
     "Alentejo": 6,
     "Norte": 7,
@@ -162,6 +162,16 @@
    "distrito": "Nacional",
    "fonte": "Banco Credibom (aviso oficial) / Pplware",
    "fonteUrl": "https://www.credibom.pt/institucional/informacoes-gerais"
+  },
+  {
+   "entidade": "Trivalor",
+   "data": "2026-12-23",
+   "estado": "confirmado",
+   "setor": "Indústria e construção",
+   "tipoAtaque": "Acesso não autorizado a dados",
+   "distrito": "Nacional",
+   "fonte": "TugaTech",
+   "fonteUrl": "https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco"
   },
   {
    "entidade": "SMAS de Leiria",
@@ -252,16 +262,6 @@
    "distrito": "Lisboa",
    "fonte": "Público (via Nelson Brilhante)",
    "fonteUrl": "https://nelsonbrilhante.com/record/NB-L212"
-  },
-  {
-   "entidade": "Caixa Geral de Depósitos",
-   "data": "2026-12-20",
-   "estado": "confirmado",
-   "setor": "Banca e finanças",
-   "tipoAtaque": "Intrusão",
-   "distrito": "Nacional",
-   "fonte": "ITJobs (Lusa)",
-   "fonteUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato"
   }
  ]
 }
