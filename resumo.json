@@ -63,32 +63,32 @@
    "Acesso não autorizado a dados": 1
   },
   "geografia": {
-   "nacional": 61,
+   "nacional": 63,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
     "Aveiro": 4,
     "Évora": 4,
     "Coimbra": 3,
-    "Açores": 2,
     "Beja": 2,
-    "Braga": 2,
     "Faro": 2,
-    "Leiria": 2,
+    "Braga": 2,
     "Madeira": 2,
+    "Açores": 2,
+    "Leiria": 2,
     "Guarda": 1,
     "Setúbal": 1
    },
    "regioes": {
-    "Alentejo": 6,
-    "Algarve": 2,
-    "Açores": 2,
     "Centro": 10,
-    "Madeira": 2,
-    "Nacional": 61,
+    "Nacional": 63,
+    "Área Metropolitana de Lisboa": 7,
+    "Alentejo": 6,
     "Norte": 7,
-    "Península de Setúbal": 1,
-    "Área Metropolitana de Lisboa": 7
+    "Algarve": 2,
+    "Madeira": 2,
+    "Açores": 2,
+    "Península de Setúbal": 1
    },
    "nota": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede."
   },
