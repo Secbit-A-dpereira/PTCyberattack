@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 98,
-  "confirmados": 68,
+  "total": 100,
+  "confirmados": 70,
   "porConfirmar": 30,
-  "atualizadoEm": "2026-12-29T18:33:47Z",
+  "atualizadoEm": "2026-12-30T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,19 +15,19 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 43
+   "2026-12": 45
   },
   "casosPorSetor": {
    "Autarquias": 19,
    "Administração pública": 18,
-   "Banca e finanças": 9,
+   "Banca e finanças": 10,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
    "Educação": 7,
    "Indústria e construção": 6,
    "Transportes e logística": 5,
-   "Saúde": 4,
+   "Saúde": 5,
    "Política e sociedade": 4,
    "Jogos": 2
   },
@@ -58,7 +58,9 @@
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
-   "Ciberataque": 1
+   "Ciberataque": 1,
+   "Incidente de cibersegurança": 1,
+   "Acesso não autorizado a dados": 1
   },
   "geografia": {
    "nacional": 61,
@@ -6048,10 +6050,112 @@
      "text": "Público noticia que o Bison Bank confirmou ter sido alvo de um ciberataque em dezembro (data exata não divulgada), sem acessos não autorizados às contas dos clientes nem movimentações fraudulentas identificados."
     }
    ]
+  },
+  {
+   "id": 99,
+   "entity": "Crédito y Caución (Portugal)",
+   "sector": "Banca e finanças",
+   "attackType": "Incidente de cibersegurança",
+   "status": "confirmado",
+   "occurredOn": "2026-12-28",
+   "dateLabel": "28 dez (revelado a 29 dez)",
+   "summary": "A Crédito y Caución, seguradora de crédito com operação em Portugal, confirmou em comunicado um incidente de cibersegurança detetado a 28 de dezembro que afetou determinados sistemas da companhia em Espanha e em Portugal, alterando o funcionamento habitual de algumas aplicações. Ativou protocolos de resposta e contenção, informou clientes e mediadores e adaptou prazos de comunicação; até ao momento não identificou evidências de acesso ou extração de informação de clientes, com a investigação a decorrer (Europa Press via imprensa espanhola, 29 dez).",
+   "sourceName": "Capital (Europa Press)",
+   "sourceUrl": "https://capital.es/empresas/un-incidente-de-ciberseguridad-afecta-a-aplicaciones-de-credito-y-caucion-en-espana-y-portugal/245173",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-30",
+   "sources": [
+    {
+     "name": "Capital (Europa Press)",
+     "url": "https://capital.es/empresas/un-incidente-de-ciberseguridad-afecta-a-aplicaciones-de-credito-y-caucion-en-espana-y-portugal/245173",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "El Diario de Málaga (Europa Press)",
+     "url": "https://eldiariodemalaga.es/economia/credito-y-caucion-detecta-un-incidente-de-ciberseguridad-en-espana-y-portugal/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-28",
+     "text": "Incidente de cibersegurança detetado, afetando determinados sistemas da Crédito y Caución em Espanha e em Portugal; protocolos de resposta e contenção ativados."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Companhia confirma o incidente em comunicado noticiado pela Europa Press: sem evidências, até ao momento, de acesso ou extração de informação de clientes; investigação a decorrer."
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "entity": "Impress (Portugal)",
+   "sector": "Saúde",
+   "attackType": "Acesso não autorizado a dados",
+   "status": "confirmado",
+   "occurredOn": "2026-12-16",
+   "dateLabel": "16 dez (revelado a 29 dez)",
+   "summary": "A rede de clínicas dentárias Impress, com clínicas em Portugal, avisou os utentes de um ciberataque a 16 de dezembro: um intruso acedeu a um programa interno de relatórios e viu dados de contacto de pacientes (incluindo emails) antes de o acesso ser bloqueado. Segundo a empresa, não foram atingidos registos médicos, radiografias/exames, fotografias, palavras-passe nem dados de pagamento; credenciais alteradas, investigação externa aberta e alerta para emails falsos em nome da rede (Observador, 29 dez). Número de pessoas e países abrangidos não divulgados.",
+   "sourceName": "Observador",
+   "sourceUrl": "https://observador.pt/2026/12/29/rede-de-clinicas-dentarias-alvo-de-ciberataque-dados-dos-utentes-nao-foram-afetados",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-30",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/29/rede-de-clinicas-dentarias-alvo-de-ciberataque-dados-dos-utentes-nao-foram-afetados",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "SMTPedia",
+     "url": "https://smtpedia.com/impress-orthodontics-breach-contact-details-phishing-warning/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "text": "Acesso não autorizado detetado a programa interno de relatórios da Impress, com visualização de dados de contacto de pacientes; acesso bloqueado."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Impress avisa os utentes por email e o Observador noticia o caso em Portugal: sem registos médicos, exames, fotografias, palavras-passe ou dados de pagamento atingidos, segundo a empresa; alerta para phishing."
+    }
+   ]
   }
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-29T18:33:47Z",
+ "updatedAt": "2026-12-30T08:00:00Z",
  "year": 2026
 }
