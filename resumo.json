@@ -1,14 +1,14 @@
 {
  "resumo": {
-  "total": 101,
+  "total": 102,
   "confirmados": 71,
-  "porConfirmar": 30,
-  "atualizadoEm": "2026-12-30T21:32:00Z",
+  "porConfirmar": 31,
+  "atualizadoEm": "2026-12-31T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
    "2026-04": 3,
-   "2026-05": 5,
+   "2026-05": 6,
    "2026-06": 5,
    "2026-07": 6,
    "2026-08": 1,
@@ -28,7 +28,7 @@
    "Educação": 7,
    "Transportes e logística": 5,
    "Saúde": 5,
-   "Política e sociedade": 4,
+   "Política e sociedade": 5,
    "Jogos": 2
   },
   "casosPorTipoAtaque": {
@@ -43,6 +43,7 @@
    "Acesso indevido a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
+   "Ciberataque": 2,
    "Acesso não autorizado a dados": 2,
    "Cadeia de fornecimento": 1,
    "DDoS": 1,
@@ -59,11 +60,10 @@
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
-   "Ciberataque": 1,
    "Incidente de cibersegurança": 1
   },
   "geografia": {
-   "nacional": 64,
+   "nacional": 65,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
@@ -81,7 +81,7 @@
    },
    "regioes": {
     "Centro": 10,
-    "Nacional": 64,
+    "Nacional": 65,
     "Área Metropolitana de Lisboa": 7,
     "Alentejo": 6,
     "Norte": 7,

@@ -1,14 +1,14 @@
 {
  "resumo": {
-  "total": 101,
+  "total": 102,
   "confirmados": 71,
-  "porConfirmar": 30,
-  "atualizadoEm": "2026-12-30T21:32:00Z",
+  "porConfirmar": 31,
+  "atualizadoEm": "2026-12-31T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
    "2026-04": 3,
-   "2026-05": 5,
+   "2026-05": 6,
    "2026-06": 5,
    "2026-07": 6,
    "2026-08": 1,
@@ -28,7 +28,7 @@
    "Educação": 7,
    "Transportes e logística": 5,
    "Saúde": 5,
-   "Política e sociedade": 4,
+   "Política e sociedade": 5,
    "Jogos": 2
   },
   "casosPorTipoAtaque": {
@@ -43,6 +43,7 @@
    "Acesso indevido a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
+   "Ciberataque": 2,
    "Acesso não autorizado a dados": 2,
    "Cadeia de fornecimento": 1,
    "DDoS": 1,
@@ -59,11 +60,10 @@
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
-   "Ciberataque": 1,
    "Incidente de cibersegurança": 1
   },
   "geografia": {
-   "nacional": 64,
+   "nacional": 65,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
@@ -81,7 +81,7 @@
    },
    "regioes": {
     "Centro": 10,
-    "Nacional": 64,
+    "Nacional": 65,
     "Área Metropolitana de Lisboa": 7,
     "Alentejo": 6,
     "Norte": 7,
@@ -122,7 +122,7 @@
  "geography": {
   "districts": {
    "Guarda": 1,
-   "Nacional": 64,
+   "Nacional": 65,
    "Lisboa": 7,
    "Coimbra": 3,
    "Beja": 2,
@@ -138,7 +138,7 @@
   },
   "regions": {
    "Centro": 10,
-   "Nacional": 64,
+   "Nacional": 65,
    "Área Metropolitana de Lisboa": 7,
    "Alentejo": 6,
    "Norte": 7,
@@ -5078,18 +5078,22 @@
    "summary": "A Endesa bloqueou por precaução o acesso à My Endesa, a sua área de cliente em Portugal, após um incidente de cibersegurança num fornecedor tecnológico não identificado. A empresa diz não ter encontrado, até ao momento, sinais de acesso indevido a dados de clientes, e o fornecimento de eletricidade e gás não foi afetado.",
    "actor": "não reivindicado",
    "dataExposure": {
-    "status": "confirmado",
-    "categories": [
-     "dados pessoais"
-    ]
+    "status": "sem_evidencia",
+    "categories": []
    },
    "defacement": false,
    "disclosedOn": null,
-   "updatedOn": "2026-12-23",
+   "updatedOn": "2026-12-30",
    "sources": [
     {
      "name": "CA Notícias",
      "url": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96456-area-de-clientes-da-endesa-volta-a-estar-acessivel-em-portugal-apos-ataque-informatico",
      "type": "imprensa especializada",
      "position": "corrobora"
     }
@@ -5098,6 +5102,10 @@
     {
      "date": "2026-12-23",
      "text": "Endesa bloqueia por precaução o acesso à My Endesa após incidente num fornecedor tecnológico; sem sinais de acesso indevido a dados de clientes."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Área de clientes My Endesa volta a estar acessível em Portugal (portal e aplicação), após a suspensão de 23 de dezembro (TugaTech, 30 dez)."
     }
    ]
   },
@@ -6214,6 +6222,50 @@
      "text": "TugaTech noticia o caso em Portugal, com alerta para phishing e fraude financeira."
     }
    ]
+  },
+  {
+   "id": 102,
+   "entity": "SPLIU",
+   "sector": "Política e sociedade",
+   "attackType": "Ciberataque",
+   "status": "por_confirmar",
+   "occurredOn": "2026-05-18",
+   "dateLabel": "18 mai (noticiado a 22 mai)",
+   "district": "Nacional",
+   "region": "Nacional",
+   "sourceName": "LeMagIT",
+   "sourceUrl": "https://www.lemagit.fr/actualites/366643324/Cyberhebdo-du-22-mai-2026",
+   "summary": "O Sindicato Nacional dos Professores Licenciados pelos Politécnicos e Universidades (SPLIU) terá sido alvo de um ciberataque a 18 de maio, dia em que anunciou uma greve nacional de docentes do pré-escolar e do 1.º ciclo prevista para 15 de junho; o ataque terá afetado o funcionamento normal dos serviços do sindicato (LeMagIT, 22 mai, citando O Vilaverdense). Tipo de ataque e eventual exposição de dados não divulgados; sem confirmação pública localizada do sindicato nem de autoridades — por confirmar.",
+   "baseGov": {
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+    "status": "privado"
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-05-22",
+   "updatedOn": "2026-05-22",
+   "sources": [
+    {
+     "name": "LeMagIT",
+     "url": "https://www.lemagit.fr/actualites/366643324/Cyberhebdo-du-22-mai-2026",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05-18",
+     "text": "Ciberataque ao SPLIU noticiado, no dia do anúncio da greve nacional de docentes prevista para 15 de junho; funcionamento normal dos serviços afetado."
+    },
+    {
+     "date": "2026-05-22",
+     "text": "LeMagIT inclui o caso na sua revista semanal de ciberataques, citando O Vilaverdense; sem confirmação pública localizada do sindicato."
+    }
+   ]
   }
  ],
  "externalSignals": [
@@ -6266,6 +6318,14 @@
    "sourceUrl": null
   },
   {
+   "title": "Médis · Hospital CUF",
+   "dateLabel": "30 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Alerta de plataforma de inteligência de ciberameaças referido pelo THREAT.PT: alegada venda de uma base de dados com 24.187 registos de participações de despesas e pedidos de comparticipação de seguros de saúde associados à Médis e ao Hospital CUF. Autenticidade, origem e categorias de dados por confirmar, sem imprensa, amostra nem confirmação das entidades até à verificação de 31 dez — sinal acompanhado, não contado como caso pelas regras do registo (monitor sem corroboração).",
+   "sourceName": "THREAT.PT",
+   "sourceUrl": "https://threat.pt/pt/ciberataques/medis-e-hospital-cuf-2026-12"
+  },
+  {
    "title": "11 milhões de registos",
    "dateLabel": null,
    "scopeLabel": "Fora da contagem",
@@ -6276,6 +6336,6 @@
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-30T21:32:00Z",
+ "updatedAt": "2026-12-31T08:00:00Z",
  "year": 2026
 }

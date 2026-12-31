@@ -5,7 +5,7 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:32:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:00:00 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
 <item>
@@ -853,6 +853,15 @@
 <category>Comércio e retalho</category>
 <category>Nacional</category>
 <description>Por confirmar · Comércio e retalho · Nacional (Nacional) · Fuga de dados. Dados de 364 mil clientes postos à venda; sem confirmação da empresa.</description>
+</item>
+<item>
+<title>SPLIU — 18 mai (noticiado a 22 mai) 2026 (por confirmar)</title>
+<link>https://www.lemagit.fr/actualites/366643324/Cyberhebdo-du-22-mai-2026</link>
+<guid isPermaLink="false">ptcyberattack-2026-102</guid>
+<pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+<category>Política e sociedade</category>
+<category>Nacional</category>
+<description>Por confirmar · Política e sociedade · Nacional (Nacional) · Ciberataque. O Sindicato Nacional dos Professores Licenciados pelos Politécnicos e Universidades (SPLIU) terá sido alvo de um ciberataque a 18 de maio, dia em que anunciou uma greve nacional de docentes do pré-escolar e do 1.º ciclo prevista para 15 de junho; o ataque terá afetado o funcionamento normal dos serviços do sindicato (LeMagIT, 22 mai, citando O Vilaverdense). Tipo de ataque e eventual exposição de dados não divulgados; sem confirmação pública localizada do sindicato nem de autoridades — por confirmar.</description>
 </item>
 <item>
 <title>SNS / SNS24 (SPMS) — 20–21 mai 2026 (confirmado)</title>
