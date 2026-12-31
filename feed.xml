@@ -5,9 +5,72 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Fri, 25 Dec 2026 10:31:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:00:00 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
+<item>
+<title>Trivalor — 23 dez (revelado a 29 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco</link>
+<guid isPermaLink="false">ptcyberattack-2026-101</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Indústria e construção</category>
+<category>Nacional</category>
+<description>Confirmado · Indústria e construção · Nacional (Nacional) · Acesso não autorizado a dados. O grupo português de serviços Trivalor confirmou, em email de 29 de dezembro aos afetados, um acesso não autorizado à sua plataforma SAP detetado a 23 de dezembro. Podem ter sido expostos dados de colaboradores, fornecedores e beneficiários de pagamentos — identificação, NIF, IBAN e valores pagos — e emails e hashes de palavras-passe de utilizadores SAP; a extensão real continua a ser apurada. Servidores SAP isolados, palavras-passe redefinidas, auditoria forense aberta e notificações à CNPD e ao CNCS (TugaTech, 30 dez).</description>
+</item>
+<item>
+<title>Impress (Portugal) — 16 dez (revelado a 29 dez) 2026 (confirmado)</title>
+<link>https://observador.pt/2026/12/29/rede-de-clinicas-dentarias-alvo-de-ciberataque-dados-dos-utentes-nao-foram-afetados</link>
+<guid isPermaLink="false">ptcyberattack-2026-100</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Saúde</category>
+<category>Nacional</category>
+<description>Confirmado · Saúde · Nacional (Nacional) · Acesso não autorizado a dados. A rede de clínicas dentárias Impress, com clínicas em Portugal, avisou os utentes de um ciberataque a 16 de dezembro: um intruso acedeu a um programa interno de relatórios e viu dados de contacto de pacientes (incluindo emails) antes de o acesso ser bloqueado. Segundo a empresa, não foram atingidos registos médicos, radiografias/exames, fotografias, palavras-passe nem dados de pagamento; credenciais alteradas, investigação externa aberta e alerta para emails falsos em nome da rede (Observador, 29 dez). Número de pessoas e países abrangidos não divulgados.</description>
+</item>
+<item>
+<title>Crédito y Caución (Portugal) — 28 dez (revelado a 29 dez) 2026 (confirmado)</title>
+<link>https://capital.es/empresas/un-incidente-de-ciberseguridad-afecta-a-aplicaciones-de-credito-y-caucion-en-espana-y-portugal/245173</link>
+<guid isPermaLink="false">ptcyberattack-2026-99</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Confirmado · Banca e finanças · Nacional (Nacional) · Incidente de cibersegurança. A Crédito y Caución, seguradora de crédito com operação em Portugal, confirmou em comunicado um incidente de cibersegurança detetado a 28 de dezembro que afetou determinados sistemas da companhia em Espanha e em Portugal, alterando o funcionamento habitual de algumas aplicações. Ativou protocolos de resposta e contenção, informou clientes e mediadores e adaptou prazos de comunicação; até ao momento não identificou evidências de acesso ou extração de informação de clientes, com a investigação a decorrer (Europa Press via imprensa espanhola, 29 dez).</description>
+</item>
+<item>
+<title>Bison Bank — dez (revelado a 29 dez) 2026 (confirmado)</title>
+<link>https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619</link>
+<guid isPermaLink="false">ptcyberattack-2026-98</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Confirmado · Banca e finanças · Nacional (Nacional) · Ciberataque. O Bison Bank, instituição financeira portuguesa de capital chinês, confirmou ter sido alvo de um ciberataque em dezembro, sem data exata divulgada. O banco garantiu não terem sido identificados acessos não autorizados às contas dos clientes nem movimentações fraudulentas de fundos resultantes do ataque (Público, 29 dez).</description>
+</item>
+<item>
+<title>CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro — 29 dez (reivindicado) 2026 (por confirmar)</title>
+<link>https://www.ransomware.live/id/Q0NEUkNAV2FzcA</link>
+<guid isPermaLink="false">ptcyberattack-2026-97</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Coimbra</category>
+<description>Por confirmar · Administração pública · Coimbra (Centro) · Ransomware (reivindicado). O grupo de ransomware Wasp listou a CCDRC no seu site de fuga de dados a 29 de dezembro, com prazo de publicação anunciado para 12 de janeiro de 2027 (Ransomware.live). A entidade não confirmou publicamente o ataque e não há corroboração na imprensa — alegação por confirmar.</description>
+</item>
+<item>
+<title>Repsol Portugal — 7 dez (revelado a 28 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96388-repsol-sofre-incidente-informatico-em-portugal-que-expoe-nif-email-e-telefone</link>
+<guid isPermaLink="false">ptcyberattack-2026-96</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<category>Água e energia</category>
+<category>Nacional</category>
+<description>Confirmado · Água e energia · Nacional (Nacional) · Fuga via fornecedor. A Repsol notificou consumidores em Portugal de um incidente de segurança a 7 de dezembro numa plataforma externa gerida por um prestador de serviços, com extração indevida de dados pessoais (nome e apelidos, telefone, email e NIF) de pessoas que mantiveram contactos comerciais para eletricidade ou gás, mesmo sem contrato celebrado. Sem dados bancários nem categorias especiais identificados. A empresa suspendeu o serviço afetado e comunicou o caso à CNPD e ao CNCS; número de pessoas abrangidas e identidade do prestador não divulgados (TugaTech/Observador, 28 dez).</description>
+</item>
+<item>
+<title>Automóvel Online (IRN) — 22 dez (revelado a 28 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96371-incidente-de-seguranca-na-automovel-online-expoe-nomes-e-moradas-em-portugal</link>
+<guid isPermaLink="false">ptcyberattack-2026-95</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<category>Administração pública</category>
+<category>Nacional</category>
+<description>Confirmado · Administração pública · Nacional (Nacional) · Acesso indevido a dados. Incidente de segurança na plataforma Automóvel Online do Instituto dos Registos e do Notariado (IRN) permitiu a emissão e descarga automatizadas e não autorizadas de certidões permanentes do registo automóvel, com nomes e moradas de proprietários e dados de encargos registados (sem contactos nem dados bancários). O IRN cancelou os códigos de acesso às certidões indevidas, bloqueou a conta envolvida e notificou a CNPD; integridade e disponibilidade do registo sem impacto, segundo o instituto. Volume de certidões e proprietários abrangidos não divulgados (TugaTech/Observador/ECO, 28 dez).</description>
+</item>
 <item>
 <title>TopAtlântico — 24 dez (clientes avisados) 2026 (confirmado)</title>
 <link>https://www.ciberseguranca.pt/topatlantico-avisa-clientes-dados-reservas-fornecedor/</link>
@@ -60,7 +123,7 @@
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <category>Banca e finanças</category>
 <category>Nacional</category>
-<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar.</description>
+<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07; até às 18:30 desse dia não foi encontrada divulgação dos dados nem confirmação nova. Ataque por confirmar.</description>
 </item>
 <item>
 <title>Grupo Azevedos — 22 dez (reivindicado) 2026 (por confirmar)</title>
@@ -102,7 +165,7 @@
 <title>Caixa Geral de Depósitos — 20 dez (confirmado a 21 dez) 2026 (confirmado)</title>
 <link>https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato</link>
 <guid isPermaLink="false">ptcyberattack-2026-50</guid>
-<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 <category>Banca e finanças</category>
 <category>Nacional</category>
 <description>Confirmado · Banca e finanças · Nacional (Nacional) · Intrusão. Ciberataque detetado pelos sistemas internos no domingo; site, app e homebanking suspensos por precaução, cartões e Multibanco a funcionar. Sem indícios, até agora, de dados ou contas de clientes comprometidos.</description>
@@ -162,6 +225,15 @@
 <description>Confirmado · Comércio e retalho · Nacional (Nacional) · Fuga de dados. A Vorwerk Portugal confirmou acesso não autorizado a uma aplicação informática local e a cópia e publicação de dados pessoais de clientes e agentes, podendo incluir nome, morada, email e telefone. A aplicação foi colocada offline e a empresa diz não haver indícios de impacto nos equipamentos Bimby/Kobold nem nas aplicações Cookidoo e My Kobold.</description>
 </item>
 <item>
+<title>Universidade da Madeira — meados de dez (revelado a 16 dez) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96032-universidade-da-madeira-sofre-ciberataque-com-fuga-de-dados-e-limita-plataformas</link>
+<guid isPermaLink="false">ptcyberattack-2026-48</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Educação</category>
+<category>Madeira</category>
+<description>Confirmado · Educação · Madeira (Madeira) · Fuga de dados. Extração e divulgação externa de dados pessoais da comunidade académica; plataformas limitadas, subsites desatualizados desligados e pedido de mudança de password institucional.</description>
+</item>
+<item>
 <title>OutSystems — 15 dez (revelado) 2026 (confirmado)</title>
 <link>https://www.itjobs.pt/noticias/2040/ex-cliente-noruegues-da-outsystems-denuncia-roubo-de-dados-de-28-mil-pessoas-empresa-devia-te-los-apagado-em-setembro</link>
 <guid isPermaLink="false">ptcyberattack-2026-62</guid>
@@ -169,15 +241,6 @@
 <category>Tecnologia e telecom</category>
 <category>Nacional</category>
 <description>Confirmado · Tecnologia e telecom · Nacional (Nacional) · Intrusão e roubo de dados. Um ataque informático à OutSystems comprometeu cópias de segurança com dados de cerca de 28 mil pessoas e informações sobre projetos científicos do Conselho de Investigação da Noruega, antigo cliente da tecnológica. Segundo o organismo norueguês, os ficheiros deveriam ter sido eliminados em setembro.</description>
-</item>
-<item>
-<title>Universidade da Madeira — meados de dez (revelado a 16 dez) 2026 (confirmado)</title>
-<link>https://tugatech.com.pt/t96032-universidade-da-madeira-sofre-ciberataque-com-fuga-de-dados-e-limita-plataformas</link>
-<guid isPermaLink="false">ptcyberattack-2026-48</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<category>Educação</category>
-<category>Madeira</category>
-<description>Confirmado · Educação · Madeira (Madeira) · Fuga de dados. Extração e divulgação externa de dados pessoais da comunidade académica; plataformas limitadas, subsites desatualizados desligados e pedido de mudança de password institucional.</description>
 </item>
 <item>
 <title>Grupo JRC — 14 dez (reivindicado) 2026 (por confirmar)</title>
@@ -792,6 +855,15 @@
 <description>Por confirmar · Comércio e retalho · Nacional (Nacional) · Fuga de dados. Dados de 364 mil clientes postos à venda; sem confirmação da empresa.</description>
 </item>
 <item>
+<title>SPLIU — 18 mai (noticiado a 22 mai) 2026 (por confirmar)</title>
+<link>https://www.lemagit.fr/actualites/366643324/Cyberhebdo-du-22-mai-2026</link>
+<guid isPermaLink="false">ptcyberattack-2026-102</guid>
+<pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+<category>Política e sociedade</category>
+<category>Nacional</category>
+<description>Por confirmar · Política e sociedade · Nacional (Nacional) · Ciberataque. O Sindicato Nacional dos Professores Licenciados pelos Politécnicos e Universidades (SPLIU) terá sido alvo de um ciberataque a 18 de maio, dia em que anunciou uma greve nacional de docentes do pré-escolar e do 1.º ciclo prevista para 15 de junho; o ataque terá afetado o funcionamento normal dos serviços do sindicato (LeMagIT, 22 mai, citando O Vilaverdense). Tipo de ataque e eventual exposição de dados não divulgados; sem confirmação pública localizada do sindicato nem de autoridades — por confirmar.</description>
+</item>
+<item>
 <title>SNS / SNS24 (SPMS) — 20–21 mai 2026 (confirmado)</title>
 <link>https://rr.pt/noticia/pais/2026/05/25/roubados-dados-de-mais-de-100-mil-utentes-do-sns-diz-judiciaria/472104/</link>
 <guid isPermaLink="false">ptcyberattack-2026-7</guid>
@@ -840,7 +912,7 @@
 <title>Navigator — ≈17 mar (revelado a 16 abr) 2026 (confirmado)</title>
 <link>https://eco.sapo.pt/2026/04/16/ciberataque-expoe-contratos-e-dados-da-navigator-na-dark-web/</link>
 <guid isPermaLink="false">ptcyberattack-2026-2</guid>
-<pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+<pubDate>Thu, 16 Apr 2026 00:00:00 +0000</pubDate>
 <category>Indústria e construção</category>
 <category>Nacional</category>
 <description>Confirmado · Indústria e construção · Nacional (Nacional) · Ransomware. Ransomware do grupo SafePay; dados de trabalhadores, atas e contratos publicados na dark web.</description>

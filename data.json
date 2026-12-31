@@ -1,48 +1,50 @@
 {
  "resumo": {
-  "total": 94,
-  "confirmados": 65,
-  "porConfirmar": 29,
-  "atualizadoEm": "2026-12-25T10:31:03Z",
+  "total": 102,
+  "confirmados": 71,
+  "porConfirmar": 31,
+  "atualizadoEm": "2026-12-31T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
    "2026-04": 3,
-   "2026-05": 5,
+   "2026-05": 6,
    "2026-06": 5,
    "2026-07": 6,
    "2026-08": 1,
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 39
+   "2026-12": 46
   },
   "casosPorSetor": {
    "Autarquias": 19,
-   "Administração pública": 16,
+   "Administração pública": 18,
+   "Banca e finanças": 10,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
-   "Banca e finanças": 8,
+   "Água e energia": 8,
+   "Indústria e construção": 7,
    "Educação": 7,
-   "Água e energia": 7,
-   "Indústria e construção": 6,
    "Transportes e logística": 5,
-   "Saúde": 4,
-   "Política e sociedade": 4,
+   "Saúde": 5,
+   "Política e sociedade": 5,
    "Jogos": 2
   },
   "casosPorTipoAtaque": {
    "Defacement": 15,
    "Intrusão": 14,
-   "Ransomware (reivindicado)": 11,
+   "Ransomware (reivindicado)": 12,
    "Fuga de dados": 9,
    "Ransomware": 8,
    "Alegada fuga de dados": 8,
    "Ataque a fornecedor": 5,
-   "Fuga via fornecedor": 3,
-   "Acesso indevido a dados": 2,
+   "Fuga via fornecedor": 4,
+   "Acesso indevido a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
+   "Ciberataque": 2,
+   "Acesso não autorizado a dados": 2,
    "Cadeia de fornecimento": 1,
    "DDoS": 1,
    "Comprometimento de dispositivo": 1,
@@ -57,35 +59,36 @@
    "Acesso indevido a dados de clientes": 1,
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
-   "Ocorrência informática": 1
+   "Ocorrência informática": 1,
+   "Incidente de cibersegurança": 1
   },
   "geografia": {
-   "nacional": 55,
+   "nacional": 65,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
     "Aveiro": 4,
     "Évora": 4,
-    "Açores": 2,
+    "Coimbra": 3,
     "Beja": 2,
-    "Braga": 2,
-    "Coimbra": 2,
     "Faro": 2,
-    "Leiria": 2,
+    "Braga": 2,
     "Madeira": 2,
+    "Açores": 2,
+    "Leiria": 2,
     "Guarda": 1,
     "Setúbal": 1
    },
    "regioes": {
+    "Centro": 10,
+    "Nacional": 65,
+    "Área Metropolitana de Lisboa": 7,
     "Alentejo": 6,
-    "Algarve": 2,
-    "Açores": 2,
-    "Centro": 9,
-    "Madeira": 2,
-    "Nacional": 55,
     "Norte": 7,
-    "Península de Setúbal": 1,
-    "Área Metropolitana de Lisboa": 7
+    "Algarve": 2,
+    "Madeira": 2,
+    "Açores": 2,
+    "Península de Setúbal": 1
    },
    "nota": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede."
   },
@@ -118,33 +121,33 @@
  },
  "geography": {
   "districts": {
-   "Aveiro": 4,
-   "Açores": 2,
-   "Beja": 2,
-   "Braga": 2,
-   "Coimbra": 2,
-   "Faro": 2,
    "Guarda": 1,
-   "Leiria": 2,
+   "Nacional": 65,
    "Lisboa": 7,
-   "Madeira": 2,
-   "Nacional": 55,
+   "Coimbra": 3,
+   "Beja": 2,
    "Porto": 5,
-   "Setúbal": 1,
-   "Évora": 4
-  },
-  "method": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede.",
-  "regions": {
-   "Alentejo": 6,
-   "Algarve": 2,
-   "Açores": 2,
-   "Centro": 9,
+   "Faro": 2,
+   "Aveiro": 4,
+   "Braga": 2,
+   "Évora": 4,
    "Madeira": 2,
-   "Nacional": 55,
+   "Açores": 2,
+   "Leiria": 2,
+   "Setúbal": 1
+  },
+  "regions": {
+   "Centro": 10,
+   "Nacional": 65,
+   "Área Metropolitana de Lisboa": 7,
+   "Alentejo": 6,
    "Norte": 7,
-   "Península de Setúbal": 1,
-   "Área Metropolitana de Lisboa": 7
-  }
+   "Algarve": 2,
+   "Madeira": 2,
+   "Açores": 2,
+   "Península de Setúbal": 1
+  },
+  "method": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede."
  },
  "incidents": [
   {
@@ -4863,7 +4866,7 @@
    "sourceName": "SOCRadar / ransomware.live",
    "sourceUrl": "https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35",
    "status": "por_confirmar",
-   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. Ataque por confirmar.",
+   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07; até às 18:30 desse dia não foi encontrada divulgação dos dados nem confirmação nova. Ataque por confirmar.",
    "actor": "n0n",
    "dataExposure": {
     "status": "alegado",
@@ -4875,7 +4878,7 @@
    },
    "defacement": false,
    "disclosedOn": null,
-   "updatedOn": "2026-12-24",
+   "updatedOn": "2026-12-29",
    "sources": [
     {
      "name": "SOCRadar",
@@ -4885,7 +4888,7 @@
     },
     {
      "name": "ransomware.live",
-     "url": null,
+     "url": "https://www.ransomware.live/id/RmlkZWxpZGFkZUBOMG4",
      "type": "monitor de ransomware",
      "position": "corrobora"
     },
@@ -4911,7 +4914,7 @@
     },
     {
      "date": "2026-12-29",
-     "text": "Prazo alegado pelo grupo para divulgar os dados."
+     "text": "Prazo alegado pelo grupo (17:07) vencido; até às 18:30 não foi encontrada divulgação dos dados nem confirmação nova — caso continua por confirmar."
     }
    ]
   },
@@ -5070,11 +5073,17 @@
    },
    "defacement": false,
    "disclosedOn": null,
-   "updatedOn": "2026-12-23",
+   "updatedOn": "2026-12-30",
    "sources": [
     {
      "name": "CA Notícias",
      "url": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96456-area-de-clientes-da-endesa-volta-a-estar-acessivel-em-portugal-apos-ataque-informatico",
      "type": "imprensa especializada",
      "position": "corrobora"
     }
@@ -5083,6 +5092,10 @@
     {
      "date": "2026-12-23",
      "text": "Endesa bloqueia por precaução o acesso à My Endesa após incidente num fornecedor tecnológico; sem sinais de acesso indevido a dados de clientes."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Área de clientes My Endesa volta a estar acessível em Portugal (portal e aplicação), após a suspensão de 23 de dezembro (TugaTech, 30 dez)."
     }
    ]
   },
@@ -5831,10 +5844,416 @@
      "text": "Publicação em fórum da dark web disponibiliza ficheiros alegadamente desta entidade, sem confirmação pública nem validação independente (TugaTech)."
     }
    ]
+  },
+  {
+   "id": 95,
+   "entity": "Automóvel Online (IRN)",
+   "sector": "Administração pública",
+   "attackType": "Acesso indevido a dados",
+   "status": "confirmado",
+   "occurredOn": "2026-12-22",
+   "dateLabel": "22 dez (revelado a 28 dez)",
+   "summary": "Incidente de segurança na plataforma Automóvel Online do Instituto dos Registos e do Notariado (IRN) permitiu a emissão e descarga automatizadas e não autorizadas de certidões permanentes do registo automóvel, com nomes e moradas de proprietários e dados de encargos registados (sem contactos nem dados bancários). O IRN cancelou os códigos de acesso às certidões indevidas, bloqueou a conta envolvida e notificou a CNPD; integridade e disponibilidade do registo sem impacto, segundo o instituto. Volume de certidões e proprietários abrangidos não divulgados (TugaTech/Observador/ECO, 28 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96371-incidente-de-seguranca-na-automovel-online-expoe-nomes-e-moradas-em-portugal",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "sem_adjudicante",
+    "note": "Entidade pública (IRN): análise BASE pendente."
+   },
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-28",
+   "updatedOn": "2026-12-28",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96371-incidente-de-seguranca-na-automovel-online-expoe-nomes-e-moradas-em-portugal",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/28/incidente-de-seguranca-na-plataforma-automovel-online-deu-acesso-a-nomes-e-moradas-de-condutores",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/28/falha-de-seguranca-no-automovel-online-expoe-dados-de-proprietarios-de-veiculos",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "Incidente de segurança na plataforma Automóvel Online: emissão e descarga automatizadas e não autorizadas de certidões permanentes do registo automóvel."
+    },
+    {
+     "date": "2026-12-28",
+     "text": "IRN divulga o incidente: códigos de acesso cancelados, conta envolvida bloqueada e CNPD notificada; alerta aos proprietários para contactos fraudulentos."
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "entity": "Repsol Portugal",
+   "sector": "Água e energia",
+   "attackType": "Fuga via fornecedor",
+   "status": "confirmado",
+   "occurredOn": "2026-12-07",
+   "dateLabel": "7 dez (revelado a 28 dez)",
+   "summary": "A Repsol notificou consumidores em Portugal de um incidente de segurança a 7 de dezembro numa plataforma externa gerida por um prestador de serviços, com extração indevida de dados pessoais (nome e apelidos, telefone, email e NIF) de pessoas que mantiveram contactos comerciais para eletricidade ou gás, mesmo sem contrato celebrado. Sem dados bancários nem categorias especiais identificados. A empresa suspendeu o serviço afetado e comunicou o caso à CNPD e ao CNCS; número de pessoas abrangidas e identidade do prestador não divulgados (TugaTech/Observador, 28 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96388-repsol-sofre-incidente-informatico-em-portugal-que-expoe-nif-email-e-telefone",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-28",
+   "updatedOn": "2026-12-28",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96388-repsol-sofre-incidente-informatico-em-portugal-que-expoe-nif-email-e-telefone",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/28/incidente-de-seguranca-tera-exposto-dados-de-clientes-da-repsol",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "Pplware",
+     "url": "https://pplware.sapo.pt/informacao/repsol-sofre-incidente-de-ciberseguranca-dados-pessoais-de-clientes-expostos",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-07",
+     "text": "Incidente de segurança em plataforma externa gerida por prestador de serviços, com extração indevida de dados pessoais de contactos comerciais de eletricidade/gás."
+    },
+    {
+     "date": "2026-12-28",
+     "text": "Repsol notifica consumidores em Portugal; caso comunicado à CNPD e ao CNCS e noticiado pelo TugaTech e Observador."
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "entity": "CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro",
+   "sector": "Administração pública",
+   "attackType": "Ransomware (reivindicado)",
+   "status": "por_confirmar",
+   "occurredOn": "2026-12-29",
+   "dateLabel": "29 dez (reivindicado)",
+   "summary": "O grupo de ransomware Wasp listou a CCDRC no seu site de fuga de dados a 29 de dezembro, com prazo de publicação anunciado para 12 de janeiro de 2027 (Ransomware.live). A entidade não confirmou publicamente o ataque e não há corroboração na imprensa — alegação por confirmar.",
+   "sourceName": "Ransomware.live",
+   "sourceUrl": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA",
+   "district": "Coimbra",
+   "region": "Centro",
+   "baseGov": {
+    "status": "sem_adjudicante",
+    "note": "Entidade pública: análise BASE pendente."
+   },
+   "actor": "Wasp",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-29",
+   "sources": [
+    {
+     "name": "Ransomware.live",
+     "url": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA",
+     "type": "monitor de ransomware",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "Grupo Wasp lista a CCDRC no site de fuga de dados, com prazo de publicação anunciado para 12 de janeiro de 2027; sem confirmação pública da entidade."
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "entity": "Bison Bank",
+   "sector": "Banca e finanças",
+   "attackType": "Ciberataque",
+   "status": "confirmado",
+   "occurredOn": "2026-12-29",
+   "dateLabel": "dez (revelado a 29 dez)",
+   "summary": "O Bison Bank, instituição financeira portuguesa de capital chinês, confirmou ter sido alvo de um ciberataque em dezembro, sem data exata divulgada. O banco garantiu não terem sido identificados acessos não autorizados às contas dos clientes nem movimentações fraudulentas de fundos resultantes do ataque (Público, 29 dez).",
+   "sourceName": "Público",
+   "sourceUrl": "https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "não reivindicado",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-29",
+   "sources": [
+    {
+     "name": "Público",
+     "url": "https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "text": "Público noticia que o Bison Bank confirmou ter sido alvo de um ciberataque em dezembro (data exata não divulgada), sem acessos não autorizados às contas dos clientes nem movimentações fraudulentas identificados."
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "entity": "Crédito y Caución (Portugal)",
+   "sector": "Banca e finanças",
+   "attackType": "Incidente de cibersegurança",
+   "status": "confirmado",
+   "occurredOn": "2026-12-28",
+   "dateLabel": "28 dez (revelado a 29 dez)",
+   "summary": "A Crédito y Caución, seguradora de crédito com operação em Portugal, confirmou em comunicado um incidente de cibersegurança detetado a 28 de dezembro que afetou determinados sistemas da companhia em Espanha e em Portugal, alterando o funcionamento habitual de algumas aplicações. Ativou protocolos de resposta e contenção, informou clientes e mediadores e adaptou prazos de comunicação; até ao momento não identificou evidências de acesso ou extração de informação de clientes, com a investigação a decorrer (Europa Press via imprensa espanhola, 29 dez).",
+   "sourceName": "Capital (Europa Press)",
+   "sourceUrl": "https://capital.es/empresas/un-incidente-de-ciberseguridad-afecta-a-aplicaciones-de-credito-y-caucion-en-espana-y-portugal/245173",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-30",
+   "sources": [
+    {
+     "name": "Capital (Europa Press)",
+     "url": "https://capital.es/empresas/un-incidente-de-ciberseguridad-afecta-a-aplicaciones-de-credito-y-caucion-en-espana-y-portugal/245173",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "El Diario de Málaga (Europa Press)",
+     "url": "https://eldiariodemalaga.es/economia/credito-y-caucion-detecta-un-incidente-de-ciberseguridad-en-espana-y-portugal/",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "ECO (Lusa)",
+     "url": "https://eco.sapo.pt/2026/12/30/seguradora-credito-y-caucion-alvo-de-ciberataque-em-portugal-e-espanha",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-28",
+     "text": "Incidente de cibersegurança detetado, afetando determinados sistemas da Crédito y Caución em Espanha e em Portugal; protocolos de resposta e contenção ativados."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Companhia confirma o incidente em comunicado noticiado pela Europa Press: sem evidências, até ao momento, de acesso ou extração de informação de clientes; investigação a decorrer."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Imprensa portuguesa noticia o caso (ECO/Lusa): site português indisponível durante a manhã e prazos de comunicação de clientes e mediadores ajustados; continua sem evidências de acesso ou extração de dados de clientes."
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "entity": "Impress (Portugal)",
+   "sector": "Saúde",
+   "attackType": "Acesso não autorizado a dados",
+   "status": "confirmado",
+   "occurredOn": "2026-12-16",
+   "dateLabel": "16 dez (revelado a 29 dez)",
+   "summary": "A rede de clínicas dentárias Impress, com clínicas em Portugal, avisou os utentes de um ciberataque a 16 de dezembro: um intruso acedeu a um programa interno de relatórios e viu dados de contacto de pacientes (incluindo emails) antes de o acesso ser bloqueado. Segundo a empresa, não foram atingidos registos médicos, radiografias/exames, fotografias, palavras-passe nem dados de pagamento; credenciais alteradas, investigação externa aberta e alerta para emails falsos em nome da rede (Observador, 29 dez). Número de pessoas e países abrangidos não divulgados.",
+   "sourceName": "Observador",
+   "sourceUrl": "https://observador.pt/2026/12/29/rede-de-clinicas-dentarias-alvo-de-ciberataque-dados-dos-utentes-nao-foram-afetados",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-30",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/29/rede-de-clinicas-dentarias-alvo-de-ciberataque-dados-dos-utentes-nao-foram-afetados",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "SMTPedia",
+     "url": "https://smtpedia.com/impress-orthodontics-breach-contact-details-phishing-warning/",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "text": "Acesso não autorizado detetado a programa interno de relatórios da Impress, com visualização de dados de contacto de pacientes; acesso bloqueado."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Impress avisa os utentes por email e o Observador noticia o caso em Portugal: sem registos médicos, exames, fotografias, palavras-passe ou dados de pagamento atingidos, segundo a empresa; alerta para phishing."
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "entity": "Trivalor",
+   "sector": "Indústria e construção",
+   "attackType": "Acesso não autorizado a dados",
+   "status": "confirmado",
+   "occurredOn": "2026-12-23",
+   "dateLabel": "23 dez (revelado a 29 dez)",
+   "summary": "O grupo português de serviços Trivalor confirmou, em email de 29 de dezembro aos afetados, um acesso não autorizado à sua plataforma SAP detetado a 23 de dezembro. Podem ter sido expostos dados de colaboradores, fornecedores e beneficiários de pagamentos — identificação, NIF, IBAN e valores pagos — e emails e hashes de palavras-passe de utilizadores SAP; a extensão real continua a ser apurada. Servidores SAP isolados, palavras-passe redefinidas, auditoria forense aberta e notificações à CNPD e ao CNCS (TugaTech, 30 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "alegado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros",
+     "credenciais"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-29",
+   "updatedOn": "2026-12-30",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "text": "Acesso não autorizado à plataforma SAP da Trivalor detetado; Gabinete de Crise acionado, servidores SAP isolados e palavras-passe dos utilizadores redefinidas."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Trivalor avisa os afetados por email: podem ter sido expostos dados de identificação, NIF, IBAN, valores pagos e hashes de palavras-passe; CNPD e CNCS notificados, extensão ainda a apurar."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "TugaTech noticia o caso em Portugal, com alerta para phishing e fraude financeira."
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "entity": "SPLIU",
+   "sector": "Política e sociedade",
+   "attackType": "Ciberataque",
+   "status": "por_confirmar",
+   "occurredOn": "2026-05-18",
+   "dateLabel": "18 mai (noticiado a 22 mai)",
+   "district": "Nacional",
+   "region": "Nacional",
+   "sourceName": "LeMagIT",
+   "sourceUrl": "https://www.lemagit.fr/actualites/366643324/Cyberhebdo-du-22-mai-2026",
+   "summary": "O Sindicato Nacional dos Professores Licenciados pelos Politécnicos e Universidades (SPLIU) terá sido alvo de um ciberataque a 18 de maio, dia em que anunciou uma greve nacional de docentes do pré-escolar e do 1.º ciclo prevista para 15 de junho; o ataque terá afetado o funcionamento normal dos serviços do sindicato (LeMagIT, 22 mai, citando O Vilaverdense). Tipo de ataque e eventual exposição de dados não divulgados; sem confirmação pública localizada do sindicato nem de autoridades — por confirmar.",
+   "baseGov": {
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE.",
+    "status": "privado"
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-05-22",
+   "updatedOn": "2026-05-22",
+   "sources": [
+    {
+     "name": "LeMagIT",
+     "url": "https://www.lemagit.fr/actualites/366643324/Cyberhebdo-du-22-mai-2026",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05-18",
+     "text": "Ciberataque ao SPLIU noticiado, no dia do anúncio da greve nacional de docentes prevista para 15 de junho; funcionamento normal dos serviços afetado."
+    },
+    {
+     "date": "2026-05-22",
+     "text": "LeMagIT inclui o caso na sua revista semanal de ciberataques, citando O Vilaverdense; sem confirmação pública localizada do sindicato."
+    }
+   ]
   }
  ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-25T10:31:03Z",
+ "updatedAt": "2026-12-31T08:00:00Z",
  "year": 2026
 }
