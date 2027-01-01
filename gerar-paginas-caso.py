@@ -112,6 +112,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 def base_block(c) -> str:
     b = c.get("baseGov") or {}
     status = b.get("status")
+    if status == "privado":
+        return ""
     if status == "publico":
         head = f'<p class="bhead">Contratos cyber no Portal BASE · {esc(b.get("period", ""))}</p>'
         if not b.get("count"):

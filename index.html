@@ -402,6 +402,7 @@ function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1
 const eur=v=>v.toLocaleString('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
 function baseBlock(i){
   const b=i.baseGov; if(!b) return '';
+  if(b.status==='privado') return '';
   if(b.status!=='publico') return `<div class="base"><div class="bhead">Portal BASE</div><p class="bnote">${esc(b.note||'Sem dados públicos de contratação.')}</p></div>`;
   const head=`<div class="base"><div class="bhead">Contratos cyber no Portal BASE · ${esc(b.period)}</div>`;
   if(!b.count) return head+`<p class="bnote">Sem contratos de cibersegurança explícitos identificados para ${esc(b.baseEntity)} (NIPC ${esc(b.nipc)}) em ${esc(b.period)}.${b.note?' '+esc(b.note):''}</p></div>`;
