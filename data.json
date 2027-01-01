@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 102,
-  "confirmados": 71,
+  "total": 103,
+  "confirmados": 72,
   "porConfirmar": 31,
-  "atualizadoEm": "2026-12-31T08:00:00Z",
+  "atualizadoEm": "2027-01-01T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,12 +15,12 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 46
+   "2026-12": 47
   },
   "casosPorSetor": {
    "Autarquias": 19,
    "Administração pública": 18,
-   "Banca e finanças": 10,
+   "Banca e finanças": 11,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
@@ -60,10 +60,11 @@
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
-   "Incidente de cibersegurança": 1
+   "Incidente de cibersegurança": 1,
+   "Tentativas de acesso não autorizado": 1
   },
   "geografia": {
-   "nacional": 65,
+   "nacional": 66,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
@@ -81,7 +82,7 @@
    },
    "regioes": {
     "Centro": 10,
-    "Nacional": 65,
+    "Nacional": 66,
     "Área Metropolitana de Lisboa": 7,
     "Alentejo": 6,
     "Norte": 7,
@@ -122,7 +123,7 @@
  "geography": {
   "districts": {
    "Guarda": 1,
-   "Nacional": 65,
+   "Nacional": 66,
    "Lisboa": 7,
    "Coimbra": 3,
    "Beja": 2,
@@ -138,7 +139,7 @@
   },
   "regions": {
    "Centro": 10,
-   "Nacional": 65,
+   "Nacional": 66,
    "Área Metropolitana de Lisboa": 7,
    "Alentejo": 6,
    "Norte": 7,
@@ -4876,7 +4877,7 @@
    "sourceName": "SOCRadar / ransomware.live",
    "sourceUrl": "https://ransomware.socradar.io/victims/fidelidade-n0n-54884d35",
    "status": "por_confirmar",
-   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07; até às 18:30 desse dia não foi encontrada divulgação dos dados nem confirmação nova. Ataque por confirmar.",
+   "summary": "O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07. A 31 dez, o SAPO Tek noticiou que o grupo publicou depois do prazo cerca de 450 KB de dados aparentemente de três ou quatro clientes (análises médicas, faturas, uma apólice automóvel e uma lista curta de NIF, contas bancárias e matrículas), possivelmente ligados a um mesmo mediador; a Fidelidade não confirmou que os dados tenham sido retirados da seguradora. Ataque por confirmar.",
    "actor": "n0n",
    "dataExposure": {
     "status": "alegado",
@@ -4888,7 +4889,7 @@
    },
    "defacement": false,
    "disclosedOn": null,
-   "updatedOn": "2026-12-29",
+   "updatedOn": "2026-12-31",
    "sources": [
     {
      "name": "SOCRadar",
@@ -4907,6 +4908,12 @@
      "url": null,
      "type": "comunicado da entidade",
      "position": "contradiz"
+    },
+    {
+     "name": "SAPO Tek",
+     "url": "https://tek.sapo.pt/noticias/internet/artigos/mypos-atingida-pela-vaga-de-ciberataques-dados-da-fidelidade-expostos-e-repsol-confirma-fuga-de-informacao",
+     "type": "imprensa especializada",
+     "position": "neutro"
     }
    ],
    "timeline": [
@@ -4925,6 +4932,10 @@
     {
      "date": "2026-12-29",
      "text": "Prazo alegado pelo grupo (17:07) vencido; até às 18:30 não foi encontrada divulgação dos dados nem confirmação nova — caso continua por confirmar."
+    },
+    {
+     "date": "2026-12-31",
+     "text": "SAPO Tek noticia que, depois do prazo vencido, o grupo n0n publicou cerca de 450 KB de dados aparentemente de três ou quatro clientes; a Fidelidade não confirmou a origem dos dados — caso continua por confirmar."
     }
    ]
   },
@@ -6266,6 +6277,58 @@
      "text": "LeMagIT inclui o caso na sua revista semanal de ciberataques, citando O Vilaverdense; sem confirmação pública localizada do sindicato."
     }
    ]
+  },
+  {
+   "id": 103,
+   "entity": "BPI",
+   "sector": "Banca e finanças",
+   "attackType": "Tentativas de acesso não autorizado",
+   "status": "confirmado",
+   "occurredOn": "2026-12-31",
+   "dateLabel": "31 dez (revelado)",
+   "summary": "O BPI informou clientes a 31 de dezembro ter detetado tentativas de acesso não autorizado ao serviço BPI Net Empresas, dirigido a um número muito restrito de clientes empresariais. Segundo o banco, as tentativas não tiveram sucesso, não foram detetados acessos não autorizados às contas e o serviço nunca esteve indisponível; por precaução, bloqueou preventivamente as credenciais dos clientes afetados, a substituir por novo código de utilizador por email e palavra-passe por SMS (TugaTech/RTP/Observador, 31 dez).",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96482-bpi-bloqueia-credenciais-do-bpi-net-empresas-apos-tentativa-de-ataque-informatico",
+   "district": "Nacional",
+   "region": "Nacional",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "sem_evidencia",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-31",
+   "updatedOn": "2026-12-31",
+   "sources": [
+    {
+     "name": "TugaTech",
+     "url": "https://tugatech.com.pt/t96482-bpi-bloqueia-credenciais-do-bpi-net-empresas-apos-tentativa-de-ataque-informatico",
+     "type": "imprensa especializada",
+     "position": "corrobora"
+    },
+    {
+     "name": "RTP",
+     "url": "https://rtp.pt/noticias/pais/bpi-foi-alvo-de-uma-tentativa-de-ataque-informatico_n1788805",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/31/banco-bpi-tera-conseguido-bloquear-tentativa-de-ataque-cibernetico",
+     "type": "imprensa nacional",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-31",
+     "text": "BPI informa clientes de tentativas de acesso não autorizado ao BPI Net Empresas, sem sucesso nem acessos às contas detetados, e bloqueia preventivamente as credenciais dos clientes afetados para emissão de novas."
+    }
+   ]
   }
  ],
  "externalSignals": [
@@ -6326,6 +6389,14 @@
    "sourceUrl": "https://threat.pt/pt/ciberataques/medis-e-hospital-cuf-2026-12"
   },
   {
+   "title": "Malacas (malacas.pt)",
+   "dateLabel": "31 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Reivindicação de ransomware do grupo BlueWhale a uma sociedade de advogados portuguesa, via DeXpose/SOCRadar. Sem imprensa, amostra nem confirmação da entidade até à verificação de 1 jan — sinal acompanhado, não contado como caso pelas regras do registo (monitor sem corroboração).",
+   "sourceName": "DeXpose",
+   "sourceUrl": "https://www.dexpose.io/bluewhale-targets-portuguese-law-firm-malacas-pt/"
+  },
+  {
    "title": "11 milhões de registos",
    "dateLabel": null,
    "scopeLabel": "Fora da contagem",
@@ -6334,8 +6405,8 @@
    "sourceUrl": null
   }
  ],
- "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 81 incidentes",
+ "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 103 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2026-12-31T08:00:00Z",
+ "updatedAt": "2027-01-01T08:00:00Z",
  "year": 2026
 }

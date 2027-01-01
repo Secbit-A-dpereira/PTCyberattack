@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 102,
-  "confirmados": 71,
+  "total": 103,
+  "confirmados": 72,
   "porConfirmar": 31,
-  "atualizadoEm": "2026-12-31T08:00:00Z",
+  "atualizadoEm": "2027-01-01T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,12 +15,12 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 46
+   "2026-12": 47
   },
   "casosPorSetor": {
    "Autarquias": 19,
    "Administração pública": 18,
-   "Banca e finanças": 10,
+   "Banca e finanças": 11,
    "Comércio e retalho": 8,
    "Tecnologia e telecom": 8,
    "Água e energia": 8,
@@ -60,10 +60,11 @@
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
    "Ocorrência informática": 1,
-   "Incidente de cibersegurança": 1
+   "Incidente de cibersegurança": 1,
+   "Tentativas de acesso não autorizado": 1
   },
   "geografia": {
-   "nacional": 65,
+   "nacional": 66,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
@@ -81,7 +82,7 @@
    },
    "regioes": {
     "Centro": 10,
-    "Nacional": 65,
+    "Nacional": 66,
     "Área Metropolitana de Lisboa": 7,
     "Alentejo": 6,
     "Norte": 7,
@@ -113,6 +114,16 @@
   }
  },
  "casosRecentes": [
+  {
+   "entidade": "BPI",
+   "data": "2026-12-31",
+   "estado": "confirmado",
+   "setor": "Banca e finanças",
+   "tipoAtaque": "Tentativas de acesso não autorizado",
+   "distrito": "Nacional",
+   "fonte": "TugaTech",
+   "fonteUrl": "https://tugatech.com.pt/t96482-bpi-bloqueia-credenciais-do-bpi-net-empresas-apos-tentativa-de-ataque-informatico"
+  },
   {
    "entidade": "Bison Bank",
    "data": "2026-12-29",
@@ -252,16 +263,6 @@
    "distrito": "Nacional",
    "fonte": "TugaTech",
    "fonteUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao"
-  },
-  {
-   "entidade": "Caixa Agrícola de Mafra",
-   "data": "2026-12-21",
-   "estado": "confirmado",
-   "setor": "Banca e finanças",
-   "tipoAtaque": "Intrusão",
-   "distrito": "Lisboa",
-   "fonte": "Público (via Nelson Brilhante)",
-   "fonteUrl": "https://nelsonbrilhante.com/record/NB-L212"
   }
  ]
 }

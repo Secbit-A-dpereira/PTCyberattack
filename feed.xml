@@ -5,9 +5,18 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:00:00 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
+<item>
+<title>BPI — 31 dez (revelado) 2026 (confirmado)</title>
+<link>https://tugatech.com.pt/t96482-bpi-bloqueia-credenciais-do-bpi-net-empresas-apos-tentativa-de-ataque-informatico</link>
+<guid isPermaLink="false">ptcyberattack-2026-103</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Banca e finanças</category>
+<category>Nacional</category>
+<description>Confirmado · Banca e finanças · Nacional (Nacional) · Tentativas de acesso não autorizado. O BPI informou clientes a 31 de dezembro ter detetado tentativas de acesso não autorizado ao serviço BPI Net Empresas, dirigido a um número muito restrito de clientes empresariais. Segundo o banco, as tentativas não tiveram sucesso, não foram detetados acessos não autorizados às contas e o serviço nunca esteve indisponível; por precaução, bloqueou preventivamente as credenciais dos clientes afetados, a substituir por novo código de utilizador por email e palavra-passe por SMS (TugaTech/RTP/Observador, 31 dez).</description>
+</item>
 <item>
 <title>Trivalor — 23 dez (revelado a 29 dez) 2026 (confirmado)</title>
 <link>https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco</link>
@@ -123,7 +132,7 @@
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <category>Banca e finanças</category>
 <category>Nacional</category>
-<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07; até às 18:30 desse dia não foi encontrada divulgação dos dados nem confirmação nova. Ataque por confirmar.</description>
+<description>Por confirmar · Banca e finanças · Nacional (Nacional) · Ransomware (reivindicado). O grupo n0n nomeou a Fidelidade no seu site de fugas a 23 dez, após a ter listado anonimamente como «Company #396» a 16 dez, alegando exfiltração de sinistros de saúde, faturas de prémios com nomes, moradas e NIF, mandatos bancários e registos de veículos, com prazo de divulgação a 29 dez. A Fidelidade confirmou a 24 dez ter sido contactada pelo grupo (dados alegados de um número reduzido de clientes), abriu investigação e diz não ter encontrado indícios de acesso não autorizado nem de divulgação. O prazo alegado venceu a 29 dez às 17:07. A 31 dez, o SAPO Tek noticiou que o grupo publicou depois do prazo cerca de 450 KB de dados aparentemente de três ou quatro clientes (análises médicas, faturas, uma apólice automóvel e uma lista curta de NIF, contas bancárias e matrículas), possivelmente ligados a um mesmo mediador; a Fidelidade não confirmou que os dados tenham sido retirados da seguradora. Ataque por confirmar.</description>
 </item>
 <item>
 <title>Grupo Azevedos — 22 dez (reivindicado) 2026 (por confirmar)</title>
