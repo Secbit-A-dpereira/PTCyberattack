@@ -16,8 +16,9 @@ passos nem datas. Valores já presentes (curados à mão ou por corridas futuras
 são preservados — só preenche o que falta. Timelines ricas curadas abaixo vêm
 exclusivamente de datas/factos já registados nos resumos do data.json.
 
-Uso: python3 campos-estruturados.py   (antes de gerar-paginas-caso.py)
+Uso: python3 campos-estruturados.py [--recompute-exposure]   (antes de gerar-paginas-caso.py)
 """
+import argparse
 import json
 import re
 from pathlib import Path
@@ -121,6 +122,23 @@ UPDATED = {73: "2026-12-24", 91: "2026-12-22", 50: "2026-12-21", 44: "2026-12-10
            15: "2026-07-29", 30: "2026-11-19", 10: "2026-06-16", 12: "2026-07-16",
            2: "2026-04-16", 4: "2026-05-07"}
 
+# exposição de dados curada para casos ambíguos ou contestados
+DATA_EXPOSURE_OVERRIDES = {
+    14: {"status": "desconhecido", "categories": []},
+    19: {"status": "confirmado", "categories": ["outros dados"]},
+    23: {"status": "desconhecido", "categories": []},
+    25: {"status": "desconhecido", "categories": []},
+    26: {"status": "desconhecido", "categories": []},
+    27: {"status": "desconhecido", "categories": []},
+    28: {"status": "confirmado", "categories": ["dados pessoais"]},
+    42: {"status": "desconhecido", "categories": []},
+    72: {"status": "sem_evidencia", "categories": []},
+    77: {"status": "sem_evidencia", "categories": []},
+    80: {"status": "sem_evidencia", "categories": []},
+    89: {"status": "desconhecido", "categories": []},
+    90: {"status": "desconhecido", "categories": []},
+}
+
 
 def actor_of(c):
     text = f"{c['attackType']} {c['summary']}"
@@ -132,39 +150,68 @@ def actor_of(c):
     return "não reivindicado"
 
 
-def exposure_of(c):
+def _heuristic_exposure_of(c):
     s = c["summary"].lower()
+    at = c.get("attackType", "").lower()
+    s_clean = re.sub(r"\bem (?:seu )?nome\b", "", s)
+    s_clean = re.sub(r"\b(?:email|telefones?|comunicações)[^.;]*\bem baixo\b", "", s_clean)
+    s_clean = re.sub(r"\bfotografias? do site\b", "", s_clean)
+    s_clean = re.sub(r"\bcontas? de email\b[^.;]*\busadas? para enviar\b", "", s_clean)
+    s_clean = re.sub(r"\b(?:emails?|mensagens) fraudulent[ao]s?\b", "", s_clean)
+    s_clean = re.sub(r"\bnão abrirem emails?\b", "", s_clean)
+    s_clean = re.sub(r"\bsem passwords?(?: nem pagamentos?)?\b", "", s_clean)
+
     cats = []
-    if re.search(r"dados pessoais|dados de (clientes|trabalhadores|utentes|alunos|formandos|"
-                 r"apostadores|utilizadores|titulares|pacientes|contacto)|nomes?\b|\bnif\b|"
-                 r"cart(ão|ões) de cidadão|\bcc\b|morada|email|telefone|contactos|"
-                 r"data de nascimento|fotografia|grupo sanguíneo|n\.º de utente|"
-                 r"registos de (clientes|pacientes)|mil clientes", s):
+    if re.search(r"dados pessoais|dados de (?:clientes|trabalhadores|utentes|alunos|formandos|"
+                 r"apostadores|utilizadores|titulares|pacientes|contacto|"
+                 r"um grupo reduzido de clientes)|\bnomes?\b|\bnif\b|"
+                 r"cart(?:ão|ões) de cidadão|\bcc\b|\bmoradas?\b|\bemails?\b|\btelefones?\b|\bcontactos\b|"
+                 r"datas? de nascimento|\bfotografias?\b|grupo sanguíneo|n\.º de utente|"
+                 r"registos de (?:clientes|pacientes)|mil clientes", s_clean):
         cats.append("dados pessoais")
-    if re.search(r"iban|mandatos bancários|faturas|rendimento|financeir|contabilístic|"
-                 r"sinistros de saúde", s):
+    if re.search(r"\biban\b|mandatos bancários|\bfaturas\b|rendimento|financeir|contabilístic|"
+                 r"sinistros de saúde", s_clean):
         cats.append("dados financeiros")
-    if re.search(r"credencia|password|token", s):
+    if re.search(r"credencia|password|\btoken\b", s_clean):
         cats.append("credenciais")
-    if re.search(r"documentos internos|contratos|atas|código-fonte|dados internos|"
-                 r"dados sap|logística|projetos científicos|registos de veículos", s):
+    if re.search(r"documentos internos|\bcontratos\b|\batas\b|código-fonte|dados internos|"
+                 r"dados sap|logística|projetos científicos|registos de veículos", s_clean):
         cats.append("outros dados")
+
     no_evidence = bool(re.search(
-        r"sem (indícios|sinais|evidência)|não (houve|foram|há) (dados|indícios)|"
-        r"não ter (encontrado|identificado) indícios|sem acesso a dados|"
-        r"sem intrusão nem acesso|não refere exfiltração|sem perda ou roubo|"
-        r"dados (dos clientes )?estão seguros|sem passwords nem pagamentos", s))
+        r"sem (?:indícios|sinais|evidência|confirmação de exfiltração)|"
+        r"não (?:houve|foram|há) (?:dados|indícios)|"
+        r"não ter (?:encontrado|identificado)(?:, até ao momento,)? (?:indícios|sinais)|"
+        r"acesso ou extração de dados não confirmado|"
+        r"sem acesso a dados|sem intrusão nem acesso|não refere exfiltração|"
+        r"sem perda ou roubo|dados (?:dos clientes )?estão seguros", s))
+
+    s_exp = re.sub(r"acesso (?:indevido|não autorizado|externo) a servidores\b", "", s_clean)
+    s_exp = re.sub(r"acesso externo indevido durante a noite\b", "", s_exp)
     exposed = bool(re.search(
-        r"expost|exposiç|acesso (indevido|não autorizado|externo)|aceder a dados|"
-        r"extraí|extraç|cópia de dados|roub|publicad|exfiltra|à venda|vender|"
-        r"descarregado|obtido|comprometid|divulgaç", s))
+        r"expost|exposiç|acesso (?:indevido|não autorizado|externo)|aceder a dados|"
+        r"extraí|extraç|cópia de dados|roub|publicad|exfiltra|venda de|à venda|vender|"
+        r"descarregado|obtido|comprometid|divulgaç", s_exp))
+
+    if "defacement" in at and not re.search(
+            r"exfiltra|fuga de dados|dados pessoais|extraí|roub|venda de|à venda|publicad", s_clean):
+        exposed = False
+        cats = []
+
     if no_evidence and c["status"] == "confirmado" and not (
-            exposed and re.search(r"admitiu|confirmou.*acesso|exposição", s)):
+            exposed and re.search(r"admitiu|confirmou[^.;]*acesso|exposição", s)):
         return {"status": "sem_evidencia", "categories": []}
     if exposed or cats:
         status = "confirmado" if c["status"] == "confirmado" else "alegado"
         return {"status": status, "categories": cats or ["outros dados"]}
     return {"status": "desconhecido", "categories": []}
+
+
+def exposure_of(c):
+    if c.get("id") in DATA_EXPOSURE_OVERRIDES:
+        ov = DATA_EXPOSURE_OVERRIDES[c["id"]]
+        return {"status": ov["status"], "categories": list(ov["categories"])}
+    return _heuristic_exposure_of(c)
 
 
 def disclosed_of(c):
@@ -216,9 +263,13 @@ def minimal_timeline(c):
     return steps
 
 
-def enrich(c):
+def enrich(c, recompute_exposure=False):
     c.setdefault("actor", actor_of(c))
-    c.setdefault("dataExposure", exposure_of(c))
+    if c["id"] in DATA_EXPOSURE_OVERRIDES:
+        ov = DATA_EXPOSURE_OVERRIDES[c["id"]]
+        c["dataExposure"] = {"status": ov["status"], "categories": list(ov["categories"])}
+    elif recompute_exposure or "dataExposure" not in c:
+        c["dataExposure"] = exposure_of(c)
     c.setdefault("defacement", "defacement" in c["attackType"].lower())
     if "disclosedOn" not in c:
         c["disclosedOn"] = disclosed_of(c)
@@ -233,10 +284,17 @@ def enrich(c):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Enriquece data.json com campos estruturados.")
+    parser.add_argument(
+        "--recompute-exposure",
+        action="store_true",
+        help="Recalcula dataExposure para todos os incidentes (mantendo overrides curados).",
+    )
+    args = parser.parse_args()
     path = BASE_DIR / "data.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     for c in data["incidents"]:
-        enrich(c)
+        enrich(c, recompute_exposure=args.recompute_exposure)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
                     encoding="utf-8")
     rich = sum(1 for c in data["incidents"] if len(c["timeline"]) >= 2)
