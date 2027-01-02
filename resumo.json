@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 103,
-  "confirmados": 72,
+  "total": 105,
+  "confirmados": 74,
   "porConfirmar": 31,
-  "atualizadoEm": "2027-01-01T08:00:00Z",
+  "atualizadoEm": "2027-01-02T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,14 +15,14 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 47
+   "2026-12": 49
   },
   "casosPorSetor": {
-   "Autarquias": 19,
+   "Autarquias": 20,
    "Administração pública": 18,
    "Banca e finanças": 11,
+   "Tecnologia e telecom": 9,
    "Comércio e retalho": 8,
-   "Tecnologia e telecom": 8,
    "Água e energia": 8,
    "Indústria e construção": 7,
    "Educação": 7,
@@ -41,10 +41,10 @@
    "Ataque a fornecedor": 5,
    "Fuga via fornecedor": 4,
    "Acesso indevido a dados": 3,
+   "Ciberataque": 3,
+   "Acesso não autorizado a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
-   "Ciberataque": 2,
-   "Acesso não autorizado a dados": 2,
    "Cadeia de fornecimento": 1,
    "DDoS": 1,
    "Comprometimento de dispositivo": 1,
@@ -64,12 +64,12 @@
    "Tentativas de acesso não autorizado": 1
   },
   "geografia": {
-   "nacional": 66,
+   "nacional": 67,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
+    "Évora": 5,
     "Aveiro": 4,
-    "Évora": 4,
     "Coimbra": 3,
     "Beja": 2,
     "Faro": 2,
@@ -82,9 +82,9 @@
    },
    "regioes": {
     "Centro": 10,
-    "Nacional": 66,
+    "Nacional": 67,
     "Área Metropolitana de Lisboa": 7,
-    "Alentejo": 6,
+    "Alentejo": 7,
     "Norte": 7,
     "Algarve": 2,
     "Madeira": 2,
@@ -245,6 +245,16 @@
    "fonteUrl": "https://ransomware.socradar.io/victims/grupo-azevedos-the-gentlemen-6c5e073b"
   },
   {
+   "entidade": "Smartex",
+   "data": "2026-12-21",
+   "estado": "confirmado",
+   "setor": "Tecnologia e telecom",
+   "tipoAtaque": "Acesso não autorizado a dados",
+   "distrito": "Nacional",
+   "fonte": "KVKK (autoridade turca de proteção de dados)",
+   "fonteUrl": "https://www.kvkk.gov.tr/Icerik/9330/kamuoyu-duyurusu-veri-ihlali-bildirimi-smartex-europe-unipessoal-lda"
+  },
+  {
    "entidade": "CINEL",
    "data": "2026-12-21",
    "estado": "confirmado",
@@ -253,16 +263,6 @@
    "distrito": "Nacional",
    "fonte": "CINEL",
    "fonteUrl": "https://w3.cinel.pt/incidente-de-seguranca/"
-  },
-  {
-   "entidade": "Brico Depôt",
-   "data": "2026-12-21",
-   "estado": "confirmado",
-   "setor": "Comércio e retalho",
-   "tipoAtaque": "Fuga via fornecedor",
-   "distrito": "Nacional",
-   "fonte": "TugaTech",
-   "fonteUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao"
   }
  ]
 }

@@ -52,7 +52,7 @@ SOURCE_TYPES = [
     ("imprensa local", ["diário de leiria", "diário as beiras", "voz da planície",
                         "braga tv", "felgueiras magazine", "terra ruiva",
                         "notícias de águeda"]),
-    ("autoridade", ["portal do governo"]),
+    ("autoridade", ["portal do governo", "autoridade", "kvkk"]),
     ("imprensa nacional", ["público", "expresso", "observador", "renascença", "rtp",
                            "sábado", "eco", "correio da manhã", "now", "tvi",
                            "jornal de negócios", "notícias ao minuto", "m80",

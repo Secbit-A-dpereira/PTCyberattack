@@ -5,7 +5,7 @@
 <link>https://secbit-a-dpereira.github.io/PTCyberattack/</link>
 <description>Ciberataques a entidades portuguesas em 2026: casos mais recentes do registo público de Daniel Pereira, com estado de confirmação, setor, distrito/região e notícia associada.</description>
 <language>pt-PT</language>
-<lastBuildDate>Fri, 01 Jan 2027 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 08:00:00 +0000</lastBuildDate>
 <atom:link href="https://secbit-a-dpereira.github.io/PTCyberattack/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>1440</ttl>
 <item>
@@ -16,6 +16,15 @@
 <category>Banca e finanças</category>
 <category>Nacional</category>
 <description>Confirmado · Banca e finanças · Nacional (Nacional) · Tentativas de acesso não autorizado. O BPI informou clientes a 31 de dezembro ter detetado tentativas de acesso não autorizado ao serviço BPI Net Empresas, dirigido a um número muito restrito de clientes empresariais. Segundo o banco, as tentativas não tiveram sucesso, não foram detetados acessos não autorizados às contas e o serviço nunca esteve indisponível; por precaução, bloqueou preventivamente as credenciais dos clientes afetados, a substituir por novo código de utilizador por email e palavra-passe por SMS (TugaTech/RTP/Observador, 31 dez).</description>
+</item>
+<item>
+<title>Smartex — 21–23 dez (revelado a 30 dez) 2026 (confirmado)</title>
+<link>https://www.kvkk.gov.tr/Icerik/9330/kamuoyu-duyurusu-veri-ihlali-bildirimi-smartex-europe-unipessoal-lda</link>
+<guid isPermaLink="false">ptcyberattack-2026-104</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Tecnologia e telecom</category>
+<category>Nacional</category>
+<description>Confirmado · Tecnologia e telecom · Nacional (Nacional) · Acesso não autorizado a dados. A Smartex Europe Unipessoal, Lda notificou um acesso não autorizado, entre 21 e 23 de dezembro, a um sistema interno de gestão alojado por um subcontratante. Segundo a notificação, foram afetados dados de trabalhadores, clientes, candidatos e outros contactos — incluindo, em alguns casos, identificação, folhas salariais e contas bancárias — num total provisório de cerca de 14.500 pessoas em todos os países.</description>
 </item>
 <item>
 <title>Trivalor — 23 dez (revelado a 29 dez) 2026 (confirmado)</title>
@@ -340,6 +349,15 @@
 <category>Jogos</category>
 <category>Nacional</category>
 <description>Confirmado · Jogos · Nacional (Nacional) · Intrusão. Ciberataque aos sistemas de jogo; a Santa Casa admitiu a exposição de dados de uma «pequena fração» dos apostadores.</description>
+</item>
+<item>
+<title>Câmara Municipal de Évora (ÉvoraDesporto) — 9 dez 2026 (confirmado)</title>
+<link>https://www.cm-evora.pt/%E2%9A%A0%EF%B8%8F-%F0%9D%97%94%F0%9D%97%A9%F0%9D%97%9C%F0%9D%97%A6%F0%9D%97%A2-%F0%9D%97%9C%F0%9D%97%A0%F0%9D%97%A3%F0%9D%97%A2-%F0%9D%97%A5%F0%9D%97%A7%F0%9D%97%94%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98/</link>
+<guid isPermaLink="false">ptcyberattack-2026-105</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Autarquias</category>
+<category>Évora</category>
+<description>Confirmado · Autarquias · Évora (Alentejo) · Ciberataque. A Câmara Municipal de Évora comunicou a 9 de dezembro que um ciberataque afetou o portal ÉvoraDesporto, deixando temporariamente indisponível a plataforma habitual de inscrições e obrigando a um procedimento alternativo por email. O comunicado não refere exfiltração de dados.</description>
 </item>
 <item>
 <title>Vimágua (Guimarães) — 9–10 dez 2026 (confirmado)</title>
