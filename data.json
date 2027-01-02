@@ -1,9 +1,9 @@
 {
  "resumo": {
-  "total": 103,
-  "confirmados": 72,
+  "total": 105,
+  "confirmados": 74,
   "porConfirmar": 31,
-  "atualizadoEm": "2027-01-01T08:00:00Z",
+  "atualizadoEm": "2027-01-02T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
@@ -15,14 +15,14 @@
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 47
+   "2026-12": 49
   },
   "casosPorSetor": {
-   "Autarquias": 19,
+   "Autarquias": 20,
    "Administração pública": 18,
    "Banca e finanças": 11,
+   "Tecnologia e telecom": 9,
    "Comércio e retalho": 8,
-   "Tecnologia e telecom": 8,
    "Água e energia": 8,
    "Indústria e construção": 7,
    "Educação": 7,
@@ -41,10 +41,10 @@
    "Ataque a fornecedor": 5,
    "Fuga via fornecedor": 4,
    "Acesso indevido a dados": 3,
+   "Ciberataque": 3,
+   "Acesso não autorizado a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
-   "Ciberataque": 2,
-   "Acesso não autorizado a dados": 2,
    "Cadeia de fornecimento": 1,
    "DDoS": 1,
    "Comprometimento de dispositivo": 1,
@@ -64,12 +64,12 @@
    "Tentativas de acesso não autorizado": 1
   },
   "geografia": {
-   "nacional": 66,
+   "nacional": 67,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
+    "Évora": 5,
     "Aveiro": 4,
-    "Évora": 4,
     "Coimbra": 3,
     "Beja": 2,
     "Faro": 2,
@@ -82,9 +82,9 @@
    },
    "regioes": {
     "Centro": 10,
-    "Nacional": 66,
+    "Nacional": 67,
     "Área Metropolitana de Lisboa": 7,
-    "Alentejo": 6,
+    "Alentejo": 7,
     "Norte": 7,
     "Algarve": 2,
     "Madeira": 2,
@@ -123,7 +123,7 @@
  "geography": {
   "districts": {
    "Guarda": 1,
-   "Nacional": 66,
+   "Nacional": 67,
    "Lisboa": 7,
    "Coimbra": 3,
    "Beja": 2,
@@ -131,7 +131,7 @@
    "Faro": 2,
    "Aveiro": 4,
    "Braga": 2,
-   "Évora": 4,
+   "Évora": 5,
    "Madeira": 2,
    "Açores": 2,
    "Leiria": 2,
@@ -139,9 +139,9 @@
   },
   "regions": {
    "Centro": 10,
-   "Nacional": 66,
+   "Nacional": 67,
    "Área Metropolitana de Lisboa": 7,
-   "Alentejo": 6,
+   "Alentejo": 7,
    "Norte": 7,
    "Algarve": 2,
    "Madeira": 2,
@@ -6329,6 +6329,118 @@
      "text": "BPI informa clientes de tentativas de acesso não autorizado ao BPI Net Empresas, sem sucesso nem acessos às contas detetados, e bloqueia preventivamente as credenciais dos clientes afetados para emissão de novas."
     }
    ]
+  },
+  {
+   "attackType": "Acesso não autorizado a dados",
+   "baseGov": {
+    "status": "privado",
+    "note": "Entidade privada: sem dados públicos de contratação no Portal BASE."
+   },
+   "dateLabel": "21–23 dez (revelado a 30 dez)",
+   "district": "Nacional",
+   "entity": "Smartex",
+   "id": 104,
+   "occurredOn": "2026-12-21",
+   "region": "Nacional",
+   "sector": "Tecnologia e telecom",
+   "sourceName": "KVKK (autoridade turca de proteção de dados)",
+   "sourceUrl": "https://www.kvkk.gov.tr/Icerik/9330/kamuoyu-duyurusu-veri-ihlali-bildirimi-smartex-europe-unipessoal-lda",
+   "status": "confirmado",
+   "summary": "A Smartex Europe Unipessoal, Lda notificou um acesso não autorizado, entre 21 e 23 de dezembro, a um sistema interno de gestão alojado por um subcontratante. Segundo a notificação, foram afetados dados de trabalhadores, clientes, candidatos e outros contactos — incluindo, em alguns casos, identificação, folhas salariais e contas bancárias — num total provisório de cerca de 14.500 pessoas em todos os países.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "confirmado",
+    "categories": [
+     "dados pessoais",
+     "dados financeiros",
+     "outros dados"
+    ]
+   },
+   "defacement": false,
+   "disclosedOn": "2026-12-30",
+   "updatedOn": "2026-12-30",
+   "sources": [
+    {
+     "name": "KVKK (autoridade turca de proteção de dados)",
+     "url": "https://www.kvkk.gov.tr/Icerik/9330/kamuoyu-duyurusu-veri-ihlali-bildirimi-smartex-europe-unipessoal-lda",
+     "type": "autoridade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "text": "Início do acesso não autorizado ao sistema interno de gestão da Smartex, alojado por um subcontratante, segundo a notificação da empresa."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Fim do período de acesso não autorizado indicado na notificação (21–23 de dezembro)."
+    },
+    {
+     "date": "2026-12-30",
+     "text": "A autoridade turca de proteção de dados (KVKK) publica a notificação de violação de dados da Smartex Europe Unipessoal, Lda, com um total provisório de cerca de 14.500 pessoas afetadas em todos os países."
+    }
+   ]
+  },
+  {
+   "attackType": "Ciberataque",
+   "baseGov": {
+    "baseEntity": "Município de Évora",
+    "contracts": [
+     {
+      "date": "2025-05-19",
+      "object": "CONSULTA PRÉVIA NOS TERMOS DA AL. C) DO Nº 1 DO ART. 20º DO CCP PARA AQUISIÇÃO DE LICENCIAMENTO PARA SOLUÇÃO EDR.",
+      "price": 29917.65,
+      "supplier": "Decsis - Sistemas de Informação SA",
+      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11449599"
+     },
+     {
+      "date": "2024-04-17",
+      "object": "274_2023_CONSULTA PRÉVIA NOS TERMOS DA AL) C DO ARTº 20º DO CCP PARA AQUISIÇÃO DE EQUIPAMENTO INFORMÁTICO PARA O NOVO SWITCHCORE E FIREWALL DE PERIMETRO",
+      "price": 46379.76,
+      "supplier": "Decsis - Sistemas de Informação SA",
+      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=10690043"
+     }
+    ],
+    "count": 2,
+    "nipc": "504828576",
+    "period": "2023–2026",
+    "status": "publico",
+    "total": 76297.41
+   },
+   "dateLabel": "9 dez",
+   "district": "Évora",
+   "entity": "Câmara Municipal de Évora (ÉvoraDesporto)",
+   "id": 105,
+   "occurredOn": "2026-12-09",
+   "region": "Alentejo",
+   "sector": "Autarquias",
+   "sourceName": "Câmara Municipal de Évora",
+   "sourceUrl": "https://www.cm-evora.pt/%E2%9A%A0%EF%B8%8F-%F0%9D%97%94%F0%9D%97%A9%F0%9D%97%9C%F0%9D%97%A6%F0%9D%97%A2-%F0%9D%97%9C%F0%9D%97%A0%F0%9D%97%A3%F0%9D%97%A2-%F0%9D%97%A5%F0%9D%97%A7%F0%9D%97%94%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98/",
+   "status": "confirmado",
+   "summary": "A Câmara Municipal de Évora comunicou a 9 de dezembro que um ciberataque afetou o portal ÉvoraDesporto, deixando temporariamente indisponível a plataforma habitual de inscrições e obrigando a um procedimento alternativo por email. O comunicado não refere exfiltração de dados.",
+   "actor": "desconhecido",
+   "dataExposure": {
+    "status": "desconhecido",
+    "categories": []
+   },
+   "defacement": false,
+   "disclosedOn": null,
+   "updatedOn": "2026-12-09",
+   "sources": [
+    {
+     "name": "Câmara Municipal de Évora",
+     "url": "https://www.cm-evora.pt/%E2%9A%A0%EF%B8%8F-%F0%9D%97%94%F0%9D%97%A9%F0%9D%97%9C%F0%9D%97%A6%F0%9D%97%A2-%F0%9D%97%9C%F0%9D%97%A0%F0%9D%97%A3%F0%9D%97%A2-%F0%9D%97%A5%F0%9D%97%A7%F0%9D%97%94%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98/",
+     "type": "comunicado da entidade",
+     "position": "corrobora"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "text": "A Câmara Municipal de Évora comunica que um ciberataque afetou o portal ÉvoraDesporto e disponibiliza inscrições por email como procedimento alternativo."
+    }
+   ]
   }
  ],
  "externalSignals": [
@@ -6397,6 +6509,22 @@
    "sourceUrl": "https://www.dexpose.io/bluewhale-targets-portuguese-law-firm-malacas-pt/"
   },
   {
+   "title": "Michelin",
+   "dateLabel": "27 dez (revelado a 1 jan)",
+   "scopeLabel": "Fora da contagem",
+   "summary": "A Michelin confirmou a 1 de janeiro um incidente de cibersegurança detetado a 27 de dezembro, com sistemas isolados e possíveis perturbações em serviços a clientes (Lusa via imprensa portuguesa). Não foram indicados países, sistemas nem impacto em Portugal — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": null,
+   "sourceUrl": null
+  },
+  {
+   "title": "Pizza Hut Portugal",
+   "dateLabel": "1 jan",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Alerta de monitorização do THREAT.PT: alegada exposição de cerca de 27.092 registos de encomendas de clientes da plataforma pizzahut.pt, alegadamente via injeção SQL. Autenticidade, data da intrusão e categorias de dados por confirmar, sem imprensa nem confirmação da entidade até à verificação de 2 jan — sinal acompanhado, não contado como caso pelas regras do registo (monitor sem corroboração).",
+   "sourceName": "THREAT.PT",
+   "sourceUrl": "https://threat.pt/en/cyberattacks/pizza-hut-portugal-alegada-exposicao-de-mais-de-27-mil-registos-de-encomendas-2027-01"
+  },
+  {
    "title": "11 milhões de registos",
    "dateLabel": null,
    "scopeLabel": "Fora da contagem",
@@ -6405,8 +6533,8 @@
    "sourceUrl": null
   }
  ],
- "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 103 incidentes",
+ "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 105 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
- "updatedAt": "2027-01-01T08:00:00Z",
+ "updatedAt": "2027-01-02T08:00:00Z",
  "year": 2026
 }
