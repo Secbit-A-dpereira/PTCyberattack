@@ -112,6 +112,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 def base_block(c) -> str:
     b = c.get("baseGov") or {}
     status = b.get("status")
+    if status == "privado":
+        return ""
     if status == "publico":
         head = f'<p class="bhead">Contratos cyber no Portal BASE · {esc(b.get("period", ""))}</p>'
         if not b.get("count"):
@@ -159,12 +161,15 @@ def structured_block(c, status_label, geo_label) -> str:
     exp_label = EXPOSURE_LABEL.get(exp.get("status"), "desconhecido")
     if exp.get("categories"):
         exp_label += " — " + ", ".join(exp["categories"])
+    attack_date = long_date(c["occurredOn"])
+    if c.get("dateNote"):
+        attack_date += f" ({c['dateNote']})"
     rows = [
         ("Veredicto", status_label),
         ("Ator", c.get("actor") or "desconhecido"),
         ("Dados expostos", exp_label),
         ("Defacement", "sim" if c.get("defacement") else "não"),
-        ("Data do ataque", f"{long_date(c['occurredOn'])} ({c['dateLabel']})"),
+        ("Data do ataque", attack_date),
     ]
     if c.get("disclosedOn"):
         rows.append(("Divulgação", long_date(c["disclosedOn"])))
@@ -222,13 +227,14 @@ def case_page(c, cases) -> str:
     if related:
         lis = "".join(
             f'<li><a href="{esc(x["_slug"])}.html">{esc(x["entity"])}</a>'
-            f'<span>{esc(x["dateLabel"])} 2026 · {"Confirmado" if x["status"] == "confirmado" else "Por confirmar"} · {esc(x["attackType"])}</span></li>'
+            f'<span>{esc(x.get("dateShort") or x["dateLabel"] + " 2026")} · {"Confirmado" if x["status"] == "confirmado" else "Por confirmar"} · {esc(x["attackType"])}</span></li>'
             for x in related)
         related_html = (f'<section class="panel"><h2>Outros casos em {esc(c["sector"])}</h2>'
                         f'<ul class="related">{lis}</ul></section>')
+    source_prefix = c.get("sourcePrefix") or "Fonte:"
     source_html = (f'<a class="source" href="{esc(c["sourceUrl"])}" target="_blank" rel="noopener noreferrer">'
-                   f'Notícia: {esc(c["sourceName"])} ↗</a>') if c.get("sourceUrl") else \
-                  f'<span class="source">{esc(c["sourceName"])}</span>'
+                   f'{esc(source_prefix)} {esc(c["sourceName"])} ↗</a>') if c.get("sourceUrl") else \
+                  f'<span class="source">{esc(source_prefix)} {esc(c["sourceName"])}</span>'
     caveat = "" if ok else ('<p class="note">Caso <b>por confirmar</b>: alegação, reivindicação de grupo ou '
                              'venda de dados sem confirmação pública da entidade. Só passa a confirmado com '
                              'corroboração da entidade, de uma autoridade ou da imprensa.</p>')
@@ -273,7 +279,7 @@ def case_page(c, cases) -> str:
   <div class="meta">
     <span class="tag {'status-ok' if ok else 'status-warn'}">● {status_label}</span>
     {leak_pill(c)}
-    <span class="tag">{esc(c['dateLabel'])} 2026</span>
+    <span class="tag">{esc(c.get('dateShort') or c['dateLabel'] + ' 2026')}</span>
     <span class="tag">{esc(c['sector'])}</span>
     <span class="tag">{esc(geo_label)}</span>
     <span class="tag">{esc(c['attackType'])}</span>
