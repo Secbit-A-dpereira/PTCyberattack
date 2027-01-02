@@ -23,9 +23,10 @@
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
-:root{--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55}
+:root{color-scheme:dark;--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px;--controls-h:168px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:var(--controls-h)}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55}
 a{color:var(--accent)}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 2px var(--bg)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
 nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
 .logo{font-weight:900;letter-spacing:-.02em;font-size:22px}.logo span{color:var(--accent)}
@@ -66,7 +67,7 @@ section{padding:34px 0 8px}h2.sec{font-size:clamp(26px,4vw,38px);letter-spacing:
 .panel{background:rgba(16,28,48,.82);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
 .panel h3{margin:0 0 16px}
 .bar-row{display:grid;grid-template-columns:190px 1fr 34px;gap:10px;align-items:center;margin:9px 0;font-size:14px;width:100%;background:none;border:0;color:var(--text);text-align:left;padding:2px;border-radius:8px;cursor:pointer;font:inherit}
-.bar-row:hover{background:rgba(56,189,248,.08)}.bar-row.active{outline:1px solid var(--accent)}
+.bar-row:hover{background:rgba(56,189,248,.08)}.bar-row.active:not(:focus-visible){outline:1px solid var(--accent)}
 .bar{height:15px;background:#1b2b47;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
 .months{display:flex;align-items:flex-end;gap:8px;height:190px;padding-top:18px}
 .month{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end;background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0}
@@ -162,12 +163,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .rssbox{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}
 .rssbox a{display:inline-block;background:var(--warn);color:#1a1205;font-weight:900;text-decoration:none;border-radius:999px;padding:9px 16px}
 @media(max-width:900px){.mapwrap{grid-template-columns:1fr}}
-@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.method{grid-template-columns:1fr}.controls-grid{grid-template-columns:1fr 1fr}.controls{position:static}}
+@media(max-width:900px){:root{--controls-h:16px}.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.method{grid-template-columns:1fr}.controls-grid{grid-template-columns:1fr 1fr}.controls{position:static}}
 @media(max-width:640px){
   body{overflow-x:clip}
   .wrap{padding:0 14px}
   nav{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 0 4px}
-  .navlinks{flex-wrap:nowrap;overflow-x:auto;max-width:100%;gap:16px;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .navlinks{flex-wrap:nowrap;overflow-x:auto;max-width:100%;gap:16px;padding:5px 5px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .navlinks::-webkit-scrollbar{display:none}
   .navlinks a{white-space:nowrap}
   .hero{padding:26px 0 20px}
@@ -398,6 +399,26 @@ let mapUntil=12, mapTimer=null; // mapa acumulado até ao mês mapUntil (12 = an
 const MAP_POINTS={"1": [433.4, 211.1, "Guarda"], "4": [260.9, 414.3, "Lisboa"], "6": [378.5, 231.0, "Oliveira do Hospital"], "9": [403.1, 501.6, "Serpa"], "10": [322.1, 120.8, "Santo Tirso"], "12": [328.3, 248.5, "Coimbra"], "13": [308.1, 141.5, "Porto"], "14": [372.4, 605.1, "Faro"], "15": [305.8, 199.4, "Aveiro"], "20": [308.5, 175.0, "Ovar"], "26": [326.7, 98.2, "Braga"], "27": [315.6, 167.5, "Santa Maria da Feira"], "29": [238.9, 405.4, "Sintra"], "33": [348.2, 118.2, "Felgueiras"], "34": [308.1, 141.5, "Porto"], "37": [245.7, 417.0, "Oeiras"], "38": [374.4, 431.8, "Évora"], "39": [346.3, 423.0, "Montemor-o-Novo"], "48": [40.6, 249.8, "Funchal"], "49": [60.0, 57.1, "Angra do Heroísmo"], "51": [243.5, 390.3, "Mafra"], "58": [84.7, 57.1, "Angra do Heroísmo"], "61": [351.3, 520.5, "Aljustrel"], "69": [291.8, 299.9, "Leiria"], "70": [408.6, 447.6, "Reguengos de Monsaraz"], "71": [419.7, 408.1, "Vila Viçosa"], "72": [339.1, 109.7, "Guimarães"], "75": [284.3, 436.5, "Setúbal"], "76": [260.9, 414.3, "Lisboa"], "80": [291.8, 299.9, "Leiria"], "81": [263.1, 412.0, "Lisboa"], "82": [77.2, 219.0, "Porto Santo"], "84": [325.1, 206.7, "Águeda"], "88": [260.9, 414.3, "Lisboa"], "89": [330.6, 579.0, "São Marcos da Serra"], "90": [308.1, 141.5, "Porto"], "97": [328.3, 248.5, "Coimbra"], "105": [374.4, 431.8, "Évora"]};
 let openMonths=null, currentOpen=[], currentKeys=[], prevFilterSig=null;
 
+function syncControlsHeight(){
+  const controls=document.querySelector('.controls');
+  if(!controls)return;
+  if(getComputedStyle(controls).position==='sticky'){
+    const h=Math.ceil(controls.getBoundingClientRect().height);
+    if(h>0)document.documentElement.style.setProperty('--controls-h',`${h+16}px`);
+  }else{
+    document.documentElement.style.removeProperty('--controls-h');
+  }
+}
+(function(){
+  const controls=document.querySelector('.controls');
+  if(!controls)return;
+  syncControlsHeight();
+  if(typeof ResizeObserver==='function'){
+    new ResizeObserver(syncControlsHeight).observe(controls);
+  }
+  window.addEventListener('resize',syncControlsHeight);
+})();
+
 function fill(id,vals){const c={};vals.forEach(v=>c[v]=(c[v]||0)+1);Object.keys(c).sort((a,b)=>a.localeCompare(b,'pt')).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=`${v} (${c[v]})`;$(id).appendChild(o)})}
 function countBy(key){const m={};incidents.forEach(i=>m[i[key]]=(m[i[key]]||0)+1);return m}
 
@@ -443,6 +464,7 @@ function render(focusKey){
     .sort((a,b)=>b.occurredOn.localeCompare(a.occurredOn)||b.id-a.id);
   const active=[sec&&`setor: ${sec}`,st&&`estado: ${st==='confirmado'?'confirmados':'por confirmar'}`,ty&&`tipo: ${ty}`,leak&&`fuga de dados: ${leak==='com_fuga'?'confirmada ou alegada':leak==='confirmado'?'confirmada':'alegada'}`,activeMonth&&`mês: ${MONTHS[+activeMonth.slice(5,7)-1]}`,activeDistrict&&`distrito/região: ${activeDistrict}`,q&&`pesquisa: “${q}”`].filter(Boolean);
   $('count').textContent=`A mostrar ${rows.length} de ${incidents.length} casos`+(active.length?` · filtros: ${active.join(' · ')}`:' · sem filtros');
+  syncControlsHeight();
   [['q',q],['sector',sec],['status',st],['type',ty],['leak',leak]].forEach(([id,v])=>$(id).classList.toggle('active-filter',!!v));
   document.querySelectorAll('#sectorChart .bar-row').forEach(b=>b.classList.toggle('active',b.dataset.sector===sec&&!!sec));
   document.querySelectorAll('#monthChart .month').forEach(b=>b.classList.toggle('active',b.dataset.month===activeMonth&&!!activeMonth));
