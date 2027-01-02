@@ -188,9 +188,14 @@ SECTORS = {
 }
 
 CSS = """
-:root{--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55}
+:root{color-scheme:dark;--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--border-interactive:#5b7fa6;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55}
 a{color:var(--accent)}a:hover{text-decoration:underline}
+a:focus,.navlinks a:focus,.toc a:focus,.skip-link:focus,main:focus{outline:2px solid var(--accent);outline-offset:2px}
+a:focus:not(:focus-visible),.navlinks a:focus:not(:focus-visible),.toc a:focus:not(:focus-visible),main:focus:not(:focus-visible){outline:none}
+a:focus-visible,.navlinks a:focus-visible,.toc a:focus-visible,.skip-link:focus-visible,main:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus,.skip-link:focus-visible{position:fixed;left:16px;top:16px;width:auto;height:auto;overflow:visible;z-index:1000;background:var(--accent);color:var(--bg);font-weight:800;font-size:14px;padding:10px 16px;border-radius:10px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .wrap{max-width:980px;margin:0 auto;padding:0 18px}
 nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}
 .logo{font-weight:900;letter-spacing:-.02em;font-size:22px;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
@@ -209,7 +214,7 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--dan
 .stat span{color:var(--muted);font-size:14px}.stat small{display:block;color:var(--muted);margin-top:8px}
 .stat.ok b{color:var(--ok)}.stat.warn b{color:var(--warn)}.stat.accent b{color:var(--accent)}
 .toc{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 4px}
-.toc a{border:1px solid var(--border);border-radius:999px;padding:8px 14px;color:var(--text);text-decoration:none;font-size:14px;background:rgba(16,28,48,.7)}
+.toc a{border:1px solid var(--border-interactive);border-radius:999px;padding:8px 14px;color:var(--text);text-decoration:none;font-size:14px;background:rgba(16,28,48,.7)}
 .toc a:hover{border-color:var(--accent)}
 section{padding:30px 0 6px}
 h2.sec{font-size:clamp(25px,4vw,36px);letter-spacing:-.03em;margin:0 0 6px}
@@ -234,7 +239,7 @@ ul.check li b{color:var(--text)}
 .num{font-size:40px;font-weight:900;letter-spacing:-.03em;line-height:1;color:var(--accent)}
 footer{border-top:1px solid var(--border);margin-top:44px;padding:26px 0 40px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.navlinks{flex-wrap:nowrap;overflow-x:auto;max-width:100%;gap:16px;padding-bottom:8px;scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}.navlinks a{white-space:nowrap}.panel{padding:18px}}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.navlinks{flex-wrap:nowrap;overflow-x:auto;max-width:100%;gap:16px;padding:4px 4px 8px;scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}.navlinks a{white-space:nowrap}.panel{padding:18px}}
 """
 
 
@@ -277,6 +282,7 @@ def main() -> None:
 <style>{CSS}</style>
 </head>
 <body>
+<a class="skip-link" href="#conteudo-principal">Saltar para o conteúdo principal</a>
 <header class="wrap">
   <nav>
     <a class="logo" href="./">PT<span>Cyberattack</span></a>
@@ -290,7 +296,7 @@ def main() -> None:
     <div class="toc">{toc}</div>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="conteudo-principal" tabindex="-1">
   <section id="ameacas">
     <h2 class="sec">As ameaças mais comuns</h2>
     <p class="secsub">Cinco formas de ataque explicam a maior parte do dano. Na maioria dos incidentes conhece-se o impacto, não a porta de entrada — mas a defesa correspondente é conhecida.</p>
