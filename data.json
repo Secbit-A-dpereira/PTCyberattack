@@ -6443,6 +6443,96 @@
    ]
   }
  ],
+ "externalSignals": [
+  {
+   "title": "Heymondo",
+   "dateLabel": "23 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Corretora espanhola de seguros de viagem com clientes em Portugal confirmou acesso não autorizado detetado a 19 dez, com descarga de relatórios com nome, email e n.º de documento/passaporte (TugaTech, 23 dez). Entidade estrangeira sem operação portuguesa autónoma — sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": null,
+   "sourceUrl": null
+  },
+  {
+   "title": "Cegid",
+   "dateLabel": "20 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "A fabricante francesa de software de gestão desligou por precaução as plataformas bancárias Cegid Relations Bancaires (CRB) e Cegid Serveur Bancaire (CSB) após um ataque detetado a 20 dez, com tentativas de teste em contas de empresas clientes da Qonto (TugaTech, com base no The Record). A Cegid tem presença forte em Portugal (Primavera, PHC), mas sem indicação pública de impacto nos sistemas usados no mercado português — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": "TugaTech",
+   "sourceUrl": "https://tugatech.com.pt/t96306-ciberataque-a-cegid-desliga-plataformas-bancarias-apos-testes-em-contas-de-empresas"
+  },
+  {
+   "title": "Vodafone UK",
+   "dateLabel": "22 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "A Vodafone confirmou a 27 dez um acesso não autorizado detetado a 22 dez a partes limitadas do seu ambiente digital no Reino Unido, com acesso a informação limitada de menos de 25.000 clientes britânicos (contactos e, segundo os emails aos afetados, dados bancários parciais); sistemas afetados desligados, serviços de comunicações sem impacto e autoridades britânicas notificadas. A 28 dez, Público e Notícias ao Minuto noticiaram que os clientes em Portugal não foram afetados — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": "The Gazette (PA)",
+   "sourceUrl": "https://www.the-gazette.co.uk/news/national/uk-today/26848828.vodafone-hit-cyber-attack-affecting-25-000-customers/"
+  },
+  {
+   "title": "EMSA",
+   "dateLabel": "29 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Imprensa grega noticiou a 29 dez um ciberataque à Agência Europeia da Segurança Marítima (EMSA, sediada em Lisboa), com o sistema de apoio a controlos e inspeções de navios fora de funcionamento normal e impacto sentido nas autoridades portuárias da Grécia. Sem confirmação pública da agência nem da imprensa portuguesa até à verificação das 18:30 — agência europeia, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": "CityPatras",
+   "sourceUrl": "https://www.citypatras.gr/enimerosi/synagermos-sti-chora-mas-nea-kyvernoepithesi-tora/"
+  },
+  {
+   "title": "Ambitus S.A. · Contract Mastery, Lda",
+   "dateLabel": "28 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Alerta de plataforma de inteligência de ciberameaças referido pelo THREAT.PT: alegada exposição de bases de dados SQL e ficheiros contabilísticos destas empresas portuguesas do mobiliário. Sem imprensa, amostra nem confirmação das entidades até à verificação de 30 dez — sinal acompanhado, não contado como caso pelas regras do registo (monitor sem corroboração).",
+   "sourceName": "THREAT.PT",
+   "sourceUrl": "https://threat.pt/pt/ciberataques/ambitus-s-a-e-contract-mastery-lda-2026-12"
+  },
+  {
+   "title": "myPOS",
+   "dateLabel": "29 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "A myPOS confirmou acesso não autorizado ao portal de comerciantes, com dados de clientes presentes em pedidos de pagamento expostos e risco de phishing; o incidente foi reportado à autoridade de proteção de dados da Irlanda e comerciantes em Portugal foram alertados (TugaTech/SAPO Tek, 29–30 dez). Sem âmbito português quantificado publicamente — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": null,
+   "sourceUrl": null
+  },
+  {
+   "title": "Médis · Hospital CUF",
+   "dateLabel": "30 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Alerta de plataforma de inteligência de ciberameaças referido pelo THREAT.PT: alegada venda de uma base de dados com 24.187 registos de participações de despesas e pedidos de comparticipação de seguros de saúde associados à Médis e ao Hospital CUF. Autenticidade, origem e categorias de dados por confirmar, sem imprensa, amostra nem confirmação das entidades até à verificação de 31 dez — sinal acompanhado, não contado como caso pelas regras do registo (monitor sem corroboração).",
+   "sourceName": "THREAT.PT",
+   "sourceUrl": "https://threat.pt/pt/ciberataques/medis-e-hospital-cuf-2026-12"
+  },
+  {
+   "title": "Malacas (malacas.pt)",
+   "dateLabel": "31 dez",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Reivindicação de ransomware do grupo BlueWhale a uma sociedade de advogados portuguesa, via DeXpose/SOCRadar. Sem imprensa, amostra nem confirmação da entidade até à verificação de 1 jan — sinal acompanhado, não contado como caso pelas regras do registo (monitor sem corroboração).",
+   "sourceName": "DeXpose",
+   "sourceUrl": "https://www.dexpose.io/bluewhale-targets-portuguese-law-firm-malacas-pt/"
+  },
+  {
+   "title": "Michelin",
+   "dateLabel": "27 dez (revelado a 1 jan)",
+   "scopeLabel": "Fora da contagem",
+   "summary": "A Michelin confirmou a 1 de janeiro um incidente de cibersegurança detetado a 27 de dezembro, com sistemas isolados e possíveis perturbações em serviços a clientes (Lusa via imprensa portuguesa). Não foram indicados países, sistemas nem impacto em Portugal — entidade estrangeira, sinal acompanhado, não contado como caso de entidade portuguesa.",
+   "sourceName": null,
+   "sourceUrl": null
+  },
+  {
+   "title": "Pizza Hut Portugal",
+   "dateLabel": "1 jan",
+   "scopeLabel": "Fora da contagem",
+   "summary": "Alerta de monitorização do THREAT.PT: alegada exposição de cerca de 27.092 registos de encomendas de clientes da plataforma pizzahut.pt, alegadamente via injeção SQL. Autenticidade, data da intrusão e categorias de dados por confirmar, sem imprensa nem confirmação da entidade até à verificação de 2 jan — sinal acompanhado, não contado como caso pelas regras do registo (monitor sem corroboração).",
+   "sourceName": "THREAT.PT",
+   "sourceUrl": "https://threat.pt/en/cyberattacks/pizza-hut-portugal-alegada-exposicao-de-mais-de-27-mil-registos-de-encomendas-2027-01"
+  },
+  {
+   "title": "11 milhões de registos",
+   "dateLabel": null,
+   "scopeLabel": "Fora da contagem",
+   "summary": "Anúncio em fórum de cibercrime (7 dez), conta nova a imitar o CNCS. CNCS/PJ a avaliar, sem indícios de exfiltração dessa escala — não entrou como caso.",
+   "sourceName": null,
+   "sourceUrl": null
+  }
+ ],
  "source": "Artifact ciberataques-em-portugal-2026 (listincidents), 105 incidentes",
  "title": "PTCyberattack — Ciberataques a entidades portuguesas em 2026",
  "updatedAt": "2027-01-02T08:00:00Z",
