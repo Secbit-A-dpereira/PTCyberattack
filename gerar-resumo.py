@@ -36,7 +36,11 @@ def build_resumo(data):
     confirmed = sum(1 for c in inc if c["status"] == "confirmado")
     months = Counter(c["occurredOn"][:7] for c in inc if c.get("occurredOn"))
     geo = data.get("geography", {})
-    districts = geo.get("districts", {})
+    # geografia sempre dos incidents (o bloco geography pode ficar stale)
+    districts = dict(Counter(c.get("district") or "Nacional" for c in inc))
+    regions = dict(Counter(c.get("region") or "Nacional" for c in inc))
+    data["geography"] = {"districts": districts, "regions": regions,
+                         "method": geo.get("method", "")}
     base = data.get("baseGov", {})
     return {
         "total": len(inc),
@@ -51,7 +55,7 @@ def build_resumo(data):
             "nacional": districts.get("Nacional", 0),
             "distritos": {k: v for k, v in sorted(
                 districts.items(), key=lambda kv: -kv[1]) if k != "Nacional"},
-            "regioes": geo.get("regions", {}),
+            "regioes": regions,
             "nota": geo.get("method", ""),
         },
         "cncs": {"incidentes": 5797, "ate": "2026-12-14",

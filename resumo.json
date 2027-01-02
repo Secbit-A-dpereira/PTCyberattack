@@ -1,34 +1,34 @@
 {
  "resumo": {
-  "total": 97,
-  "confirmados": 67,
-  "porConfirmar": 30,
-  "atualizadoEm": "2026-12-29T08:00:00Z",
+  "total": 105,
+  "confirmados": 74,
+  "porConfirmar": 31,
+  "atualizadoEm": "2027-01-02T08:00:00Z",
   "casosPorMes": {
    "2026-02": 1,
    "2026-03": 1,
    "2026-04": 3,
-   "2026-05": 5,
+   "2026-05": 6,
    "2026-06": 5,
    "2026-07": 6,
    "2026-08": 1,
    "2026-09": 4,
    "2026-10": 3,
    "2026-11": 26,
-   "2026-12": 42
+   "2026-12": 49
   },
   "casosPorSetor": {
-   "Autarquias": 19,
+   "Autarquias": 20,
    "Administração pública": 18,
+   "Banca e finanças": 11,
+   "Tecnologia e telecom": 9,
    "Comércio e retalho": 8,
-   "Tecnologia e telecom": 8,
    "Água e energia": 8,
-   "Banca e finanças": 8,
+   "Indústria e construção": 7,
    "Educação": 7,
-   "Indústria e construção": 6,
    "Transportes e logística": 5,
-   "Saúde": 4,
-   "Política e sociedade": 4,
+   "Saúde": 5,
+   "Política e sociedade": 5,
    "Jogos": 2
   },
   "casosPorTipoAtaque": {
@@ -41,6 +41,8 @@
    "Ataque a fornecedor": 5,
    "Fuga via fornecedor": 4,
    "Acesso indevido a dados": 3,
+   "Ciberataque": 3,
+   "Acesso não autorizado a dados": 3,
    "Email comprometido": 2,
    "Conta de rede social tomada": 2,
    "Cadeia de fornecimento": 1,
@@ -57,35 +59,37 @@
    "Acesso indevido a dados de clientes": 1,
    "Incidente num fornecedor tecnológico": 1,
    "Acesso indevido via plataforma externa": 1,
-   "Ocorrência informática": 1
+   "Ocorrência informática": 1,
+   "Incidente de cibersegurança": 1,
+   "Tentativas de acesso não autorizado": 1
   },
   "geografia": {
-   "nacional": 60,
+   "nacional": 67,
    "distritos": {
     "Lisboa": 7,
     "Porto": 5,
+    "Évora": 5,
     "Aveiro": 4,
-    "Évora": 4,
     "Coimbra": 3,
-    "Açores": 2,
     "Beja": 2,
-    "Braga": 2,
     "Faro": 2,
-    "Leiria": 2,
+    "Braga": 2,
     "Madeira": 2,
+    "Açores": 2,
+    "Leiria": 2,
     "Guarda": 1,
     "Setúbal": 1
    },
    "regioes": {
-    "Alentejo": 6,
-    "Algarve": 2,
-    "Açores": 2,
     "Centro": 10,
-    "Madeira": 2,
-    "Nacional": 60,
+    "Nacional": 67,
+    "Área Metropolitana de Lisboa": 7,
+    "Alentejo": 7,
     "Norte": 7,
-    "Península de Setúbal": 1,
-    "Área Metropolitana de Lisboa": 7
+    "Algarve": 2,
+    "Madeira": 2,
+    "Açores": 2,
+    "Península de Setúbal": 1
    },
    "nota": "Distrito/região da entidade quando local ou regional; entidades de âmbito nacional, plataformas nacionais ou sem localização pública clara ficam em Nacional, sem forçar a sede."
   },
@@ -111,6 +115,26 @@
  },
  "casosRecentes": [
   {
+   "entidade": "BPI",
+   "data": "2026-12-31",
+   "estado": "confirmado",
+   "setor": "Banca e finanças",
+   "tipoAtaque": "Tentativas de acesso não autorizado",
+   "distrito": "Nacional",
+   "fonte": "TugaTech",
+   "fonteUrl": "https://tugatech.com.pt/t96482-bpi-bloqueia-credenciais-do-bpi-net-empresas-apos-tentativa-de-ataque-informatico"
+  },
+  {
+   "entidade": "Bison Bank",
+   "data": "2026-12-29",
+   "estado": "confirmado",
+   "setor": "Banca e finanças",
+   "tipoAtaque": "Ciberataque",
+   "distrito": "Nacional",
+   "fonte": "Público",
+   "fonteUrl": "https://publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619"
+  },
+  {
    "entidade": "CCDRC — Comissão de Coordenação e Desenvolvimento Regional do Centro",
    "data": "2026-12-29",
    "estado": "por_confirmar",
@@ -119,6 +143,16 @@
    "distrito": "Coimbra",
    "fonte": "Ransomware.live",
    "fonteUrl": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA"
+  },
+  {
+   "entidade": "Crédito y Caución (Portugal)",
+   "data": "2026-12-28",
+   "estado": "confirmado",
+   "setor": "Banca e finanças",
+   "tipoAtaque": "Incidente de cibersegurança",
+   "distrito": "Nacional",
+   "fonte": "Capital (Europa Press)",
+   "fonteUrl": "https://capital.es/empresas/un-incidente-de-ciberseguridad-afecta-a-aplicaciones-de-credito-y-caucion-en-espana-y-portugal/245173"
   },
   {
    "entidade": "TopAtlântico",
@@ -139,6 +173,16 @@
    "distrito": "Nacional",
    "fonte": "Banco Credibom (aviso oficial) / Pplware",
    "fonteUrl": "https://www.credibom.pt/institucional/informacoes-gerais"
+  },
+  {
+   "entidade": "Trivalor",
+   "data": "2026-12-23",
+   "estado": "confirmado",
+   "setor": "Indústria e construção",
+   "tipoAtaque": "Acesso não autorizado a dados",
+   "distrito": "Nacional",
+   "fonte": "TugaTech",
+   "fonteUrl": "https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco"
   },
   {
    "entidade": "SMAS de Leiria",
@@ -201,6 +245,16 @@
    "fonteUrl": "https://ransomware.socradar.io/victims/grupo-azevedos-the-gentlemen-6c5e073b"
   },
   {
+   "entidade": "Smartex",
+   "data": "2026-12-21",
+   "estado": "confirmado",
+   "setor": "Tecnologia e telecom",
+   "tipoAtaque": "Acesso não autorizado a dados",
+   "distrito": "Nacional",
+   "fonte": "KVKK (autoridade turca de proteção de dados)",
+   "fonteUrl": "https://www.kvkk.gov.tr/Icerik/9330/kamuoyu-duyurusu-veri-ihlali-bildirimi-smartex-europe-unipessoal-lda"
+  },
+  {
    "entidade": "CINEL",
    "data": "2026-12-21",
    "estado": "confirmado",
@@ -209,56 +263,6 @@
    "distrito": "Nacional",
    "fonte": "CINEL",
    "fonteUrl": "https://w3.cinel.pt/incidente-de-seguranca/"
-  },
-  {
-   "entidade": "Brico Depôt",
-   "data": "2026-12-21",
-   "estado": "confirmado",
-   "setor": "Comércio e retalho",
-   "tipoAtaque": "Fuga via fornecedor",
-   "distrito": "Nacional",
-   "fonte": "TugaTech",
-   "fonteUrl": "https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao"
-  },
-  {
-   "entidade": "Caixa Agrícola de Mafra",
-   "data": "2026-12-21",
-   "estado": "confirmado",
-   "setor": "Banca e finanças",
-   "tipoAtaque": "Intrusão",
-   "distrito": "Lisboa",
-   "fonte": "Público (via Nelson Brilhante)",
-   "fonteUrl": "https://nelsonbrilhante.com/record/NB-L212"
-  },
-  {
-   "entidade": "Caixa Geral de Depósitos",
-   "data": "2026-12-20",
-   "estado": "confirmado",
-   "setor": "Banca e finanças",
-   "tipoAtaque": "Intrusão",
-   "distrito": "Nacional",
-   "fonte": "ITJobs (Lusa)",
-   "fonteUrl": "https://www.itjobs.pt/noticias/2048/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato"
-  },
-  {
-   "entidade": "Proteção Civil dos Açores (SRPCBA)",
-   "data": "2026-12-20",
-   "estado": "confirmado",
-   "setor": "Administração pública",
-   "tipoAtaque": "Defacement",
-   "distrito": "Açores",
-   "fonte": "CrimeSite (Lusa/Público)",
-   "fonteUrl": "https://crimesite.com/en/pt/ciberataque-ao-site-da-protecao-civil-dos-acores-reivindicado-pelo-grupo-gothic-63683443"
-  },
-  {
-   "entidade": "GoFit (Lisboa)",
-   "data": "2026-12-19",
-   "estado": "confirmado",
-   "setor": "Política e sociedade",
-   "tipoAtaque": "Acesso indevido a dados de clientes",
-   "distrito": "Lisboa",
-   "fonte": "CA Notícias",
-   "fonteUrl": "https://canoticias.pt/ciberataques-em-portugal-cgd-endesa-ikea-gofit/"
   }
  ]
 }
