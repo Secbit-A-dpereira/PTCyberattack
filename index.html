@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="Registo público, por setor, com notícias associadas. Por Daniel Pereira.">
 <meta name="twitter:image" content="https://secbit-a-dpereira.github.io/PTCyberattack/og-image.png">
 <style>
-:root{--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--border:#223655;--radius:18px}
+:root{--bg:#070d18;--bg2:#0b1526;--card:#101c30;--card2:#13233c;--text:#eaf1fa;--muted:#9db1c8;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--warn:#fbbf24;--danger:#fb7185;--danger-strong:#9f1239;--border:#223655;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(129,140,248,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.55}
 a{color:var(--accent)}a:hover{text-decoration:underline}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
@@ -107,9 +107,10 @@ button.clear{cursor:pointer;width:auto;white-space:nowrap}button.clear:hover{bor
 .meta{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-bottom:10px}
 .tag{border:1px solid var(--border);border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.03)}
 .tag.status-ok{color:var(--ok);border-color:rgba(52,211,153,.4)}.tag.status-warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
-.tag.leak-ok{color:#fff;background:rgba(251,113,133,.85);border-color:rgba(251,113,133,.9);font-weight:800}
+.tag.leak-ok{color:#fff;background:var(--danger-strong);border-color:var(--danger-strong);font-weight:800}
 .tag.leak-warn{color:var(--danger);border-color:rgba(251,113,133,.55);border-style:dashed;background:rgba(251,113,133,.08)}
 button.tag{font:inherit;font-size:inherit;cursor:pointer}button.tag:hover{filter:brightness(1.15)}button.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.leak-pill[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px rgba(56,189,248,.45)}.tag.leak-warn.leak-pill[aria-pressed="true"]{border-style:solid}
 .card h4{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}.card h4 a{color:var(--text);text-decoration:none}.card h4 a:hover{color:var(--accent);text-decoration:underline}.card p{color:var(--muted);margin:0 0 14px}
 .cardlinks{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .case-link{font-weight:800;text-decoration:none}.case-link:hover{text-decoration:underline}
@@ -420,8 +421,9 @@ function buildCaseSlugs(){caseSlugs={};const used=new Set();
 const caseUrl=i=>`caso/${caseSlugs[i.id]||slugify(i.entity)}.html`;
 function leakPill(i){
   const st=(i.dataExposure||{}).status;
-  if(st==='confirmado')return `<button type="button" class="tag leak-ok leak-pill" data-leak="confirmado" title="Filtrar casos com fuga de dados confirmada">Fuga de dados</button>`;
-  if(st==='alegado')return `<button type="button" class="tag leak-warn leak-pill" data-leak="alegado" title="Filtrar casos com fuga de dados alegada">Fuga de dados alegada</button>`;
+  const active=$('leak').value===st;
+  if(st==='confirmado')return `<button type="button" class="tag leak-ok leak-pill" data-leak="confirmado" data-case-id="${esc(i.id)}" aria-pressed="${active}" title="${active?'Remover filtro de fuga de dados confirmada':'Filtrar casos com fuga de dados confirmada'}">Fuga de dados</button>`;
+  if(st==='alegado')return `<button type="button" class="tag leak-warn leak-pill" data-leak="alegado" data-case-id="${esc(i.id)}" aria-pressed="${active}" title="${active?'Remover filtro de fuga de dados alegada':'Filtrar casos com fuga de dados alegada'}">Fuga de dados alegada</button>`;
   return '';
 }
 function card(i){
@@ -435,7 +437,18 @@ function card(i){
   </article>`;
 }
 
-function render(focusKey){
+function restoreFocus(focusTarget){
+  if(!focusTarget)return;
+  if(typeof focusTarget==='string'){const b=document.querySelector(`.month-tab[data-month="${focusTarget}"]`);if(b)b.focus();return}
+  if(focusTarget.type==='month-tab'){const b=document.querySelector(`.month-tab[data-month="${focusTarget.month}"]`);if(b)b.focus();return}
+  if(focusTarget.type==='leak-pill'){
+    const p=document.querySelector(`.leak-pill[data-case-id="${CSS.escape(String(focusTarget.caseId))}"][data-leak="${CSS.escape(String(focusTarget.leak))}"]`);
+    if(p&&!p.closest('[hidden]')){p.focus();if(document.activeElement===p)return}
+    $('leak').focus();
+  }
+}
+
+function render(focusTarget){
   const q=$('q').value.trim().toLowerCase(),sec=$('sector').value,st=$('status').value,ty=$('type').value,leak=$('leak').value;
   const rows=incidents.filter(i=>(!sec||i.sector===sec)&&(!st||i.status===st)&&(!ty||i.attackType===ty)&&(!leak||(leak==='com_fuga'?['confirmado','alegado'].includes((i.dataExposure||{}).status):(i.dataExposure||{}).status===leak))
       &&(!activeMonth||i.occurredOn.slice(0,7)===activeMonth)&&(!activeDistrict||(i.district||'Nacional')===activeDistrict||(i.region||'Nacional')===activeDistrict)
@@ -453,7 +466,7 @@ function render(focusKey){
   // com pesquisa/filtros abre todos os meses com resultados, para nada ficar escondido.
   const sig=JSON.stringify([q,sec,st,ty,leak,activeMonth,activeDistrict]);
   if(sig!==prevFilterSig){openMonths=null;prevFilterSig=sig}
-  if(!rows.length){currentKeys=[];currentOpen=[];$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';return}
+  if(!rows.length){currentKeys=[];currentOpen=[];$('list').innerHTML='<div class="empty">Sem resultados para estes filtros.</div>';restoreFocus(focusTarget);return}
   const groups={};rows.forEach(i=>{const k=i.occurredOn.slice(0,7);(groups[k]??=[]).push(i)});
   const keys=Object.keys(groups).sort().reverse();
   currentKeys=keys;
@@ -474,7 +487,7 @@ function render(focusKey){
       </div>
     </div>`;
   }).join('')+'</div>';
-  if(focusKey){const b=document.querySelector(`.month-tab[data-month="${focusKey}"]`);if(b)b.focus()}
+  restoreFocus(focusTarget);
 }
 
 // --- Resumir com IA: prompt dinâmico com a contagem atual ---
@@ -632,11 +645,16 @@ fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   ['q','sector','status','type','leak'].forEach(id=>$(id).addEventListener('input',()=>render()));
   $('list').addEventListener('click',e=>{
     const pill=e.target.closest('.leak-pill');
-    if(pill){$('leak').value=pill.dataset.leak;render();return}
+    if(pill){
+      const target={type:'leak-pill',caseId:pill.dataset.caseId,leak:pill.dataset.leak};
+      $('leak').value=$('leak').value===pill.dataset.leak?'':pill.dataset.leak;
+      render(target);
+      return;
+    }
     const b=e.target.closest('.month-tab');if(!b)return;
     if(!openMonths)openMonths=new Set(currentOpen);
     openMonths.has(b.dataset.month)?openMonths.delete(b.dataset.month):openMonths.add(b.dataset.month);
-    render(b.dataset.month);
+    render({type:'month-tab',month:b.dataset.month});
   });
   $('openAll').addEventListener('click',()=>{openMonths=new Set(currentKeys);render()});
   $('closeAll').addEventListener('click',()=>{openMonths=new Set();render()});
